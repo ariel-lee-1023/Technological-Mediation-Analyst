@@ -1460,6 +1460,24 @@
       "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
+      "source": "02p",
+      "start": 105,
+      "end": 105,
+      "tokens": 392,
+      "question": "Which part of the control moved and which remained engaged?",
+      "reason": "Coverage review",
+      "window": [
+        105,
+        105
+      ],
+      "offset": [
+        1291,
+        2861
+      ],
+      "sha256": "4edd955082f9b1f21919c575e47c52e082b34fdacf032f1ac9f49cf6947246a8",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
       "source": "03p",
       "start": 26,
       "end": 26,
@@ -2087,6 +2105,60 @@
         2741
       ],
       "sha256": "ae906da7289e4074e0fdcb0ec480fe07ebb86b7d172b1bec60fa2686bf87e9b4",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 100,
+      "end": 100,
+      "tokens": 300,
+      "question": "What concern did interviewees express about an anticipated choice?",
+      "reason": "Coverage review",
+      "window": [
+        100,
+        100
+      ],
+      "offset": [
+        391,
+        1591
+      ],
+      "sha256": "ddc9f2dcc2572fafbdf52914bf9a138a8bd00adeb1f28c9c3e30a30089da3553",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 101,
+      "end": 101,
+      "tokens": 322,
+      "question": "What room for judgement did the respondents leave?",
+      "reason": "Coverage review",
+      "window": [
+        101,
+        101
+      ],
+      "offset": [
+        0,
+        1290
+      ],
+      "sha256": "06bd62f2a0ecc48e0148248b9c388b6de4a591acb51c3ce59691a803010965f0",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 100,
+      "end": 100,
+      "tokens": 365,
+      "question": "When might parental expectations not follow from selection?",
+      "reason": "Coverage review",
+      "window": [
+        100,
+        100
+      ],
+      "offset": [
+        1499,
+        2959
+      ],
+      "sha256": "c3fffffafab87e7d85a4bcdd81938965a12285f3d7b5ca8ad2666e25a8847bab",
       "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {

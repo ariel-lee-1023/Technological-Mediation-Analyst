@@ -25,16 +25,16 @@
   },
   "02p": {
     "unique_lines": 19,
-    "repeated_lines": 8,
-    "input_tokens": 4330,
+    "repeated_lines": 9,
+    "input_tokens": 4722,
     "unresolved": [],
     "coverage_fraction": 0.07661290322580645,
     "budget_alert": false
   },
   "03p": {
     "unique_lines": 23,
-    "repeated_lines": 12,
-    "input_tokens": 5779,
+    "repeated_lines": 15,
+    "input_tokens": 6766,
     "unresolved": [],
     "coverage_fraction": 0.13450292397660818,
     "budget_alert": false

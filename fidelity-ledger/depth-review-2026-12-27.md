@@ -16,8 +16,8 @@ The current English EPUB supplies the readings of *Homo Deus*. The superseded tr
 |---|---:|---:|---:|
 | 1 | 24 | 3,404 | 33,096 |
 | 2 | 22 | 3,246 | 33,096 |
-| 3 | 30 | 4,821 | 30,168 |
-| 4 | 35 | 5,779 | 26,616 |
+| 3 | 31 | 5,213 | 30,168 |
+| 4 | 38 | 6,766 | 26,616 |
 | 5 | 25 | 3,779 | 29,072 |
 | 6 | 54 | 7,831 | 37,200 |
 | 7 | 34 | 5,242 | 30,168 |
@@ -101,11 +101,11 @@ The typology was present. It gave too little help when two relations hold at onc
 
 **What the source supports in the revised reference**
 
-The boat distinguishes feedback, legibility and linkage. The phone isolates reduction during successful use. Pen, keyboard and screen distinguish pace, revisability and the social definition of a mark. A family decision is revisited when new interventions appear.
+The boat distinguishes feedback, legibility and linkage. The phone isolates reduction during successful use. Pen, keyboard and screen distinguish pace, revisability and the social definition of a mark. A family decision is revisited when new interventions appear. At the dock the lever moved twice. The transmission never shifted. The failure of the clasp was identified afterward.
 
 **Passages checked**
 
-PDF 11–12 on structure, 33, 55, 78–79, 89, 96, 103–106, 159–161, 198–199, 206 and 235–236. Compare damaged conversion at 4082–4088, 4244–4250 and 5480–5494.
+PDF 11–12 on structure, 33, 55, 78–79, 89, 96, 103–106, 159–161, 198–199, 206 and 235–236. Compare damaged conversion at 4082–4088, 4244–4250 and 5480–5494. Printed p. 87 (PDF 105), especially the retrospective diagnosis at the end of the paragraph.
 
 **Limit**
 
@@ -130,11 +130,11 @@ Summaries named idiography and the two applications. They omitted the differing 
 
 **What the source supports in the revised reference**
 
-Restored the comment denominator and selection method, the separate interview threshold and exception, the differing paths to reluctance and how an apparently workable privacy requirement can miss a relationship.
+Restored the comment denominator and selection method, the separate interview threshold and exception, the differing paths to reluctance and how an apparently workable privacy requirement can miss a relationship. The same two-option presentation could be taken to impose an identity or leave room for the child’s future agency. The evidence concerns anticipated pressure.
 
 **Passages checked**
 
-PDF 26, 36–37, 47. Glass screening and analysis PDF 69–70. Interviews and themes PDF 99–102, Lucy and the positive valuation of minimal intervention PDF 104–106, farm recollection PDF 107–108. Figure 5.3 and its explanation PDF 122–123. Design and scenarios PDF 134–135, 140, 143–144.
+PDF 26, 36–37, 47. Glass screening and analysis PDF 69–70. Interviews and themes PDF 99–102, Lucy and the positive valuation of minimal intervention PDF 104–106, farm recollection PDF 107–108. Figure 5.3 and its explanation PDF 122–123. Design and scenarios PDF 134–135, 140, 143–144. Chapter 4, pp. 91–92, PDF 100–101 on the conditions respondents placed on their concern.
 
 **Limit**
 

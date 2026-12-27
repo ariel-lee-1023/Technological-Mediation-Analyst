@@ -207,6 +207,8 @@ The 2026-09-17 extension has a frozen development/final task suite. Controlled t
 
 The canonical skill and references also pass the generated-instruction pattern scan. This advisory scan does not establish absence of every possible issue. No raw books, temporary corpus, or source attachments are published.
 
+In [Ihde’s boat](references/reference-ihde-technology-lifeworld.md), a lever moved twice while the gear stayed engaged. The operator could see the problem before he knew its cause. In the [interview study](references/reference-kudina-moral-hermeneutics.md), people could anticipate pressure while also explaining why it might never materialize.
+
 ## Limits
 
 ### Scope and limits
