@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-27",
+  "languages": "English sources and English runtime. The English expert core preserves the response policy of this project. No writing-language override.",
+  "source_count": 8,
+  "reviewed_files": [
+    {
+      "target": "references/reference-harari-homo-deus.md",
+      "works": [
+        "Yuval Noah Harari — Homo Deus: A Brief History of Tomorrow (author’s translation, HarperCollins EPUB, September 2016, ISBN 9780062663177)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "English EPUB. Chs. 1–3, lines 354–396, 562–582 and 914–1000. Chs. 4–7, 1120–1134, 1304–1344, 1436–1442 and 1814–1832. Chs. 8–11, 2030–2056, 2278–2284, 2336–2350, 2476–2500 and 2572–2710.",
+      "reference_sha256": "36ed331662e44aabc2ebf6770051c53bbee6326a54991216e39f4f5189b1c1d2",
+      "input": {
+        "file": "Homo Deus A Brief History of Tomorrow (Yuval Noah Harari).epub",
+        "sha256": "19d4ac15c8394a403c0c080abf1c4d29702abbae8b7740dbd031d6813d7a53a3",
+        "relation": "replacement",
+        "lines": 4218,
+        "bytes": 3764825,
+        "estimated_extracted_tokens": 223950
+      }
+    },
+    {
+      "target": "references/reference-harari-nexus.md",
+      "works": [
+        "Yuval Noah Harari — Nexus: A Brief History of Information Networks from the Stone Age to AI (Random House, 2024)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Chs. 3–4, lines 461, 736 and 796. Ch. 6, 1209–1225. Ch. 9, 1769–1777.",
+      "reference_sha256": "1302a3dab98e872602a5f5a59306ec3feb729881685d38105a4024961abb11b9",
+      "input": {
+        "file": "Nexus-A-Brief-History-of-Information-Networks-from-the-Stone-Age-to-AI-Yuval-Noa.md",
+        "sha256": "4d56a15832b02e92250606b3a03973f69162658256222056eccff613bd3d2772",
+        "relation": "match",
+        "lines": 6674
+      }
+    },
+    {
+      "target": "references/reference-ihde-technology-lifeworld.md",
+      "works": [
+        "Don Ihde — Technology and the Lifeworld (1990)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Chs. 3 and 5, lines 1604–1610, 2363–2386. Ch. 6, lines 4176–4188, 4205–4224, 4303–4315 and 4337–4346.",
+      "reference_sha256": "f153f71ac2b1d86ea6ddbf773f65cd893bfdbb1cfc2d05ef05ba70ff44f58258",
+      "input": {
+        "file": "Technology-and-the-lifeworld-from-garden-to-earth-Ihde-Don-1934-.md",
+        "sha256": "7f06eb7f640cd2a8095400f0869f4227cb0901b5150ecb96a67164ad58fb6c96",
+        "relation": "match",
+        "lines": 6529
+      }
+    },
+    {
+      "target": "references/reference-kudina-moral-hermeneutics.md",
+      "works": [
+        "Olya Kudina — Moral Hermeneutics and Technology (2024)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 3, excerpts 2–5, lines 651–671, 690–711, 714–724 and 744–754. Ch. 5, 1122–1129, 1199–1215.",
+      "reference_sha256": "69a5c5660155c9f11e1e3f062a881c0bcd64c2c5275ae6c3c551d7f3de3e3607",
+      "input": {
+        "file": "Moral-Hermeneutics-and-Technology-Olya-Kudina.md",
+        "sha256": "0c0cd2b8ae65bc8c3dbaab394f13ccb17fb0fd780db1b8ef99c82080b7529c87",
+        "relation": "match",
+        "lines": 1623
+      }
+    },
+    {
+      "target": "references/reference-roholt-distracted-from-meaning.md",
+      "works": [
+        "Tiger C. Roholt — Distracted from Meaning (2023)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 6, lines 1319–1325, 1437–1447. Ch. 7, pp. 189–190, lines 1475–1481.",
+      "reference_sha256": "e2ca5424b2db4de39468826f3db3e7bf3726f79343ae5498f24c3422c56a27d4",
+      "input": {
+        "file": "Distracted-from-Meaning-A-Philosophy-of-Smartphones-Tiger-C-Roholt.md",
+        "sha256": "a259f2d5b1e81380ee3967953394d65581bfee20783e393513bd6b5996961c92",
+        "relation": "match",
+        "lines": 1915
+      }
+    },
+    {
+      "target": "references/reference-rosenberger-verbeek-postphenomenological-investigations.md",
+      "works": [
+        "Robert Rosenberger and Peter-Paul Verbeek, eds. — Postphenomenological Investigations (2015)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 1 pp. 38–39, lines 519–534. Ch. 2 p. 53, 660–669. Ch. 8, 1576–1587 and 1642–1648. Ch. 14, 2623–2629 and 2648–2652.",
+      "reference_sha256": "1b5a98dd1d7cdfbc674068fecaf9e50662d08296f844e390801404498bff5c77",
+      "input": {
+        "file": "Postphenomenological-Investigations-Essays-on-Human-Technology-Relations-Robert-.md",
+        "sha256": "4aad7a339771c859a3d71a91fe1c6d7fce09bd6429fcc36c9f5e28e0c27169b8",
+        "relation": "match",
+        "lines": 3199
+      }
+    },
+    {
+      "target": "references/reference-verbeek-moralizing-technology.md",
+      "works": [
+        "Peter-Paul Verbeek — Moralizing Technology (2011)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Companion PDF preface pp. vii–viii, leaves 8–9. Ch. 5, pp. 93 and 114–118, leaves 104 and 125–129.",
+      "reference_sha256": "fe22f737c18358112309be66662ceaf507267ffe5e619fe5d4fae8f221865976",
+      "input": {
+        "file": "Moralizing Technology Understanding and Designing the Morality of Things (Peter-Paul Verbeek).pdf",
+        "sha256": "afc4408dedeaad6b364de7705ac408ce3462666e2d05380a8819981a9920c580",
+        "relation": "match",
+        "pages": 195,
+        "lines": 195
+      }
+    },
+    {
+      "target": "references/reference-verbeek-what-things-do.md",
+      "works": [
+        "Peter-Paul Verbeek — What Things Do (Robert P. Crease translation, 2005)"
+      ],
+      "writing_language": "English",
+      "source_language": "English",
+      "locator": "Ch. 5, lines 1537–1548 and 1674. Ch. 6, 1940. Ch. 7, 2026–2027, 2124–2126 and 2183–2189.",
+      "reference_sha256": "dc6bfc37e52e7719bb4826adf96e287fc8d4ae10fffe86646c0de10296abdd54",
+      "input": {
+        "file": "What-Things-Do---Philosophical-Reflections-On-Technology-Agency-And-Design-Peter.md",
+        "sha256": "24960fff16526d3a702d780f7330761754b087b8c7b4e0d4129a58bae34fce49",
+        "relation": "match",
+        "lines": 2604
+      }
+    }
+  ],
+  "retired_material": {
+    "text_windows": 60,
+    "input_tokens": 11852,
+    "note": "Preliminary work on the superseded scan is excluded from the English reading report. Visual checks on PDF leaves 6, 394 and 463 concerned the former edition only."
+  }
+}

@@ -45,15 +45,17 @@ Begin with what artifacts do in people's lives. Technologies help constitute how
 - **Focal things and practices.** Some activities gather meaningful involvement with things, people, and surroundings. A focal practice sustains that involvement through regular dedication. Its value cannot be exhausted by naming a commodity that a device could supply more efficiently.
 - **Two forms of engagement.** Necessary effort differs from meaningful involvement. Losing the labor of fetching water does not by itself show loss of the good life. Conversely, eliminating effort within an intrinsically meaningful activity can remove what made participation valuable.
 - **Engaging devices.** Technology can support rather than only erode engagement. Distinguish involvement with the artifact, its surrounding context, and what it makes available. A sophisticated musical instrument or a technologically enabled practice can be deeply involving; age and simplicity are poor proxies for meaning.
-- **Critical use of Borgmann.** Preserve the question of the good life but test the proposed contrast against actual devices and practices. Modern convenience does not necessarily destroy meaningful engagement. Keep this disagreement visible when combining his work with Roholt's use of Borgmann.
+- **An electronic organizer as a counterexample.** Composing a text and taking minutes on the same handheld device can differ in whether writing itself matters. The small keyboard can also interrupt writing and demand attention in its own right. Keeping track of an expensive, easily misplaced device adds another involvement. More effort can coexist with less engagement in the intended work. [Ch. 6, line 1940]
 
 ### 7. Artifacts in Design
 
 - **Beyond functions and signs.** Products do more than perform tasks or express identity and lifestyle. They mediate relations materially. Evaluate how someone handles, inhabits, maintains, and lives with an object as well as what it accomplishes and signifies.
+
+A coffee pot can make coffee and express its owner’s taste. Both are recognizable ends. A table can arrange the relations among guests without anyone having chosen it for that purpose. Mediation can arise as an effect of fulfilling a function, beyond the function and what the object signifies. [Ch. 7, line 2026]
 - **Material aesthetics.** Aesthetics concerns sensory involvement broadly, including touch and bodily action, not only visible appearance or beauty. A polished visual interface can still organize a poor practical relation. Examine the experience of using the thing.
 - **Aesthetics and ethics.** Designing sensory and practical relations also helps shape how people live. Ethical reflection therefore belongs within design activity, rather than appearing only as a later assessment of manufacturing harms or functional safety.
 - **Eternally Yours; cultural durability.** Product longevity depends on more than technical survival. Economic and psychological lifetimes matter, including obsolescence, attachment, and changing tastes. Durable attachment can arise through ordinary use without requiring every possession to become an emotionally irreplaceable heirloom.
-- **Transparent artifacts.** Here transparency means understandable, accessible functioning that permits repair and a return to ordinary use after breakdown. It differs from perceptual transparency in embodiment relations. A sealed, opaque product may sever the relation when it fails, even if a component could otherwise be repaired.
+- **Transparent artifacts.** A sealed power adapter can disappear into ordinary use, then become opaque when a fault prevents further use and the casing blocks repair. Being unobtrusive while working and being intelligible and accessible after failure are different achievements. A product still in working order can also be discarded when its relation to the user ends. Durability concerns the possibility of continuing or restoring use. [Ch. 7, lines 2124–2126 and 2183–2189]
 - **Engaging artifacts.** A product can remain salient enough to invite participation while still supporting the activity. It need not either disappear entirely into functionality or become an obstructive object of attention. Select participation that enriches use; do not add arbitrary difficulty in the name of involvement.
 
 ### 1–2. Philosophy Beyond Things: Jaspers and Heidegger
@@ -66,9 +68,9 @@ Begin with what artifacts do in people's lives. Technologies help constitute how
 
 ## Worked Example
 
-**The weighted hotel key**, reconstructed from chapter 5, exposes practical mediation. A manager wants departing guests to return their keys. An oral request or written notice can be ignored or misunderstood. Adding a bulky weight changes the guest's experience of keeping the key: carrying it becomes inconvenient, making return attractive.
+**The weighted hotel key.** The manager wants room keys returned. A sign adds a participant in that effort, but a guest may miss it or be unable to read its language. A bulky ring changes what guests have to carry. Returning the key relieves the annoyance. A guest can now accomplish the manager’s aim while acting for a different reason. [Latour’s case as developed in ch. 5, pp. 157–158, lines 1537–1545]
 
-The action is composed through manager, guest, key, weight, and hotel routines. The added weight translates the program; it does not merely communicate the same message more loudly. Yet the result remains contingent: a guest might detach it, and another participant can introduce an antiprogram. Analyze both what was designed and what actually happens. Calling the key an actant explains its contribution without attributing conscious understanding to it.
+Following the chain of associations reveals who and what helps the manager. Following the translation reveals a change in the action itself. The attachment makes the key present as a nuisance. Even that material invitation has no fixed outcome. A dog can take the bulky ring for a toy and carry it away, joining the counterprogram. That reversal depends on the same attachment. [Ch. 5, lines 1545–1548 and 1674]
 
 ## Decision Rules & Judgment
 

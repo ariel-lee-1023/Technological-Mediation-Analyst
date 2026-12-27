@@ -12,14 +12,14 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 3990,
+    "master_body_tokens": 3846,
     "master_budget": 3900,
     "master_capabilities": 6,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
       "reference-harari-homo-deus.md": {
-        "tokens": 5356,
+        "tokens": 4133,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -29,7 +29,7 @@
         "budget": 8275
       },
       "reference-harari-nexus.md": {
-        "tokens": 4539,
+        "tokens": 3934,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -39,7 +39,7 @@
         "budget": 8275
       },
       "reference-ihde-technology-lifeworld.md": {
-        "tokens": 3630,
+        "tokens": 3712,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -49,7 +49,7 @@
         "budget": 7543
       },
       "reference-kudina-moral-hermeneutics.md": {
-        "tokens": 4173,
+        "tokens": 4175,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -59,7 +59,7 @@
         "budget": 6654
       },
       "reference-roholt-distracted-from-meaning.md": {
-        "tokens": 4328,
+        "tokens": 4262,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -69,7 +69,7 @@
         "budget": 7269
       },
       "reference-rosenberger-verbeek-postphenomenological-investigations.md": {
-        "tokens": 4818,
+        "tokens": 4816,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -79,7 +79,7 @@
         "budget": 9300
       },
       "reference-verbeek-moralizing-technology.md": {
-        "tokens": 4398,
+        "tokens": 4470,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -89,7 +89,7 @@
         "budget": 7543
       },
       "reference-verbeek-what-things-do.md": {
-        "tokens": 3669,
+        "tokens": 3818,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

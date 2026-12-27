@@ -54,7 +54,6 @@ Smartphone distraction matters partly because it can interrupt the activity thro
 - **Technological paraphernalia (5.4).** Technological support that calls forth engagement is paraphernalia, a reworking of Borgmann's terminology of instruments. [Roholt, §5.4] Running shoes or musical amplification can support a practice rather than deliver its output in place of participation. Distinguish supporting equipment, focal things, and substitutive devices by their roles in the case.
 - **Centering (5.5).** A focal practice can orient a person's life and connect activities around what matters. More than one practice can do this. A meaningful life need not have one exclusive center, and centering is not simply maximizing time spent on a favored task.
 - **Worthwhile practices (5.7).** Focal practices connect Borgmann's account to Wolf's nonsubjective condition, without supplying a definitive theory of all value. [Roholt, §5.7] Give reasons a practice is worthwhile and examine actual fulfillment. Neither inherited prestige nor intense absorption alone is enough.
-- **Cross-source disagreement.** In *What Things Do*, Verbeek distinguishes effort from meaningful engagement and challenges blanket claims about devices. Use that distinction to test an application of Roholt: a labor-saving technology can sustain a focal practice, and a demanding technology can undermine one.
 
 ### 6. Identity-Work
 
@@ -67,16 +66,16 @@ Smartphone distraction matters partly because it can interrupt the activity thro
 
 ### 1 and 7. The Problem and Cautious Optimism
 
-- **Specific target.** The book diagnoses losses of developed experience, focal participation, and identity-work that can escape performance measures. It does not demonstrate that all phone use destroys meaning or that a good life must be offline.
+- **Specific target.** Developed experience, focal participation and identity-work can be diminished while performance on a separate measure remains intact. The effect depends on the activity and on what the phone does within it.
 - **Protecting contexts.** Put phones away and deliberately use do-not-disturb settings around potential sources of meaning, alongside work on entrenched habits. [Chapters 1 and 7] Apply the principle to the actual context, including necessary communication and accessibility needs, rather than treating one rule as sufficient for everyone.
 - **On-task versus off-task.** Off-task use can draw people away, but merely labeling an action on-task does not establish that it supports engagement. Ask whether the phone's particular demands draw the person into the practice or make the device and unrelated possibilities the focus.
-- **Design for paraphernalia.** An app might help expose the structure of a writing project and thereby deepen engagement, as in the documented writing example. Evaluate the specific relation and its competing demands. This is a conditional design possibility, not proof that a named product is best or that use on a phone is equivalent to other arrangements.
+- **Design for paraphernalia.** Making a writing project’s structure visible in Scrivener invites a writer to work on relationships between parts. That demand can deepen engagement. In the first-person example the phone version also has a screen small enough to favor working mainly at a computer. Paper and pen afforded yet another tactile connection. Support for a practice and loss of a particular way of participating can coexist. [Ch. 7, pp. 189–190, lines 1475–1481]
 
 ## Worked Example
 
-**Emma's seminar**, reconstructed from chapter 6. Emma participates in philosophy discussions as part of becoming someone who thinks and argues philosophically. The seminar matters through responsive exchange, not only through a later grade. When Joe turns to a text conversation, his distant interlocutor moves into the foreground and Emma's unfolding argument recedes.
+**Emma’s seminar.** Emma is trying to challenge one text with an observation from another. She is finding the thought in the act of articulating it. Joe turns to an unrelated message. Two others follow. Emma registers a discourtesy, but the argument does not stop at how she feels about Joe. The exchange is one setting in which she is learning to inhabit the role of a philosopher. [Ch. 6, lines 1319–1325]
 
-Even if Joe catches the conclusion or performs well on an examination, Emma may lose the questions, resistance, and recognition through which the discussion develops. The loss concerns a shared context that supports identity-work. Rapid switching is not an answer unless it actually preserves those relations. A useful intervention should protect the seminar's responsive exchange and assess whether an occasional phone function contributes to it, rather than relying only on the absence of devices or unchanged scores.
+She needs others who are themselves working through ideas. She need not have this particular listener at every instant. The issue is whether enough reciprocal engagement survives for this group to function as a seminar. The material, the dynamics of the group and the support needed for this attempt all matter. No universal percentage of distracted participants marks the point of collapse. [§§6.4–6.5, pp. 182–183, lines 1437–1447]
 
 ## Decision Rules & Judgment
 

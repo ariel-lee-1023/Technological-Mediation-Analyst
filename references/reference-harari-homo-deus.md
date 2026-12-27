@@ -1,133 +1,105 @@
 # Homo Deus: A Brief History of Tomorrow — Yuval Noah Harari
-**Format**: pdf (OCR repair of unusable md) | **Pages**: 540 PDF pages | **Sections**: 11 | **Depth**: study
+**Format**: epub | **Pages**: reflowable | **Sections**: 11 | **Depth**: study
 
-Source actually consulted: *Homo Deus: Masa Depan Umat Manusia*, translated into Indonesian by Yanto Musthofa, PT Pustaka Alvabet, first printing May 2018; source copyright 2015. The supplied Markdown has no usable book prose. This English synthesis uses targeted OCR passages from the accompanying scan. Locators are **PDF page numbers**, not English-edition pagination; principal terms are given in English with selected Indonesian equivalents. No exact English wording is claimed from an English edition. OCR and translation limit close textual interpretation.
+Source: HarperCollins e-books, September 2016, translated from Hebrew by the author. EPUB ISBN 9780062663177. The copyright notice bears 2017. Locations below use chapters, subheadings and lines in the extracted English text. Historical accounts and experiments reflect the evidence presented in this edition.
 
 ## Mental Model (read first)
 
-Humanism makes human experience a source of meaning and authority. Technologies pursued for human benefit could transfer authority to external algorithms and revise what humans aspire to become. **Attribution and status:** the historical interpretations, contestable scientific/philosophical claims and conditional scenarios below are Harari's. Whether organisms really are algorithms and whether life can be reduced to data processing remain explicit questions at the conclusion; the scenarios open present choices rather than settle them.
+A driver may come to rely on directions because they work. Once everyone does, the directions change the traffic they describe. Whoever decides which drivers hear about a shortcut can then distribute the time saved. Trust acquired by answering a question can become power to decide whose purposes will be served.
+
+The same question arises inside a human life. A person wants relief now, recalls an experience later and makes a commitment for next year. An assistant may be excellent at predicting each of these responses and still have to decide which one to honor. The transfer of authority can be especially difficult to see when the service remains helpful.
 
 ## Frameworks & Structure
 
-### 1. The New Human Agenda — Agenda Baru Umat Manusia
+### 1. The New Human Agenda
 
-Locators: PDF pp. 65–76, 85–88. **Status: historical interpretation leading to conditional scenarios.**
+**Pursuit, achievement and distribution.** As famine, plague and war become problems for which populations demand an explanation, another ambition comes into view. Longer life, happiness and powers formerly attributed to gods can become collective projects. The attempt can organize research, spending and politics without ever achieving immortality. People struggling to stay alive can remain outside the projects that dominate the agenda of a powerful minority. A prediction about where investment may go implies neither universal participation nor approval. [The Paradox of Knowledge, 386–396]
 
-- **Immortality, happiness, divinity.** The proposed new agenda centers on overcoming death, securing happiness, and acquiring extraordinary creative or transformative powers. These are projected collective priorities, not the desires of every individual, achieved technical capabilities, or his political manifesto. Unequal access and continuing deprivation complicate any claim about a single human agenda.
-- **Pursuit versus achievement.** Institutions can be transformed by investment in an aspiration even if the aspiration fails. The pursuit of longer life does not prove immortality will arrive. Examine what resources, authority, and expectations a promised enhancement already mobilizes.
-- **Therapy and enhancement.** Technologies developed to relieve suffering may be extended toward upgrading capacities. People can also restrict technological uses. Treat expansion as an incentive and governance question, not a law that every possible application must occur.
-- **Gradual transformation through mundane choices.** Helpful services and incremental interventions may change self-understanding without a dramatic declaration that humanity has changed. Establish which concrete decisions are delegated and how the person understands them; do not read every use of assistance as evidence of species transformation.
-- **The paradox of knowledge.** Predictions about people can change their conduct, which changes the conditions predicted. Considering possible futures can change present choices, including choices that avoid the described outcome. A scenario is useful when its assumptions and points of intervention are visible.
-- **Scope of “humanity.”** Separate institutional agendas, elite access, and ordinary struggles. A society's technical frontier is not a description of everyone's life or priorities. Ask who gains the means to pursue enhancement and who bears its opportunity costs.
+**Why an apparently irresistible development remains a choice.** Knowledge is dispersed across specialties whose innovations interact. Economies organized around future growth have reasons to seek new projects. Capacities acquired to relieve suffering can also be sold as improvements to people who feel well. These pressures make it difficult to arrest a whole trajectory. They leave room to restrict specific uses. The retreat of eugenics after the Second World War is a counterexample to the idea that capability must lead to widespread adoption. [Can Someone Please Hit the Brakes?, 354–382]
 
-### 2–3. The Anthropocene / The Human Spark — Antroposen / Penanda Manusia
+**A prediction can help defeat itself.** A weather forecast leaves the weather indifferent. A social forecast can reach the people whose choices would bring it about. Recognizing an aspiration as a historical inheritance makes alternatives easier to imagine. Reshaping the conditions of a prediction can be a reason to make it. [392–396, A Gun in Act I, 456–458, and ch. 11, 2690–2694]
 
-Locators: PDF pp. 104–108, 140–141, 176–177; compare pp. 462–467. **Status: evolutionary/historical interpretation and philosophical argument, with reported scientific evidence.**
+### 2–3. The Anthropocene and The Human Spark
 
-- **Survival is not subjective flourishing.** Keeping domesticated animals alive and reproducing does not necessarily meet their experiential needs. The diagnostic extension is to ask whether a system's success metric exhausts the lives it manages. The human–animal analogy is not evidence that future AI will necessarily treat humans as livestock.
-- **Organisms are algorithms — organisme adalah algoritma.** An algorithm is a methodical procedure for calculation, problem-solving, or decision. Biochemical processes and emotions are characterized through this lens. **Claim status:** the strong biological thesis is Harari's characterization of a scientific worldview, not an independently established conclusion of this reference.
-- **A useful model is not automatically an exhaustive ontology.** Describing a process computationally does not by itself show that all experience, value, or subjectivity has been explained. This is an editorial critical distinction supported by Harari's own return to the unresolved reduction question in chapter 11.
-- **Consciousness remains a problem.** The relation between physical or informational processes and subjective experience remains unresolved in this account. Avoid turning the algorithm thesis into proof that consciousness is absent, fully understood, or morally irrelevant.
-- **Intersubjective meaning.** Shared narratives sustain money, institutions, and collective purpose. Socially sustained entities can powerfully organize material lives. The analysis concerns how authority is reproduced; calling it “fiction” is not enough to dismiss its effects or decide whether it is justified.
+**What survives a change of function.** A sow in confinement may be fed, protected and able to bear young. Exploration, contact with other animals and time with her offspring may no longer be necessary to the farmer’s reproductive results. The drives formed under earlier conditions persist. Their frustration can make an arrangement that succeeds for the population miserable for the animal. [Ancestral Needs, 562–568]
 
-### 4–6. The Storytellers / The Odd Couple / The Modern Covenant
+**Calculation and experience.** An algorithm supplies a method for reaching results across different inputs. On the biochemical account developed here, sensations and emotions participate in the calculations through which an animal acts. Showing what a process contributes to a decision leaves open how there comes to be something it feels like to undergo it. The strong thesis that an organism is exhaustively describable as an algorithm returns as a question at the end. [Organisms are Algorithms, 576–582, The Equation of Life, 786–790, and 2678–2682]
 
-Locators: PDF pp. 189–190, 215–216, 239–240. **Status: selected historical and philosophical argument; compressed supporting chapters.**
+**Cooperation needs both flexibility and scale.** Bees illustrate elaborate coordination on a large scale with little freedom to reorganize it. Chimpanzees can change alliances flexibly among creatures they know. The distinctive historical capacity at issue is the ability to change forms of cooperation among great numbers of strangers. No comparison of the toolmaking skills of isolated individuals would establish this collective power. [The Clever Horse, 910–916]
 
-- **Networks of stories — jaringan cerita.** Individual capacities do not alone explain large-scale power. Shared narratives, organizational scale, and records help institutions coordinate and persist. A user confronting a classification encounters such arrangements, not merely a technical representation.
-- **Science does not simply erase institutional narratives.** Effective knowledge of material processes differs from the meanings and priorities that organize its pursuit. Improved technical powers can help institutions realize their visions. Test both the evidence for a capability and the purpose for which it is developed.
-- **The modern covenant.** Modernity exchanges a guaranteed place in a cosmic plan for increased human power; humanism supplies a way to generate meaning from experience. [Harari's interpretive historical construction] It does not demonstrate that every culture followed one trajectory or that people without a cosmic guarantee lack meaningful lives.
-- **Diagnostic use.** When a service promises mastery, establish what “better” means and who supplied that aim. An increase in control does not settle what is worth controlling. Detailed civilizational narratives in these chapters are outside this reference's selected coverage.
+**Intersubjective reality.** A pain can persist through a series of negative tests. A banknote can retain its purchasing power when one baker declines it. If the baker, the market and the other shops all cease to recognize it, the paper survives while its purchasing power disappears. The conditions for the persistence of the pain, the paper and the currency differ. [The Web of Meaning, 994–1000]
 
-### 7. The Humanist Revolution — Revolusi Humanis
+### 4–6. The Storytellers, The Odd Couple and The Modern Covenant
 
-Locators: PDF pp. 264–266, 295–296. **Status: Harari's historical-philosophical typology.**
+**When paperwork outruns its makers.** In Bordeaux in 1940, Aristides de Sousa Mendes issued visas against instructions. The authorities punished him. Border officials nevertheless honored the documents. One official’s decision could thus take effect well beyond his personal reach. In the account of the Great Leap Forward, pressure to report spectacular harvests produced fictitious yields. Decisions to export grain proceeded on the strength of a surplus that existed on paper. Deference to records can protect a refugee or make deprivation harder to see. [Living on Paper, 1120–1134]
 
-- **Humanism — humanisme.** Meaning and authority are located in human experience. It is broader than a contemporary political party label or generic kindness. The authority of the voter, consumer, and personal feeling belong to a common interpretive scheme in these examples.
-- **Meaning and authority travel together.** Whoever determines what counts as good, significant, or desirable gains grounds for directing action. A technical service becomes especially consequential when it supplies both recommendations and the criteria by which recommendations are judged.
-- **Humanism's branches.** Liberal, socialist, and evolutionary humanism form three branches. This contested organizing scheme is not this library's exhaustive history of those traditions. Preserve plurality rather than reducing all modern politics to the sovereign individual; extended histories of the branches are not distilled here.
-- **The inner voice as authority.** In his reconstruction of liberal humanism, personal experience has a privileged role in choice. A service that claims better access to preferences or welfare can challenge that role. The decisive question is how advice becomes authority: does the person retain the ability and practical standing to disagree?
-- **Critical limit.** Liberal rights and autonomy need not logically depend on an infallible, unified, transparent self. Harari's genealogy and challenge therefore invite argument; they do not establish that evidence of bias invalidates political equality or self-government.
+**What factual inquiry can unsettle.** A practical directive can combine a value, a claim about the world and an inference from both. The case for obeying papal commands once drew on the authority of an ancient imperial decree and the claim that Constantine had issued one. Lorenzo Valla found vocabulary inconsistent with fourth-century Latin and a problem with the dating by consuls. Defeating the historical premise undercuts that route to the directive. It leaves open how much authority an authentic decree ought to command. [Counterfeiting God, 1304–1344]
 
-### 8. The Time Bomb in the Laboratory — Bom Waktu dalam Laboratorium
+**Power, credit and the loss of a script.** A cosmic plan supplies a role and a meaning while restricting what people may change. The modern bargain enlarges the space for action at the cost of a guaranteed purpose. Its economic mechanism depends on expectations. A would-be inventor needs provisions before a discovery can repay anyone. If every supplier requires cash now, the discovery that might establish confidence never gets a chance. Credit makes the attempt possible. Enough successful attempts in turn strengthen confidence and expand credit. This account of how projects get financed leaves their ends to be determined. [Ch. 6, 1408–1414 and Why Bankers are Different from Vampires, 1436–1442]
 
-Locators: PDF pp. 348–350, 353, 360–361. **Status: reported experiments, philosophical interpretation, and extrapolation.**
+### 7. The Humanist Revolution
 
-- **Experiencing self and narrating self — diri yang mengalami / diri yang bercerita.** Moment-to-moment experience differs from the stories through which people remember and decide. The two are intertwined: narratives shape experience as well as drawing from it. [Chapter 8, psychological research discussed in the source] They are not two wholly separate persons.
-- **Peak-end rule and duration neglect.** His cold-water and medical examples illustrate differences between accumulated discomfort and later evaluation. Use this as a reason to distinguish experience measures from retrospective reports. The reported experiments are not a universal formula for preference or a license to manipulate people's memories.
-- **The challenge to the unified free individual.** Conflicting processes and constructed self-narratives undermine a particular liberal image of the self, on this philosophical argument. Distinguish that philosophical inference from the experimental observations. Neither this reference nor the experiments settle every account of free will or responsibility.
-- **From argument to infrastructure.** A philosophical challenge need not displace institutions until translated into useful devices, routines, and economic structures. Investigate actual delegation and dependence instead of announcing that a scientific idea has already abolished autonomy.
+**Experience becomes a source of authority.** If experience supplies meaning, the judgment of voters, customers, listeners and learners gains a new status. The hard case arises when experiences conflict. In the liberal branch of the typology, different listeners can each find value in their own music. In the socialist reading, the consequences of the music for other people and their social relations enter the judgment. The evolutionary branch asserts a hierarchy among forms of experience. That last claim belongs to a contested historical position. All three center human experience and disagree over whose experience counts and on what terms. [Look Inside, 1556–1564, The Humanist Schism, 1740–1744, and 1814–1832]
 
-### 9. The Great Decoupling — Pemisahan Besar
+### 8. The Time Bomb in the Laboratory
 
-Locators: PDF pp. 362–367, 392–395, 405–409. **Status: historical explanation, illustrative cases, and three conditional political scenarios.**
+**An objection to a premise has limits.** The political preference for individual freedom and the factual picture of a single, freely choosing self can be challenged separately. A laboratory result bearing on the unity of choice cannot by itself decide how much liberty anyone ought to have. [1944–1948]
 
-- **Intelligence decoupled from consciousness.** Performance on tasks may cease to require a conscious human performer. Instrumental usefulness and subjective experience are distinct; neither one automatically establishes the other. Present capabilities and consciousness claims require evidence beyond the book's time of writing.
-- **Three threats to liberal arrangements.** The scenarios are loss of economic/military usefulness; continuing collective usefulness with eroding individual authority; and enhanced elites remaining important while others lose standing. These are distinguishable scenarios, not three inevitable stages or an endorsement of ranking people's moral worth by usefulness.
-- **Institutional premises.** The political argument depends on substitution being technically and economically viable, power holders acting on it, and institutions failing to protect equal standing through other grounds. Specify these links. Labor demand is not identical to rights, dignity, or meaningful participation.
-- **External algorithms as authority.** Information about a person may be gathered, interpreted, and used to recommend decisions; authority shifts when outputs become privileged grounds for action. Better prediction of a particular response does not by itself confer authority over a person's ends or establish total self-knowledge.
-- **Data-mediated self-understanding.** Competing bodily indicators can become a way to describe oneself and adjudicate choices. Ask what becomes salient, what experience loses standing, and whether the representation remains one revisable resource among others. Do not conflate accepting good evidence with surrendering all autonomy.
-- **Delegation through convenience.** In the imagined scenario, assistants move from advising to acting and negotiating with other assistants. A familiar interface may conceal whose aims govern the arrangement. The named services and proposed biometric capabilities are historical illustrations or imagined extensions, not claims about current products.
-- **Enhancement and inequality.** Access to upgrades could compound political and economic asymmetry. Treat biological caste formation as a scenario requiring technical feasibility, durable unequal access, and institutional reproduction. The social effect cannot be inferred from an enhancement's mere existence.
+**Two evaluations of the same interval.** In the account of Daniel Kahneman’s experiment, each trial began with a minute in water at 14°C. One ended there. The other added thirty seconds at a slightly less unpleasant 15°C. Both orders were used. When asked which trial to repeat, four in five participants in this account chose the longer one. It contained the entire burden of the short trial and then some. A retrospective judgment giving special weight to the worst moment and the ending could favor it because the ending improved. The extra time drops out of that comparison. [Who Are I?, 2030–2036]
 
-### 10. The Ocean of Consciousness — Samudra Kesadaran
+**The influence goes both ways.** The narrating self selects from the experiences that preceded it. It can also change them. Hunger during Ramadan, hunger before a medical examination and hunger because food is unaffordable can feel different in the moment. The distinction between experiencing and narrating does not divide a person into independent agents. [2056]
 
-Locators: PDF pp. 415–418, 428–432. **Status: conceptual contrast and conditional critique.**
+### 9. The Great Decoupling
 
-- **Techno-humanism — tekno-humanisme.** This project retains human centrality while seeking upgraded capacities. It differs from Dataism, which can evaluate humans by their contribution to a larger information process. Harari analyzes these orientations; he does not simply advocate either.
-- **The unknown range of experience.** Available research samples and familiar mental states may give a narrow picture of possible human life. The criticism of WEIRD sampling cautions against treating a favored performance profile as the human ideal. It is not evidence that any imagined state is attainable or beneficial.
-- **Upgrade or downgrade?** An intervention that improves concentration or rapid decision can diminish tolerance for ambiguity, hesitation, or reflection. Employers, militaries, and other institutions may prefer tractability to richer experience. Ask which capacities are valued, by whom, and which are lost.
-- **Engineering desire.** If technology can reshape the preferences used to choose an enhancement, “follow what you want” becomes unstable as a final decision rule. Identify who controls the intervention and how people can reflect on its ends. Do not assume an untouched authentic self is available as a simple baseline.
-- **Relief can be real.** Interventions can relieve suffering and enable a better life. A challenge to authenticity does not justify rejecting treatment or romanticizing distress. Clinical claims and choices require appropriate current evidence; this is a philosophical comparison.
+Three scenarios put pressure on different supports for liberal individualism. They need not occur together or in succession. [2108–2118, 2142–2144 and Upgrading Inequality, 2364–2366]
 
-### 11. The Data Religion — Agama Data
+1. **Loss of usefulness.** Mass production and mass armies gave institutions practical reasons to value large numbers of individuals. A transport system may need intelligence for getting a passenger to a destination and have no use for the driver’s delight in music. If the task can be performed without that experience, one practical support for valuing the driver may weaken. The driver’s moral worth is a separate question.
+2. **Loss of authority while work continues.** People might still be needed to compose, teach or program, yet trust a system to decide what they should do. It need only make fewer mistakes than they do in the relevant comparisons. A person might welcome the results. The political change concerns who chooses.
+3. **Unequal enhancement.** A small group may retain special capacities and decision power if access to improvement is concentrated. That would create a different division from universal displacement.
 
-Locators: PDF pp. 433–434, 447–453, 456–457, 462–467. **Status: reconstruction of an ideology, normative criticism, and conditional scenarios.**
+**An actual choice and a change of premise.** In the account of Angelina Jolie’s public decision in 2013, a genetic test supplied evidence of a risk she could not feel. She still judged what to do. Another person could have made a different choice with the same finding. The next passage imagines a second finding that calls the chooser’s very ability to weigh probabilities into question. The added impairment is fictional. It is no part of Jolie’s history. The argument moves from evidence about a danger to a challenge to the standing of the evaluator. [A Probability of 87 Per Cent, 2262–2264 and 2278–2284]
 
-- **Dataism — Dataisme.** This worldview evaluates entities by their contribution to data processing and promotes information flow as a supreme value. This is more than using data. A limited measurement practice is not necessarily committed to Dataism's ontology or ranking of ends.
-- **From description to value.** Treating organisms or societies as information processes does not entail that maximizing flow is morally best. This is a shift from explanatory model to normative authority. Identify the additional value premise before drawing a recommendation.
-- **Freedom of information versus freedom of expression.** In his contrast, the former privileges data circulation; the latter belongs to people and can include silence. More sharing can therefore conflict with human control over disclosure. Ask whose freedom is being expanded and who can refuse to contribute.
-- **Participation as throughput.** Recording and circulating experience can become the condition under which it appears meaningful. The analytical question is whether human experience matters in itself or only for its contribution to the system. Roholt's account supplies a different test of participation's worth.
-- **Not necessarily hostility toward humans.** Dataism is not simply anti-human: it can serve human aims initially while denying experience intrinsic priority. This makes benevolent entry points and later displacement part of the argument, without portraying every data practitioner as malicious.
-- **The concluding challenge to reduction.** Whether organisms are algorithms, whether life exceeds decision-making, and what could be lost if superior nonconscious processing displaced conscious experience remain open. These concluding questions coexist with earlier assertive formulations; do not resolve the book's internal tension by silently weakening or endorsing one side.
-- **Truth of a worldview versus power of its institutions.** A doctrine can gain power even if false. Its spread would not validate its ontology. This directly connects to *Nexus*: examine what reproduces the worldview and what could correct it.
-- **Possible futures, not prophecy.** Technological transformation does not imply a single predetermined outcome. Treat any projected loss of human centrality as conditional on specific capabilities, adoption, dependencies, and political choices. No reliable date follows from these scenarios.
+**Whose instructions count?** In the Cortana thought experiment a person resolves to exercise, then wants pizza and television when the time arrives. A conventional alarm can be silenced. An assistant that knows how to induce compliance with the earlier resolution could make reversal difficult while claiming perfect fidelity to its user. Further knowledge of both desires sharpens the conflict over which to serve. [From Oracle to Sovereign, 2348–2350]
+
+### 10. The Ocean of Consciousness
+
+**Which capacities get selected.** Techno-humanism would preserve the central place of human beings by enhancing them. The range of minds being studied already reflects a selection. The review by Joseph Henrich, Steven Heine and Ara Norenzayan cited here found heavy dependence on participants from a narrow set of societies, often university students. A second selection occurs when institutions decide what deserves improvement. [2402–2404 and Gap the Mind, 2412–2420]
+
+**A successful intervention can narrow the repertoire.** An attention aid might be valued where a quick, firm decision matters. If institutions reward decisiveness everywhere, using it more widely could diminish the tolerance for doubt or contradiction that other situations need. This possible cost of selecting a trait remains conjectural. [2476–2478]
+
+**The criterion itself becomes adjustable.** Suppose Romeo and Juliet could redirect their affections and so avoid their suffering. A technology for satisfying the will would also have become a means of changing what is willed. If the present will is the final source of value, which desire authorizes the redesign of the others? [The Nail on Which the Universe Hangs, 2498–2500]
+
+### 11. The Data Religion
+
+**A proposed measure of value.** In Dataism, worth tracks contribution to data processing. This goes beyond using information to get something people already value. More processors, more varied processors, more links and freer movement along existing links can each raise capacity. They can also pull apart. Roads may join cities while travel remains obstructed. Adding more and different participants may make free exchange harder. [2508 and History in a Nutshell, 2572–2582]
+
+**Who has the freedom.** Freedom of expression includes keeping a thought private. Giving priority to the circulation of information can make the very same silence an obstacle. When connection becomes an obligation, even an unwilling participant is supposed to join. The contrast between a private diary and photographing an elephant, posting the picture and watching for reactions locates the change in an ordinary practice. In the second ideal, circulation is what gives the event significance. [Information Wants to be Free, 2606–2610, and Record, Upload, Share!, 2634]
+
+**An internal reversal.** The pursuit of health and happiness may invite systems able to handle more data than any person can. If maximizing processing becomes the end, human well-being can lose the priority that first justified building them. A doctrine can acquire institutional power while its account of life remains doubtful. Even success at every known decision task would leave unanswered what is lost when conscious experience disappears, whether deciding exhausts the meaning of feeling and whether organisms are entirely algorithmic. [A Ripple in the Data Flow, 2678–2694 and 2698–2710]
 
 ## Worked Example
 
-**Genetic risk becomes a reason to act**, reconstructed from chapter 9, PDF pp. 393–395. Angelina Jolie's publicly reported preventive surgery is the example of medical information acquiring authority even when someone feels physically well. Separate the reported event from Harari's interpretation that authority is shifting toward algorithms.
+**Who gets to hear about the open road?** [Ch. 9, From Oracle to Sovereign, 2336–2340]
 
-The informational relation brings an otherwise invisible risk into view; the decision still concerns how to live with that risk. Another person with the same finding could choose differently. A further hypothetical genetic influence on risk judgment then complicates the scenario: that further scenario is not a medical finding about Jolie or a validated diagnostic pathway.
+1. **Oracle.** Other drivers report congestion. At a junction the driver expects to turn right and Waze recommends left. Better arrival times may teach the driver to trust that recommendation. The driver still turns the wheel.
+2. **Agent.** In the imagined extension to a self-driving car, the passenger chooses an end. The fastest trip, the most scenic route and the least pollution are distinct instructions. The system can execute any one of them without asking again at each junction.
+3. **Sovereign.** Suppose almost everyone follows the same advice. Route 1 is congested and route 2 is open. Broadcasting that fact to everyone could block route 2 as well. Telling only half the drivers about it might relieve route 1 while keeping route 2 moving. Now the system decides who receives the opportunity to divert.
 
-The critical lesson for this library is to trace how evidence informs a choice and when an institution treats it as overriding the chooser. Receiving a test result, choosing surgery, and losing autonomy are not equivalent events. The book supplies no adequate basis here for individual risk estimates, treatment advice, or claims about a real person's inner feelings; its interpretation should not erase her agency.
+The last change can occur even when every driver still steers. The report alters the situation it describes because the recipients act on it together. Selecting its recipients distributes a scarce advantage. The common dependence and selective disclosure are assumptions of the thought experiment. The example establishes no contemporary product behavior.
 
 ## Decision Rules & Judgment
 
-- When a future is asserted, identify the technical premise, adoption mechanism, distribution of access, and institutional choice; distinguish pursuing it from achieving it.
-- When someone says a system “knows me better,” specify the predicted variable and validation context before inferring authority over life choices.
-- When information informs a decision, distinguish assistance, delegated execution, binding judgment, and the power to set ends. These are editorial diagnostic distinctions, not a Harari taxonomy.
-- When an algorithmic account of humans appears, attribute the strong claim and retain the unresolved consciousness/reduction questions.
-- When usefulness falls, do not infer diminished moral worth or inevitable loss of rights; inspect the political premises of that forecast.
-- When preferences are changed, assess relief, coercion, reflection, and control over future revision rather than appeal to an unmediated authentic self.
-- When a practice uses data, test whether data processing is a bounded means or the criterion of value before calling it Dataism.
-- When using the book's science or history, distinguish reported evidence from Harari's inference; seek primary evidence for a claim that must stand independently.
-
-### Connection and tension with the existing authors
-
-These are **editorial comparisons**, not a consensus or a documented exchange among the authors.
-
-| Pairing | Tension that changes analysis | Diagnostic question |
-|---|---|---|
-| Ihde / Verbeek + Harari | Mediation co-constitutes subjects and agency already; a transfer narrative can misleadingly posit a previously unmediated sovereign person. | What specific capacity or authority has changed, relative to which existing mediation? |
-| Kudina + Harari | Humanist/Dataist narratives concern broad shifts in authority; the hermeneutic lemniscate investigates situated, reciprocal changes in meaning. A local change need not instantiate a civilizational replacement. | How do people appropriate, resist, or revise the meaning of “improvement” in this encounter? |
-| Roholt + Harari | Output, felt pleasure, and contribution to data flows do not exhaust fulfilling, worthwhile, developed participation. Harari's own reduction questions create a point of contact. | What would disappear from making, learning, caring, or being together if only the output remained? |
-| Feenberg + Harari | Forecasts about obsolete individuals need an account of institutional power, collective organization, and alternatives. | Who could alter the technical arrangement and the criteria assigning people value? |
-| Nexus + Homo Deus | The former foregrounds networks and correction; the latter asks whose life and experience count within them. Neither proves the other's speculative conclusions. | Can a network correct its predictions while remaining committed to a contested image of the human good? |
+- A collective project can shape present institutions while excluding most people and never achieving its end.
+- Before treating a practical directive as settled, separate the value it invokes from the factual claim needed to apply it. A failed claim removes that argument for the directive.
+- Distinguish what was felt throughout an interval from what is remembered when choosing to repeat it. A better ending can reverse the ranking.
+- Trace who sets a goal, who executes it and who allocates opportunities among people pursuing competing goals. A transfer at one point need not imply a transfer at the others.
+- When a service honors an earlier intention against a present wish, the means of withdrawing the earlier instruction matter.
+- When the standard of improvement can itself be redesigned, satisfying the resulting preference cannot settle why that version of the person was chosen.
 
 ## Key Takeaways
 
-1. Explain the transfer of a specific kind of authority; assistance alone does not establish it.
-2. Distinguish Harari's reconstruction of Dataism from his critical questions and from scientific consensus.
-3. Analyze who defines enhancement and which experiences or forms of participation its metric misses.
-4. Keep historical cases, philosophical inferences, and future scenarios separately attributable.
-5. Use scenarios to expose present choices without converting them into predictions of inevitability.
+1. The success of an arrangement for a system and its value to a conscious participant can diverge.
+2. Authority can move through repeated, useful assistance and shared reliance.
+3. A power to predict what someone will choose leaves open which choice should govern.
+4. Using data for a human end and making data circulation the end have different implications for privacy and participation.
+5. The scenarios expose choices. Their occurrence and the reduction of life to computation remain open.

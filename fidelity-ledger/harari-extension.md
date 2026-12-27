@@ -1,5 +1,7 @@
 # Harari extension — 2026-09-17
 
+> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The current *Homo Deus* reading uses the English EPUB. The earlier page numbers identify the retired translation only. The earlier record follows.
+
 ## Purpose and architecture
 
 Extend the analyst from everyday mediation to institutional power and changing understandings of human life. Followed the destination's existing root skill, one sibling reference per book, task-triggered loading, and separate fidelity-ledger architecture. Preserved all six original references, the discovery symlink, and the existing uncommitted AGENTS.md edit. That unrelated edit is not part of this publication.

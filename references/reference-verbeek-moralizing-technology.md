@@ -19,15 +19,17 @@ Technologies participate in moral life by shaping actions, interpretations, resp
 ### 5. Morality in Design, p. 90
 
 - **Design as material ethics.** Design choices help organize how people will act and experience the world. Ethical responsibility extends beyond defects, safety, or malicious intent to the mediating role of an ordinarily functioning product. Assess explicit behavioral steering and implicit moral effects.
-- **Sustainable technology and rebound effects.** Efficient equipment can invite more intensive use, avoidance, or workarounds. Evaluate the relation between artifact and behavior, not only the efficiency of the component. The book's energy and waste examples illustrate a mechanism; their aggregate empirical claims are not present-day measurements.
+- **Sustainable technology and rebound effects.** Lower energy per wash can accompany more cycles with smaller loads. An automatic lighting control can be bypassed when occupants want to decide when to turn the lights on. One effect operates through increased use, the other through evasion. A component rating alone measures neither. [Ch. 5, p. 93, PDF 104]
 - **Scripts, inscriptions, and appropriation.** A script is not simply the designer's intention stored in matter. Its actual form emerges from design, material possibilities, user interpretation, and context. Artifacts may delegate work to users, and effects can occur without deliberate inscription.
 - **Anticipating mediations.** Connect design and use through informed imagination, comparison with existing practices, scenarios, simulations, prototypes, and engagement with stakeholders. These methods help disclose plausible relations; multistability prevents a guarantee that the intended conduct will follow.
 - **Constructive Technology Assessment (CTA).** Bring development and its selection environment into contact. Stakeholder involvement must also address how a technology will mediate participants' practices and interpretations. [Chapter 5: mediation-oriented extension of CTA] Asking people whether they want a feature is narrower than examining how it changes their situation.
-- **Script logic and user logic.** Following Jelsma, distinguish the behavior invited by a configuration from how people interpret and appropriate it. Investigate both. A technically coherent script can fail because the practical logic of use differs, and use can introduce ethically important effects absent from the brief.
+- **Script logic and user logic.** The behavior invited by a design and the way people appropriate it can diverge. Jelsma’s eight-step method starts with existing scripts and rewrites them with possible user responses in view. The five decisions below belong to a broader integration of approaches. [Ch. 5, pp. 114–118]
 - **Mediation and Value Sensitive Design (VSD).** Conceptual, empirical, and technical investigations can be enriched by an account of changing practices and subjectivity. Analyze the values at issue, how they become concrete requirements, and how the resulting technology changes the conditions under which those values are understood.
+
+In a historical browser redesign, investigation of cookie defaults and available explanations led to three different interventions. Peripheral awareness could make the activity noticeable. Information could clarify particular cookies. Controls could let someone act. User responses then informed revision. Treating those features as the completed ethical result would overlook how they enter future practices. [Ch. 5, PDF 126–127]
 - **Metamediation.** Intended mediations themselves have further mediating effects. A system designed to improve driving behavior may affect decisions about when to drive. Examine the practice that grows around an intervention rather than evaluating only the immediate target behavior.
 
-**Four loci of moral assessment**, from the chapter's augmentation of stakeholder analysis:
+**Four loci of moral assessment in an augmented stakeholder analysis** [ch. 5, pp. 117–118]
 
 | Locus | What must be assessed |
 |---|---|
@@ -37,7 +39,7 @@ Technologies participate in moral life by shaping actions, interpretations, resp
 | Eventual outcomes | What actually occurs after use, including appropriation and effects beyond the original target |
 
 - **Responsibility, freedom, democracy.** These are also transformed by mediation. Identify how responsibilities move, what forms of freedom remain or emerge, and how people participate in shaping the rules embodied in a design. Their mediated character is a reason for examination, not permission to disregard them.
-- **Five-step design integration.** Decide whether to deliberately moralize the design or examine its implicit mediation; articulate values and possible material embodiments; anticipate script logic, user logic, and metamediation; assess the four loci with stakeholders and attention to subjectivity; choose a design provisionally and revise in light of actual use. This reconstructs the chapter's sequence, not a prediction algorithm.
+- **Five design decisions.** (1) Decide whether to pursue an explicit moral aim or assess the implicit effects of a maturing proposal. (2) For an explicit aim, articulate interacting values and alternative embodiments. (3) Anticipate technical invitations, situated appropriation and the further effects of the intended mediation. (4) Evaluate the resulting relations with stakeholders, including how they shape the subjects who will choose. (5) Treat selection as an experiment. Unexpected interpretations or uses can require revision. [Ch. 5, PDF 128–129]
 - **Eternally Yours.** Technical, economic, and psychological product lifetimes can diverge. Materials that age well, accessible repair, and engaging operation can encourage attachment. A design hypothesis about attachment must still be evaluated in use and in relation to its wider environmental effects.
 
 ### 4. Technology and the Moral Subject, p. 66
@@ -55,7 +57,7 @@ Technologies participate in moral life by shaping actions, interpretations, resp
 - **Humanist subject–object separation.** Conventional pictures of a free subject judging inert objects conceal the material organization of moral life. Challenging that separation requires neither worship of technology nor denial of the significance of people.
 - **Obstetric ultrasound.** A sonogram does not merely add information. It presents the fetus in particular ways, reorganizes relations with expectant parents, and turns aspects of pregnancy into occasions for choice. Declining a test can also become a decision for which people feel responsible.
 - **Nonhumanist/amodern ethics.** Include the material conditions of moral activity while retaining reflection and accountability. “Nonhumanist” here does not mean hostility to human welfare; it challenges the assumption that morality is exclusively accomplished by independent human subjects.
-- **Sloterdijk's challenge.** The discussion of humanism and its formative media broadens attention from texts to technological environments. Keep the distinctions among cultivating humanity, material mediation, and speculative biological transformation. The chapter is not an endorsement of every intervention called posthumanist.
+- **Sloterdijk’s challenge.** Media involved in the formation of human beings extend beyond the texts traditionally associated with humanism. Acknowledging that formation leaves open which specific interventions are desirable.
 
 ### 3. Do Artifacts Have Morality?, p. 41
 
@@ -67,7 +69,7 @@ Technologies participate in moral life by shaping actions, interpretations, resp
 
 ### 6. Moral Environments: An Application, p. 120
 
-- **Ambient Intelligence.** Responsive environments can shape conduct from the background through sensing, interpretation, and adjustment. Examine both their barely noticed operation and the models of users they enact. The book's predictions about particular systems remain historical.
+- **Ambient Intelligence.** Responsive environments shape conduct through sensing, interpretation and adjustment. The less attention their operations demand, the easier it is for the assumptions about users embodied in them to go unnoticed.
 - **Persuasive Technology.** Feedback and tailored interaction may invite changes in conduct and attitudes. Assess the purpose, means, and effects, including implicit mediation beyond the intended persuasion. Successful behavior change is not a sufficient moral justification.
 - **Persuasion, forcing, and seduction.** Reason-responsive feedback differs from physical constraint and from noncognitive attraction. The distinction clarifies how an intervention works and how people can relate to it. Actual designs can combine these modes; classification does not settle legitimacy.
 - **Moral laziness and technocracy objections.** Taking over a task can displace reflection, yet material support can also sustain responsible action. Ask what judgment is being offloaded, what competence remains, whose values govern the environment, and how affected people can contest or reshape it.
@@ -78,7 +80,7 @@ Technologies participate in moral life by shaping actions, interpretations, resp
 - **Cyborg intentionality: `(human / technology) → world`.** Physical integration that forms a hybrid differs from ordinary use of an embodied artifact. The distinction concerns how the relation is constituted; it does not imply that a person with an implant is less worthy or less human in moral standing.
 - **Composite intentionality: `human → (technology → world)`.** Human directedness engages the technology's own selective access to or construction of a world. Analyze the technological operation inside the presentation instead of treating the relation between device and world as an unexplained dash.
 - **Augmented intentionality.** Extended exposures, for example, disclose a temporal presentation beyond ordinary human seeing. Ask which features are retained through the instrument's operation and which transient features disappear.
-- **Constructive intentionality.** Technical arrangements can produce a perceptual presentation with no equivalent original in ordinary experience, as in the stereographic artworks discussed in the chapter. Distinguish revealing otherwise inaccessible features from constructing a novel experienced configuration.
+- **Constructive intentionality.** Technical arrangements can produce a perceptual presentation with no equivalent original in ordinary experience, as in the stereographic artworks. Distinguish revealing otherwise inaccessible features from constructing a novel experienced configuration.
 - **Composite morality.** Technological interpretation and human evaluation can jointly organize moral action. This extends the analysis of mediation; it is not a claim that a system can independently supply legitimate moral conclusions.
 
 ### 8. Conclusion: Accompanying Technology, p. 153
@@ -89,9 +91,9 @@ Technologies participate in moral life by shaping actions, interpretations, resp
 
 ## Worked Example
 
-**Obstetric ultrasound**, reconstructed from the preface and chapter 2, changes the situation of expectant parents. Reflected sound is translated into an image that requires interpretation. A visible fetus can be encountered as a child with whom a relationship is developing and as a potential patient whose condition calls for further decisions. The mother and parents also acquire new roles within that presentation and its clinical setting.
+**A deliberately limited scan.** The parents in the preface wanted to learn the age of the unborn child and declined additional screening. During the encounter they found themselves studying the operator’s face for signs of concern. Even the refusal had become a choice for whose consequences they felt responsible. The same technology could make a child visible as a future member of the family and as a potential patient. [Preface, PDF 8, and ch. 2]
 
-In the limited-scan episode, refusing additional information does not necessarily remove the felt responsibility to decide. [Verbeek, preface and chapter 2; autobiographical case] The availability of tests already helps structure the choice. An artwork in the examination room provides another interpretive setting for thinking about disability and the child's life. The example shows that material, visual, institutional, and interpersonal elements jointly mediate moral meaning; it does not prescribe a reproductive decision or establish current clinical guidance.
+An owl print in the room mattered because the couple recognized it and knew that its artist had Down syndrome. It opened a way to imagine a life beyond the framing of risk and decision. The meaning of the print depended on their prior acquaintance with it. The image on the wall, the monitor, the operator and the couple’s knowledge all participated in the encounter. This autobiographical episode establishes no general reaction among parents. [Preface, p. vii]
 
 ## Decision Rules & Judgment
 

@@ -39,7 +39,7 @@ Kiran supplies four perspectives on the two-sided character of mediation. Apply 
 
 ### 2. Why Postphenomenology Needs a Metaphysics — Lenore Langsdorf, pp. 45–54
 
-- **Implicit metaphysics.** Empirical inquiry already relies on assumptions about what exists and how things persist or change. Langsdorf argues for making these assumptions explicit, drawing on pragmatist and process-oriented thought. Avoid treating a refusal of foundational certainty as proof that no ontological commitments remain.
+- **Implicit metaphysics.** Empirical inquiry still relies on assumptions about what exists and what can change. If participants in a relation acquire their identities through the encounter, a metaphysics of fixed substances misses the process by which each is constituted. A relational metaphysics makes that commitment explicit. [Ch. 2, p. 53, lines 660–669]
 - **Event and process orientation.** Interactions and potential consequences can be more informative than descriptions of fixed substances. In an analysis of an evolving technical practice, ask what must persist for it to remain that practice and what changes constitute a new relation. This is Langsdorf's intervention, not an uncontested field requirement.
 
 ### 3. What Robotic Re-embodiment Reveals about Virtual Re-embodiment — Kirk M. Besmer, pp. 55–71
@@ -50,8 +50,8 @@ Kiran supplies four perspectives on the two-sided character of mediation. Apply 
 ### 4. Thinking Technology with Merleau-Ponty — Aud Sissel Hoel and Annamaria Carusi, pp. 73–84
 
 - **Later Merleau-Ponty and indirect ontology.** Expressive and relational resources in the later work explain how symbolisms and artifacts contribute to a world becoming accessible. [Hoel and Carusi, pp. 73–84] Do not restrict his relevance to the familiar early account of bodily tool incorporation.
-- **The measuring body.** Hoel and Carusi name a perceptual, symbolic, and technologically distributed system that supplies standards for encountering the world while being shaped by what it encounters. **Flesh**, **in-each-otherness (Ineinander)**, and the **circuit** emphasize this reciprocal formation. Measurement here exceeds numerical recording: tools and symbolisms help institute a style of seeing and knowing.
-- **Instruments as productive of intelligibility.** Investigate how an instrument changes the relation in which something can be expressed and known. “An extension of the senses” can be too weak a description. The chapter is a conceptual resource for mediation, not evidence about the accuracy of a particular instrument.
+- **The measuring body.** A measuring body is a perceptual, symbolic, and technologically distributed system that supplies standards for encountering the world while being shaped by what it encounters. **Flesh**, **in-each-otherness (Ineinander)**, and the **circuit** emphasize this reciprocal formation. Measurement here exceeds numerical recording: tools and symbolisms help institute a style of seeing and knowing.
+- **Instruments as productive of intelligibility.** An instrument can change the relation in which something becomes expressible and knowable. Describing it only as an extension of an existing sense presupposes that the object of knowledge was already available in that form.
 
 ### 5. Movies and Bodies — Marie-Christine Nizzi, pp. 85–104
 
@@ -67,7 +67,7 @@ Kiran supplies four perspectives on the two-sided character of mediation. Apply 
 ### 8. Tracing the Tracker — Yoni Van Den Eede, pp. 143–157
 
 - **Self-tracking as mediated self-relation.** The person is both involved in measuring and encountered through the resulting measurements. The tracker helps constitute the object called “my performance,” rather than merely revealing a pre-existing transparent self. Examine which aspects of life become trackable and authoritative.
-- **Data double.** A quantified presentation requires translation and interpretation. Distinguish bodily experience, the constructed record, and the apparent trainer or coach that addresses the user through norms. These perspectives may conflict without one simply being an unmediated original.
+- **Data double.** A walker familiar with a pedometer can estimate the amount of walking from a route and time spent. The displayed 8,235 steps partly correspond to that familiarity, yet the precise count is something the person ordinarily never experienced while walking. Even with measurement error, this new presentation can feed back into bodily activity. The apparent precision of the display and the truth of the self-understanding are separate issues. [Ch. 8, lines 1642–1648]
 - **Background and cultural conditions.** Sensors, platforms, lifestyle norms, and data infrastructures belong in the account. A projected “exoself” is discussed speculatively; do not report it as an established empirical finding or equate the data double with the whole person.
 
 ### 9. A Century on Speed — Søren Riis, pp. 159–174
@@ -78,7 +78,7 @@ Kiran supplies four perspectives on the two-sided character of mediation. Apply 
 ### 10. Searching for Alterity — Frances Bottenberg, pp. 175–189
 
 - **Humanoid-robot encounters.** Interviews with Bina48 reveal how participants work to establish, lose, and restore an interaction. Gaze, responsiveness, and the language of impairment or malfunction shape the encounter. Analyze both the machine's contribution and the human effort that sustains quasi-otherness.
-- **Robo-etiquettes.** Emerging conventions concern how to interact with an unusual counterpart. An apparently relational response does not demonstrate machine consciousness, and disrupted conversation need not be explained solely as defective human social behavior. The chapter explores encounters and possibilities rather than certifying a robot's moral status.
+- **Robo-etiquettes.** Emerging conventions organize the discomfort of addressing an unusual counterpart. A disrupted conversation can disclose unsettled roles. Taking a machine as a partner in the exchange leaves open what capacities it has.
 
 ### 11. Postphenomenology of the Robot Medical Student — Chris Kaposy, pp. 191–202
 
@@ -93,12 +93,12 @@ Kiran supplies four perspectives on the two-sided character of mediation. Apply 
 ### 13. Towards a Hermeneutics of Unveiling — Jan Kyrre Berg Friis, pp. 215–226
 
 - **Interpretive conditions.** Imaging must be understood through acquired expectations, context, and the conditions that make something visible as significant. An image's apparent clarity does not eliminate the possibility that something important goes unnoticed.
-- **Experience and empirical correction.** Reflection on experience alone may miss influences on interpretation and action. Friis calls for engagement with empirical and experimental findings. His stronger general claims about human conduct should remain attributed arguments rather than universal psychological laws.
+- **Experience and empirical correction.** An influence on interpretation can escape notice in the very experience it helps organize. Experimental inquiry can disclose what reflection alone misses. The broader reach of those findings remains a further question.
 
 ### 14. Making the Gestalt Switch — Andrew Feenberg, pp. 229–236
 
 - **Reification.** Technical rationality can organize people and social conditions as manageable objects. A close description of an individual interface may fail to show this organization. Shift attention toward how objects and systems are socially constructed and who can alter that construction.
-- **Instrumentalization theory; dereification.** Feenberg seeks a more fluid relation between rational disciplines, systems, artifacts, and the demands of lived experience. Material performance and cultural meaning must be understood together. Institutional power and collective possibilities require more than a claim that users can appropriate artifacts differently.
+- **Instrumentalization theory and dereification.** A form imposed by a technical system, bureaucracy or market can become an object of public dispute. The stronger political claim is that deep democracy must open rational orders themselves to transformation. Adapting individually within an imposed order leaves that question of power open. [Feenberg, ch. 14, lines 2648–2652]
 - **Critical challenge.** Pluricultural interaction may create openings, but the route from that possibility to democratic change needs explanation. Name the institutions, decisions, and affected people that connect a local mediation to a political claim.
 
 ### 15. Postphenomenology with an Eye to the Future — Diane P. Michelfelder, pp. 237–245
@@ -113,9 +113,9 @@ Kiran supplies four perspectives on the two-sided character of mediation. Apply 
 
 ## Worked Example
 
-**Cell-phone use while driving**, reconstructed from the field guide, shows why transparency alone is insufficient. A practiced driver may embody the car, and a familiar phone may be easy to operate. During a compelling conversation, however, the distant interlocutor can occupy the foreground while the immediate driving situation recedes. The interface's ease does not establish compatibility between the two activities.
+**An ordinary conversation in a moving car.** The ease with which a driver can handle a familiar phone leaves open what occupies the foreground. In Rosenberger’s interpretation, a sedimented way of attending to conversation brings the distant interlocutor forward even when the hands are free. That interpretation connects the reported performance findings with a case for stronger restrictions. [Rosenberger and Verbeek, field guide, pp. 38–39, lines 519–534]
 
-Field composition names the reorganization; sedimentation explains why a familiar phone relation is readily taken up and maintained. Compare specific tasks, modes of communication, and circumstances before generalizing. This is a philosophical reconstruction of an attentional mechanism, not a substitute for present safety evidence or a numerical estimate of crash risk.
+**Wellner’s objection, as presented in the field guide.** A practiced person might develop multi-attention, a way of sustaining more than one task. In that reading a familiar phone relation need not always pull attention away in the same manner, and the inference to greater regulation is contested. These are rival readings of habituation and its variability. The objection itself supplies no demonstration of safe driving. [Ch. 1, p. 39, line 534]
 
 ## Decision Rules & Judgment
 
@@ -125,7 +125,6 @@ Field composition names the reorganization; sedimentation explains why a familia
 - When a case concerns an institution, add Feenberg's questions of objectification and the power to redesign.
 - When a case concerns good life or attention, include Borgmann's challenge: variation alone does not settle significance.
 - When describing robots or cyborgs, separate experienced quasi-otherness, bodily integration, conscious agency, and moral responsibility.
-- When citing this collection, identify the chapter author. Preserve objections rather than averaging them into consensus.
 
 ## Key Takeaways
 

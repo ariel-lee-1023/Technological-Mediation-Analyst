@@ -1,5 +1,7 @@
 # Source and coverage ledger
 
+> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The current *Homo Deus* reading uses the English EPUB. The earlier page numbers identify the retired translation only. The earlier record follows.
+
 This is maintainer documentation, separate from the runtime references. It records provenance, editorial selection, and limits; the host's topic triggers load only source references (six initially; eight after the Harari extension).
 
 ## Build decisions

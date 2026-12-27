@@ -25,10 +25,12 @@ The useful unit is a person acting and perceiving with a technology in a cultura
 ### 6. Program Two: Cultural Hermeneutics
 
 - **Technology transfer: technologies as cultural instruments.** Importing a device does not import an entire practice intact. Meaning, skill, infrastructure, maintenance, social organization, and purposes affect what the imported object becomes. Ask what the receiving context actually does with it before declaring either success or failure.
-- **Neocolonialism and the failure of transfer.** An apparently technical transfer can reorganize dependence and privilege the exporting culture's institutions. Analyze the supporting system and whose competence becomes authoritative. Do not turn the book's historical examples into timeless generalizations about national or cultural groups.
+- **Neocolonialism and the failure of transfer.** An apparently technical exchange can reorganize dependence and privilege the exporting culture’s institutions. Transfer can also be selective. The reception of clock technologies and of multihull shipbuilding figure in different histories of resistance or neglect. These are situated historical interpretations. [Ch. 6, lines 4337–4346]
 - **“Controlling” technology.** The question is misleading when it imagines one autonomous technological trajectory confronting one unified humanity. Disaggregate the actors, infrastructures, purposes, and possible modifications. This does not deny power; it locates the relations through which control is attempted and resisted.
 - **Technology-culture embeddedness as multistable.** A material configuration can support several relatively stable relations in different contexts. Neither its identity nor its effects follow exhaustively from designer intention. Stability remains materially and culturally constrained; an unlimited list of imagined uses does not establish a viable alternative.
-- **Variational analysis.** Vary perspective or practice to disclose the structure of possibilities. The Necker cube motivates a search beyond the first familiar interpretation, rather than licensing a claim that reality is arbitrary. In practical analysis, specify what would have to change for a proposed alternative to become stable.
+- **Variational analysis.** Reversing the near and far corners of a Necker cube gives two familiar appearances. A different instruction changes what counts as a surface. Let the central parallelogram be the nearest facet of a transparent cut gem and the six-sided perimeter its distant outline. The surrounding lines now delineate sloping facets. The figure no longer needs to be a cube at all. The change in interpretation relies on what the same marks can sustain. [Ch. 6, Fig. 9, lines 4205–4224]
+
+**A chart on the water.** A spire appears to the left of a radio tower. The chart shows two marks with the right relation, but a similar pair may be visible from another position. Reading the chart and locating oneself bodily have to correct one another. A proposed combined display is a possibility for addressing the discrepancy. It is distinct from the observed navigation problem. [Ch. 6, lines 4303–4315]
 - **Varieties of technological experience; Adam and Eve's culinary revolution.** Differences between bodily technique, artifacts, and cultural practices must be investigated together. A culture with fewer artifacts can have sophisticated skills. Avoid ranking ways of life by equipment count or assuming that acquiring an artifact eliminates every earlier practice.
 
 ### 2–4. Lifeworld foundations, praxis, and perception
@@ -51,7 +53,7 @@ The useful unit is a person acting and perceiving with a technology in a cultura
 ### 7. Program Three: Lifeworld Shapes
 
 - **Pluriculturality** describes a technologically mediated cultural plurality especially associated here with image-technologies. Images bring distant practices into local life while transforming their presentation. It is an inclination of a technological configuration, not a guarantee of tolerance, democracy, or equal access.
-- **Decisional burden.** New capabilities turn previously unchosen events into matters for choice and responsibility. Life-support and reproductive technologies are the book's examples. Analyze who must now decide, what declining intervention means, and which institutions distribute the burden; more options do not automatically mean less pressure.
+- **Decisional burden.** Life-support and reproductive technologies can turn previously unchosen events into matters for choice and responsibility. Even declining intervention takes on a new meaning once the alternative is available.
 - **Materializing the conceptual.** Computer graphics can turn mathematical relations into perceptible patterns, enabling experimental exploration beyond calculation alone. Image-technologies also give imaginative variations new perceptible forms. Examine what this return to perceivability makes investigable and how it transforms earlier mathematical or artistic practices; this is not a general claim that every conceivable invention will be realized.
 - **Oscillatory phenomena** are amplified collective actions and reactions associated with mass communication and movement. This is a historical interpretive category. To apply it to a present platform, supply evidence of transmission and response rather than simply renaming popularity or controversy.
 
@@ -63,9 +65,9 @@ The useful unit is a person acting and perceiving with a technology in a cultura
 
 ## Worked Example
 
-**Seeing the moon through a telescope** reconstructs the book's perceptual analysis. Begin with the moon situated in a surrounding night sky. The observer learns to position and focus a telescope; when the device works well, attention goes through it toward lunar features. Those details are amplified, while the surrounding sky is excluded from the narrow field. Setting the instrument aside restores another relation, rather than revealing that the mediated one was simply false.
+**Seeing the moon through a telescope.** To bring lunar mountains close is also to lose the moon’s ordinary place in the expanse of sky. The change goes beyond adding detail. As magnification increases the focal plane narrows, depth diminishes and the observer appears to occupy a different position relative to the moon. [Chs. 3 and 5, lines 1604–1610 and 2363–2386]
 
-If observation shifts to a spectrographic display, the investigator must read an instrumental transformation that no longer resembles ordinary moon-watching. The useful question changes from “How much more can I see?” to “What translation makes this phenomenon readable, and what expertise supports the inference?” Both relations can disclose real features. Neither exhausts the world or supplies its own interpretation.
+The optical field suggests nearness. The rest of the body remains where it was. This mismatch lends the first view an air of unreality. Practice diminishes the unfamiliarity as looking through the instrument becomes habitual. It does not restore the excluded sky or transport the whole sensing body. Amplification and reduction belong to one transformation.
 
 ## Decision Rules & Judgment
 
@@ -75,7 +77,7 @@ If observation shifts to a spectrographic display, the investigator must read an
 - When behavior differs across settings, investigate cultural embedding, skill, and infrastructure before attributing an essential effect to the artifact.
 - When someone proposes a different use, ask whether it can become a supported, stable practice rather than an isolated possibility.
 - When a capability expands choice, look for the new obligation to decide and for people unable to access, refuse, or sustain the option.
-- When making a cultural or environmental claim, distinguish the book's interpretive proposal from evidence needed about present conditions.
+- A familiar way of looking can conceal the transformation that makes the view possible. Recovering the initial contrast can disclose it again.
 
 ## Key Takeaways
 

@@ -178,15 +178,17 @@ Harari remains a distinct, critically examined contributor. His arguments extend
 | Source | Distillation and contribution |
 |---|---|
 | **Nexus: A Brief History of Information Networks from the Stone Age to AI** — Yuval Noah Harari, Random House, 2024 | [Nexus](references/reference-harari-nexus.md): information as connection, truth and order, stories and bureaucracy, trust, authority, self-correction, and conditional computer politics |
-| **Homo Deus: A Brief History of Tomorrow** — Yuval Noah Harari; consulted as *Homo Deus: Masa Depan Umat Manusia*, translated by Yanto Musthofa, Pustaka Alvabet, 2018 | [Homo Deus](references/reference-harari-homo-deus.md): algorithmic authority, humanism, Dataism, data-mediated self-understanding, enhancement, and conditional futures |
+| **Homo Deus: A Brief History of Tomorrow** — Yuval Noah Harari, translated by the author, HarperCollins e-books, September 2016, ISBN 9780062663177 | [Homo Deus](references/reference-harari-homo-deus.md) examines the transfer of authority, conflicting preferences, humanism, enhancement and Dataism. |
 
-The new references provide source locators, diagnostic questions, one reconstructed example per book, and explicit tensions with existing authors. They distinguish historical evidence reported by Harari, philosophical arguments, normative proposals, and speculative scenarios. The two books together connect how information organizes institutions with whose experience and purposes count within them.
+Who decides which drivers learn about an open road? The English edition of *Homo Deus* follows a route suggestion into a decision about distributing time. *Nexus* asks who selects the next video and what the count of views can establish. The references keep historical observations separate from those imagined changes of authority.
+
+See the [source review](fidelity-ledger/source-review-2026-12-27.md) for passage locations and the [allocation table](fidelity-ledger/allocation-2026-12-27.md) for body lengths, complete file sizes and the reasons for each allocation.
 
 ## Coverage and validation
 
 ### What kind of distillation this is
 
-Structure rather than chapter recap. Each reference preserves named concepts, defines key terms, reconstructs one source example, and ends with decision rules and takeaways. The [coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) records what was retained, compressed, or excluded. The books themselves are not distributed here.
+Each reference preserves named concepts, defines key terms, reconstructs one source example, and ends with decision rules and takeaways. The [coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) records what was retained, compressed, or excluded. The books themselves are not distributed here.
 
 The synthesis distinguishes material agency from consciousness and blameworthiness. Multistability does not become a claim that users can freely reinterpret institutional constraints; acceptance does not become moral justification. Convenience and engagement are evaluated in concrete practices, including effects on other participants.
 
@@ -211,7 +213,7 @@ The canonical skill and references also pass the generated-instruction pattern s
 
 Strongest on human–technology relations, postphenomenological criticism, moral mediation, values in use, design reasoning, qualitative inquiry, and meaningful participation. Contemporary AI cases are applications of these frameworks; the corpus does not establish current model capabilities or causal effect sizes.
 
-Historical clinical and legal examples are philosophical case material, not present guidance. Current scientific, clinical, technical, or jurisdiction-specific facts require separate evidence. The Ihde conversion has OCR losses; substantial missing text in Moralizing Technology was repaired against the matching PDF. The supplied Homo Deus Markdown contained only page markers and image placeholders. Its accompanying 540-page scan was OCRed locally; it is an Indonesian translation, so the English reference is a synthesis through that translation. Exact English wording is not verified. Exact quotations and disputed textual details require consulting the original source.
+The Ihde conversion has OCR losses. Substantial omissions in *Moralizing Technology* were checked against the matching PDF. The current *Homo Deus* reference uses the English EPUB throughout. The September extension audit describes an earlier source. Check exact quotations against the edition in use. Historical examples do not establish present clinical or legal guidance.
 
 ## License
 

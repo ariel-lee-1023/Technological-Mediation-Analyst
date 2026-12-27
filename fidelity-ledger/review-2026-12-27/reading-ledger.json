@@ -1,0 +1,1963 @@
+{
+  "date": "2026-12-27",
+  "coordinate_method": "One-based source lines or PDF leaves. Rejoin the closed window with one space between words, then take normalized_start inclusive to normalized_end exclusive in Unicode characters. The start and end fields identify the first and last line touched. A touched page or interval is not a claim to have read it in full. Token counts cover these text probes only. Empty scans, search listings, visual inspection and planning costs are separate.",
+  "sources": {
+    "00e": {
+      "file": "Homo Deus A Brief History of Tomorrow (Yuval Noah Harari).epub",
+      "sha256": "19d4ac15c8394a403c0c080abf1c4d29702abbae8b7740dbd031d6813d7a53a3",
+      "relation": "replacement",
+      "lines": 4218,
+      "bytes": 3764825,
+      "estimated_extracted_tokens": 223950,
+      "output_budget": 4900,
+      "target": "references/reference-harari-homo-deus.md"
+    },
+    "01": {
+      "file": "Nexus-A-Brief-History-of-Information-Networks-from-the-Stone-Age-to-AI-Yuval-Noa.md",
+      "sha256": "4d56a15832b02e92250606b3a03973f69162658256222056eccff613bd3d2772",
+      "relation": "match",
+      "lines": 6674,
+      "output_budget": 3750,
+      "target": "references/reference-harari-nexus.md"
+    },
+    "02": {
+      "file": "Technology-and-the-lifeworld-from-garden-to-earth-Ihde-Don-1934-.md",
+      "sha256": "7f06eb7f640cd2a8095400f0869f4227cb0901b5150ecb96a67164ad58fb6c96",
+      "relation": "match",
+      "lines": 6529,
+      "output_budget": 4050,
+      "target": "references/reference-ihde-technology-lifeworld.md"
+    },
+    "03": {
+      "file": "Moral-Hermeneutics-and-Technology-Olya-Kudina.md",
+      "sha256": "0c0cd2b8ae65bc8c3dbaab394f13ccb17fb0fd780db1b8ef99c82080b7529c87",
+      "relation": "match",
+      "lines": 1623,
+      "output_budget": 4500,
+      "target": "references/reference-kudina-moral-hermeneutics.md"
+    },
+    "04": {
+      "file": "Distracted-from-Meaning-A-Philosophy-of-Smartphones-Tiger-C-Roholt.md",
+      "sha256": "a259f2d5b1e81380ee3967953394d65581bfee20783e393513bd6b5996961c92",
+      "relation": "match",
+      "lines": 1915,
+      "output_budget": 4650,
+      "target": "references/reference-roholt-distracted-from-meaning.md"
+    },
+    "05": {
+      "file": "Postphenomenological-Investigations-Essays-on-Human-Technology-Relations-Robert-.md",
+      "sha256": "4aad7a339771c859a3d71a91fe1c6d7fce09bd6429fcc36c9f5e28e0c27169b8",
+      "relation": "match",
+      "lines": 3199,
+      "output_budget": 5300,
+      "target": "references/reference-rosenberger-verbeek-postphenomenological-investigations.md"
+    },
+    "06p": {
+      "file": "Moralizing Technology Understanding and Designing the Morality of Things (Peter-Paul Verbeek).pdf",
+      "sha256": "afc4408dedeaad6b364de7705ac408ce3462666e2d05380a8819981a9920c580",
+      "relation": "match",
+      "pages": 195,
+      "lines": 195,
+      "output_budget": 4600,
+      "target": "references/reference-verbeek-moralizing-technology.md"
+    },
+    "07": {
+      "file": "What-Things-Do---Philosophical-Reflections-On-Technology-Agency-And-Design-Peter.md",
+      "sha256": "24960fff16526d3a702d780f7330761754b087b8c7b4e0d4129a58bae34fce49",
+      "relation": "match",
+      "lines": 2604,
+      "output_budget": 4130,
+      "target": "references/reference-verbeek-what-things-do.md"
+    }
+  },
+  "reads": [
+    {
+      "source": "00e",
+      "start": 4150,
+      "end": 4158,
+      "tokens": 83,
+      "reason": "source audit",
+      "question": "Which edition and translator do the publisher's own statements identify?",
+      "normalized_start": 0,
+      "normalized_end": 332,
+      "slice_sha256": "8f6976653303bbc96ea33fd5015b6c27dd2ff4659cd715fcfd1d8dc7c771ea2c",
+      "window": [
+        4150,
+        4158
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 354,
+      "end": 358,
+      "tokens": 332,
+      "reason": "source audit",
+      "question": "What prevents a single decision to halt the pursuit of enhancement?",
+      "normalized_start": 0,
+      "normalized_end": 1330,
+      "slice_sha256": "b63150f8fe40ad0c357e23b2cc99c7994eaf39ccfe927e223ac1f92d5f9c4a87",
+      "window": [
+        354,
+        358
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 378,
+      "end": 382,
+      "tokens": 422,
+      "reason": "source audit",
+      "question": "Can healing turn into enhancement and can the extension be refused?",
+      "normalized_start": 0,
+      "normalized_end": 1690,
+      "slice_sha256": "65cee32e70512f848e0c4c69c4524793ec73e93e45d215ec2ee6a2a87d2f3acd",
+      "window": [
+        378,
+        382
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 386,
+      "end": 390,
+      "tokens": 310,
+      "reason": "source audit",
+      "question": "What makes forecasts self-defeating, and why discuss them at all?",
+      "normalized_start": 0,
+      "normalized_end": 1240,
+      "slice_sha256": "5c3776fb6874e0e2dba0a5a2b4696ee5b996e71df69fed59c8dcc1fb864a62fd",
+      "window": [
+        386,
+        390
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 456,
+      "end": 458,
+      "tokens": 217,
+      "reason": "source audit",
+      "question": "Whose pursuits and which outcomes are being projected?",
+      "normalized_start": 0,
+      "normalized_end": 870,
+      "slice_sha256": "a8c11a52ba12b5c5d315c1875da60eac649e3cdddbfdb0a79262d567c6df7569",
+      "window": [
+        456,
+        458
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 562,
+      "end": 564,
+      "tokens": 390,
+      "reason": "source audit",
+      "question": "How can a well provisioned sow be denied a felt need?",
+      "normalized_start": 0,
+      "normalized_end": 1560,
+      "slice_sha256": "63e71462d02b67b2e9e7d9a9dab1c96b0b6e7af48d5e7bc5d5d95f37490c53a0",
+      "window": [
+        562,
+        568
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 576,
+      "end": 580,
+      "tokens": 165,
+      "reason": "source audit",
+      "question": "What does an algorithm denote?",
+      "normalized_start": 0,
+      "normalized_end": 660,
+      "slice_sha256": "48876664717abbed150847da341b32d018fb2f1ca6f74cd50e2b744ae23b2d8d",
+      "window": [
+        576,
+        580
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 786,
+      "end": 786,
+      "tokens": 182,
+      "reason": "source audit",
+      "question": "Is the explanatory gap between information handling and feeling closed?",
+      "normalized_start": 0,
+      "normalized_end": 730,
+      "slice_sha256": "8e8aedd87ef5502b098014d68173919c92a7b04128d69da9ab3ac21f17dab65b",
+      "window": [
+        786,
+        790
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 910,
+      "end": 912,
+      "tokens": 332,
+      "reason": "source audit",
+      "question": "What must social flexibility and sheer numbers each add?",
+      "normalized_start": 0,
+      "normalized_end": 1330,
+      "slice_sha256": "f8fa1be4409c8f99df782b6b6b5a99264479b8cf62621aaf44e32db8db5d662f",
+      "window": [
+        910,
+        916
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 994,
+      "end": 996,
+      "tokens": 212,
+      "reason": "source audit",
+      "question": "What makes an intersubjective fact resistant to individual dissent?",
+      "normalized_start": 0,
+      "normalized_end": 850,
+      "slice_sha256": "122bb148883640ca2e4b133fa0e54febf58af8c84478b8c66afc765ee5bed7cb",
+      "window": [
+        994,
+        996
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 392,
+      "end": 396,
+      "tokens": 305,
+      "reason": "source audit",
+      "question": "Which kind of prediction changes the system it describes?",
+      "normalized_start": 0,
+      "normalized_end": 1220,
+      "slice_sha256": "fb05de9ba5d0091cded3e944358b625aadf461632430eb35cc612246aecc1a18",
+      "window": [
+        392,
+        396
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 566,
+      "end": 568,
+      "tokens": 245,
+      "reason": "source audit",
+      "question": "Why can older needs persist after husbandry replaces their functions?",
+      "normalized_start": 0,
+      "normalized_end": 980,
+      "slice_sha256": "03e77e91435a37fa21b752faca7d7c520274cc8031cf8675de7ba8f947ff73a2",
+      "window": [
+        566,
+        568
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 582,
+      "end": 582,
+      "tokens": 126,
+      "reason": "source audit",
+      "question": "Which distinction separates an answer from an algorithm?",
+      "normalized_start": 0,
+      "normalized_end": 507,
+      "slice_sha256": "c849e34aa3f217c7cbeb6f297bf1a67ee05f4b946aaf9467570746f5490f0a4d",
+      "window": [
+        582,
+        582
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 914,
+      "end": 916,
+      "tokens": 267,
+      "reason": "source audit",
+      "question": "Which two properties must coincide for large-scale coordination?",
+      "normalized_start": 0,
+      "normalized_end": 1070,
+      "slice_sha256": "7ffe7c86c9d562278ff7a6e6bfa6fa7e323db0bf14d64f4059dc84df5533e2d2",
+      "window": [
+        914,
+        916
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 998,
+      "end": 1000,
+      "tokens": 307,
+      "reason": "source audit",
+      "question": "Can a single seller end the life of a currency?",
+      "normalized_start": 0,
+      "normalized_end": 1230,
+      "slice_sha256": "705fd6838ffbca2a2baf75ba663420e19c2843c6ce12d8426c36d9f5e1157aae",
+      "window": [
+        998,
+        1000
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1120,
+      "end": 1122,
+      "tokens": 376,
+      "reason": "source audit",
+      "question": "Which act continued to have its intended effect after an official disavowal?",
+      "normalized_start": 0,
+      "normalized_end": 1505,
+      "slice_sha256": "eaa84e11698c45bfb6ef81ca09eb030c29c0039f913bf188b881830d2273fc60",
+      "window": [
+        1120,
+        1122
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1128,
+      "end": 1128,
+      "tokens": 167,
+      "reason": "source audit",
+      "question": "What made an incorrect record difficult to escape?",
+      "normalized_start": 0,
+      "normalized_end": 670,
+      "slice_sha256": "42b293a8e45910a75153b0d937bb2245c8cdce6a1ec5ec1de62771aa8771ef03",
+      "window": [
+        1128,
+        1128
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1134,
+      "end": 1134,
+      "tokens": 103,
+      "reason": "source audit",
+      "question": "How did the reports change extraction from farmers?",
+      "normalized_start": 0,
+      "normalized_end": 412,
+      "slice_sha256": "6984a2718e9f75996ca71399f604d2cf941e9a29f3cd4b5c795dd98bfa56366e",
+      "window": [
+        1134,
+        1134
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1304,
+      "end": 1312,
+      "tokens": 204,
+      "reason": "source audit",
+      "question": "Which element of practical direction can be challenged by evidence?",
+      "normalized_start": 0,
+      "normalized_end": 818,
+      "slice_sha256": "276a046bc17eba8c43b5383d442625c7f7583234f05a1f73dc2e12125caefb32",
+      "window": [
+        1304,
+        1312
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1331,
+      "end": 1340,
+      "tokens": 178,
+      "reason": "source audit",
+      "question": "Which premise in the Donation fails and what follows?",
+      "normalized_start": 0,
+      "normalized_end": 712,
+      "slice_sha256": "bf37c1a198f23de807c534c59b71f31b6c477443d9547fc7b0d18c74f559ac8a",
+      "window": [
+        1330,
+        1340
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1408,
+      "end": 1410,
+      "tokens": 160,
+      "reason": "source audit",
+      "question": "What does the bargain remove and what does it offer?",
+      "normalized_start": 0,
+      "normalized_end": 640,
+      "slice_sha256": "805da3c16b4cee09615af028b29803e786182f757ab844e9a1790d0a9cf03fca",
+      "window": [
+        1408,
+        1410
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1436,
+      "end": 1440,
+      "tokens": 375,
+      "reason": "source audit",
+      "question": "Where does credit enter the cycle and what if the venture fails?",
+      "normalized_start": 0,
+      "normalized_end": 1500,
+      "slice_sha256": "fa877a1e97aa30bca8b5b5f7b952a98da4b9ae20f46f933f3494b48994a4fdbf",
+      "window": [
+        1436,
+        1442
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1342,
+      "end": 1342,
+      "tokens": 252,
+      "reason": "source audit",
+      "question": "Which feature of the text dates the alleged decree?",
+      "normalized_start": 0,
+      "normalized_end": 1010,
+      "slice_sha256": "37602bb8b220af8c4da173ce9e23b0af5fb4055418cc8b40f985ac329a0d08ce",
+      "window": [
+        1342,
+        1344
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1412,
+      "end": 1412,
+      "tokens": 105,
+      "reason": "source audit",
+      "question": "What is given up for power?",
+      "normalized_start": 0,
+      "normalized_end": 420,
+      "slice_sha256": "7db3172cb1ce8b382d3d487de4b99a8a2904f050d68966ac5658c63b42e83163",
+      "window": [
+        1412,
+        1414
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1442,
+      "end": 1442,
+      "tokens": 72,
+      "reason": "source audit",
+      "question": "When does trust in the future validate itself?",
+      "normalized_start": 0,
+      "normalized_end": 290,
+      "slice_sha256": "889cc182eff152c30774f0bf6ad06a3e567bbdd776c926ef76e8168345298124",
+      "window": [
+        1442,
+        1442
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1556,
+      "end": 1562,
+      "tokens": 252,
+      "reason": "source audit",
+      "question": "What changes the direction of authority?",
+      "normalized_start": 0,
+      "normalized_end": 1010,
+      "slice_sha256": "af25fc0e6af21661d3c76a0692dcda4c500cf69de9f28b5592825fc33e97f6c3",
+      "window": [
+        1556,
+        1564
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1740,
+      "end": 1744,
+      "tokens": 317,
+      "reason": "source audit",
+      "question": "How does disagreement over rival experiences split humanism?",
+      "normalized_start": 0,
+      "normalized_end": 1270,
+      "slice_sha256": "c0a4855550679a4db7fab3620f8b3188d651b88529c056a0bd07884d86301fd3",
+      "window": [
+        1740,
+        1744
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1814,
+      "end": 1818,
+      "tokens": 422,
+      "reason": "source audit",
+      "question": "What distinguishes the three readings of aesthetic authority?",
+      "normalized_start": 0,
+      "normalized_end": 1690,
+      "slice_sha256": "c8e56e5d9791d687d764a05a6f83aea0d4e1bc77e86b7c6a4af4f6d26fe64ad0",
+      "window": [
+        1814,
+        1820
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1944,
+      "end": 1946,
+      "tokens": 217,
+      "reason": "source audit",
+      "question": "What is the distinct philosophical challenge to a free chooser?",
+      "normalized_start": 0,
+      "normalized_end": 870,
+      "slice_sha256": "eed49d0a9493ddfca5d796a5222a2eeaf06d9da300f5f1541cbf37588a594dd6",
+      "window": [
+        1944,
+        1948
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2030,
+      "end": 2030,
+      "tokens": 278,
+      "reason": "source audit",
+      "question": "Exactly how do the two discomfort intervals differ?",
+      "normalized_start": 0,
+      "normalized_end": 1113,
+      "slice_sha256": "289ba6a0f07b30301703c660fbd191dc6fc12a38f73e7d768949894777c3951a",
+      "window": [
+        2030,
+        2030
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2034,
+      "end": 2034,
+      "tokens": 242,
+      "reason": "source audit",
+      "question": "Which summary governs the decision, and what does it omit?",
+      "normalized_start": 0,
+      "normalized_end": 970,
+      "slice_sha256": "6127b53536f264c2de2ad81ef29ea7cd0bbd7b7ba0a6e9fa531e08e1f165b2e1",
+      "window": [
+        2034,
+        2036
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2046,
+      "end": 2052,
+      "tokens": 310,
+      "reason": "source audit",
+      "question": "Can the story change the way hunger feels in the first place?",
+      "normalized_start": 0,
+      "normalized_end": 1240,
+      "slice_sha256": "3e07a36ad78624f9d187d69bfde4f6e5320f92d247c436be57fb788e268346ce",
+      "window": [
+        2046,
+        2052
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2108,
+      "end": 2114,
+      "tokens": 214,
+      "reason": "source audit",
+      "question": "Which three decoupling claims have different subjects?",
+      "normalized_start": 0,
+      "normalized_end": 859,
+      "slice_sha256": "92c632e693ddcf3c2439da2dea21d24d39dabb173134b098dd1b97c2c8ca0723",
+      "window": [
+        2108,
+        2114
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2262,
+      "end": 2264,
+      "tokens": 273,
+      "reason": "source audit",
+      "question": "What would be sufficient to displace the chooser?",
+      "normalized_start": 0,
+      "normalized_end": 1095,
+      "slice_sha256": "5d110495e11c2aba401da59fe5c0debf69df274469112f248866b8abc43fa6a7",
+      "window": [
+        2262,
+        2264
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1820,
+      "end": 1820,
+      "tokens": 138,
+      "reason": "source audit",
+      "question": "What changes when taste has a social history?",
+      "normalized_start": 0,
+      "normalized_end": 552,
+      "slice_sha256": "e4e7cc8da0ebd717b8a7bde1ba03d99846c12012e88ea91127df21cda5d82dfb",
+      "window": [
+        1820,
+        1820
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 1830,
+      "end": 1830,
+      "tokens": 200,
+      "reason": "source audit",
+      "question": "What criterion would rank experiences here?",
+      "normalized_start": 0,
+      "normalized_end": 800,
+      "slice_sha256": "a712c5fd9ea7cfc34b65d39a69b353364ab1243e40e28cbe604a9838db2e865a",
+      "window": [
+        1830,
+        1832
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2056,
+      "end": 2056,
+      "tokens": 143,
+      "reason": "source audit",
+      "question": "How does the subjective account shape experience in turn?",
+      "normalized_start": 0,
+      "normalized_end": 573,
+      "slice_sha256": "cbd59f60d37747c3d9a3f697cda07f4cc4036bf038e6edb0227c4a0f9efe16e9",
+      "window": [
+        2056,
+        2056
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2278,
+      "end": 2278,
+      "tokens": 172,
+      "reason": "source audit",
+      "question": "Which choice is part of the historical account?",
+      "normalized_start": 0,
+      "normalized_end": 690,
+      "slice_sha256": "74245da66654ed022c07832f6236e3117d0dcfc350d3b9108a72e3975e75ab88",
+      "window": [
+        2278,
+        2278
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2282,
+      "end": 2284,
+      "tokens": 365,
+      "reason": "source audit",
+      "question": "Where does a real choice give way to an explicitly hypothetical one?",
+      "normalized_start": 0,
+      "normalized_end": 1460,
+      "slice_sha256": "c22e1ad8c4e811e0697d0fb23899fa334508e1e539f2c56ec2e508460709f53a",
+      "window": [
+        2282,
+        2284
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2336,
+      "end": 2340,
+      "tokens": 542,
+      "reason": "source audit",
+      "question": "At what point does Waze begin to settle who should wait, and when can no driver choose?",
+      "normalized_start": 0,
+      "normalized_end": 2169,
+      "slice_sha256": "64725fe7974f22f1326abded9bfb4edde2aefb6d6a246cf690b80eeff1611ede",
+      "window": [
+        2336,
+        2340
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2348,
+      "end": 2350,
+      "tokens": 248,
+      "reason": "source audit",
+      "question": "Does the assistant serve a present demand or a prior promise? Can the user reverse it?",
+      "normalized_start": 0,
+      "normalized_end": 993,
+      "slice_sha256": "6ca4ae221c7ece3d741c04372ec08f240f16c36afa45bd065da38f4a8e52e54f",
+      "window": [
+        2348,
+        2350
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2398,
+      "end": 2400,
+      "tokens": 210,
+      "reason": "source audit",
+      "question": "What two different projects share the promise of technology?",
+      "normalized_start": 0,
+      "normalized_end": 840,
+      "slice_sha256": "bcd86cb757498bf32e4a6d2fcb72f2d192706e0b318f986e65c794cc071bf932",
+      "window": [
+        2398,
+        2400
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2412,
+      "end": 2414,
+      "tokens": 230,
+      "reason": "source audit",
+      "question": "Which parts of human experience are underrepresented by a typical sample?",
+      "normalized_start": 0,
+      "normalized_end": 920,
+      "slice_sha256": "06ec8597661c9bae182d485ffd18c997475dcdd6d887f9d438c39b71a34c2c4e",
+      "window": [
+        2412,
+        2414
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2476,
+      "end": 2478,
+      "tokens": 245,
+      "reason": "source audit",
+      "question": "How could a gain in decisiveness narrow the mind?",
+      "normalized_start": 0,
+      "normalized_end": 980,
+      "slice_sha256": "f14d820001a3407fe9108e737a367bd9a0813f01f89a4749dae800f8904cbffd",
+      "window": [
+        2476,
+        2478
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2498,
+      "end": 2500,
+      "tokens": 280,
+      "reason": "source audit",
+      "question": "Why can redesign of desire defeat its status as judge?",
+      "normalized_start": 0,
+      "normalized_end": 1120,
+      "slice_sha256": "faef56cd9b71b3520d13ebb81522204523e412a35a3079c504a86392cf75c1b4",
+      "window": [
+        2498,
+        2500
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2402,
+      "end": 2402,
+      "tokens": 227,
+      "reason": "source audit",
+      "question": "Which goal of humanism persists in the upgrade proposal?",
+      "normalized_start": 0,
+      "normalized_end": 910,
+      "slice_sha256": "261484b2ad8b1b6c74ffd1496959f7707f1258297ed869bd918cc4e44a81946b",
+      "window": [
+        2402,
+        2404
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2418,
+      "end": 2418,
+      "tokens": 225,
+      "reason": "source audit",
+      "question": "How are subjects selected for the range of studied minds?",
+      "normalized_start": 0,
+      "normalized_end": 900,
+      "slice_sha256": "9ce371aac2445924ddc04559ff12b2312a3d02eafbf03774aaf270a865085a46",
+      "window": [
+        2418,
+        2420
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2508,
+      "end": 2508,
+      "tokens": 152,
+      "reason": "source audit",
+      "question": "What is the defining value claim?",
+      "normalized_start": 0,
+      "normalized_end": 610,
+      "slice_sha256": "6a52489819012769cd5a82b8da88b2239bd39780252a3e0710590b6113535b40",
+      "window": [
+        2508,
+        2508
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2572,
+      "end": 2582,
+      "tokens": 430,
+      "reason": "source audit",
+      "question": "How are four different processing changes distinguished?",
+      "normalized_start": 0,
+      "normalized_end": 1720,
+      "slice_sha256": "676615269a107286edcadb37520af46dfc588bed5e1eac641d6cb1220e6174f4",
+      "window": [
+        2572,
+        2582
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2606,
+      "end": 2608,
+      "tokens": 395,
+      "reason": "source audit",
+      "question": "Whose freedom? Which acts must a Dataist perform?",
+      "normalized_start": 0,
+      "normalized_end": 1580,
+      "slice_sha256": "7b27afce4fbff3213509df9ea2e9da4d84947918d4636b6e3109b735cac64aaa",
+      "window": [
+        2606,
+        2610
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2634,
+      "end": 2634,
+      "tokens": 250,
+      "reason": "source audit",
+      "question": "What happens if someone experiences something but keeps it private?",
+      "normalized_start": 0,
+      "normalized_end": 1000,
+      "slice_sha256": "312a4bd3fd8f275d7f5b7b9612890ead74ec064d0ec7c81309aaf95689b205fa",
+      "window": [
+        2634,
+        2634
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2678,
+      "end": 2684,
+      "tokens": 527,
+      "reason": "source audit",
+      "question": "What remains in dispute at the end of the Dataism argument?",
+      "normalized_start": 0,
+      "normalized_end": 2110,
+      "slice_sha256": "2aba7d4b3fc149b81ca689c0d49aefde991d961b5883dd7fd178294390626bb4",
+      "window": [
+        2678,
+        2684
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2690,
+      "end": 2690,
+      "tokens": 191,
+      "reason": "source audit",
+      "question": "What is the stated intention of the scenarios?",
+      "normalized_start": 0,
+      "normalized_end": 764,
+      "slice_sha256": "bb8376da7163f16fc2724c95a39cc3c12a906e435ad2e656969d626e6fe592d4",
+      "window": [
+        2690,
+        2694
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2698,
+      "end": 2710,
+      "tokens": 171,
+      "reason": "source audit",
+      "question": "Which propositions become live questions at the end?",
+      "normalized_start": 0,
+      "normalized_end": 687,
+      "slice_sha256": "da5f8e5d1778a18b6e71fabe10fceb40a3cb181c17bf972774b023eb1bb55280",
+      "window": [
+        2698,
+        2710
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2116,
+      "end": 2116,
+      "tokens": 167,
+      "reason": "source audit",
+      "question": "On which forms of dependence did the political valuation of individual humans also rest?",
+      "normalized_start": 0,
+      "normalized_end": 670,
+      "slice_sha256": "98123b3c8d83893ef257d395fd3710798bc754c937021a0ed595fb6183724786",
+      "window": [
+        2116,
+        2118
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2142,
+      "end": 2142,
+      "tokens": 213,
+      "reason": "source audit",
+      "question": "What would intelligence without experience change in a task?",
+      "normalized_start": 0,
+      "normalized_end": 855,
+      "slice_sha256": "6591b96119af63e310d05d4bb3252beedfa5e47c34ad4bc86d7abba9cda4eb3a",
+      "window": [
+        2142,
+        2144
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2366,
+      "end": 2366,
+      "tokens": 157,
+      "reason": "source audit",
+      "question": "What if aggregate value endures and benefits are actually felt?",
+      "normalized_start": 0,
+      "normalized_end": 628,
+      "slice_sha256": "19c66c8a50d0d197b6ac85b16fe817e63447202fa12de665b5567db143153ef2",
+      "window": [
+        2366,
+        2366
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2610,
+      "end": 2610,
+      "tokens": 123,
+      "reason": "source audit",
+      "question": "What is the difference between speech and free information?",
+      "normalized_start": 0,
+      "normalized_end": 495,
+      "slice_sha256": "f0e240f6430b72e38ca20879e312e2bc0a41f6f9c5f92c5eb42812a40f0ef35b",
+      "window": [
+        2610,
+        2610
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "00e",
+      "start": 2686,
+      "end": 2686,
+      "tokens": 211,
+      "reason": "source audit",
+      "question": "Can a project initially serve human aims and later subordinate them?",
+      "normalized_start": 0,
+      "normalized_end": 845,
+      "slice_sha256": "5cf0a6ee7832544f67a8e941e6b7d639570364b5d3e66f65e83220bf32ee053d",
+      "window": [
+        2686,
+        2688
+      ],
+      "resolution": "Disposition in references/reference-harari-homo-deus.md and the corresponding source review. Rebuilt from the English text. Recovered the choice of who receives directions, the reversible alarm, the limits of the Jolie analogy and how a valued freedom can make silence impossible."
+    },
+    {
+      "source": "01",
+      "start": 1209,
+      "end": 1209,
+      "tokens": 405,
+      "reason": "source audit",
+      "question": "Which choice did viewers make, which choice did the platform make, and which comparison survives it?",
+      "normalized_start": 0,
+      "normalized_end": 1620,
+      "slice_sha256": "9fdf5d9896ffcee4b183bd03946c0c2659d3bada373deee0daaa394029c44540",
+      "window": [
+        1209,
+        1209
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 1213,
+      "end": 1213,
+      "tokens": 340,
+      "reason": "source audit",
+      "question": "What rival explanation is accepted, and how is causal evidence qualified?",
+      "normalized_start": 0,
+      "normalized_end": 1360,
+      "slice_sha256": "d05f2b0962db832934eaaaa8f6cd4027132871169d0b1f519cded6b84761e36a",
+      "window": [
+        1213,
+        1213
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 1225,
+      "end": 1225,
+      "tokens": 270,
+      "reason": "source audit",
+      "question": "How did the objective enter automated selection in this example?",
+      "normalized_start": 0,
+      "normalized_end": 1080,
+      "slice_sha256": "7db078fe2ff6fa645ed7d2e115f5037fc868140014b62d766d078dbdf5caa7b6",
+      "window": [
+        1225,
+        1229
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 461,
+      "end": 461,
+      "tokens": 356,
+      "reason": "source audit",
+      "question": "What does destroying a clay document actually change?",
+      "normalized_start": 0,
+      "normalized_end": 1426,
+      "slice_sha256": "cebbb2197c0ec954e4b00b811275d6177956efdcddf9c72351e818bb195f9180",
+      "window": [
+        461,
+        461
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 736,
+      "end": 736,
+      "tokens": 365,
+      "reason": "source audit",
+      "question": "What did Salazar do differently when testing testimony?",
+      "normalized_start": 0,
+      "normalized_end": 1460,
+      "slice_sha256": "868e32b320534be6d2b00ec357061cbd50e2bd7ff5c9e4ffd3dac4ab2c056948",
+      "window": [
+        736,
+        736
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 796,
+      "end": 796,
+      "tokens": 365,
+      "reason": "source audit",
+      "question": "How did an initially rejected observation become a correction?",
+      "normalized_start": 0,
+      "normalized_end": 1460,
+      "slice_sha256": "7bcc8ca198e53ae309e1548442f0746770862715a1fbf22cbbd52238e53bc922",
+      "window": [
+        796,
+        796
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 1769,
+      "end": 1773,
+      "tokens": 400,
+      "reason": "source audit",
+      "question": "What is wrong with constant reclassification when it tracks change correctly?",
+      "normalized_start": 785,
+      "normalized_end": 2385,
+      "slice_sha256": "472d1351e7998a59d6290ab044e50a7403d25dc140e6c44d2371fa0a4d942704",
+      "window": [
+        1769,
+        1773
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 1773,
+      "end": 1773,
+      "tokens": 365,
+      "reason": "source audit",
+      "question": "What personal test case illustrates the burden of an improving score?",
+      "normalized_start": 0,
+      "normalized_end": 1460,
+      "slice_sha256": "515488ec089f0bea462e131fe4fbc162b793cdd4a1ff4ef8a01b05fe2d7b236a",
+      "window": [
+        1773,
+        1773
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "01",
+      "start": 1777,
+      "end": 1777,
+      "tokens": 315,
+      "reason": "source audit",
+      "question": "How might a prediction change, and what makes a second system burdensome?",
+      "normalized_start": 0,
+      "normalized_end": 1260,
+      "slice_sha256": "3d296d1272ceab17e63085f419b63e071c30ab60f717cd377a145685e7d5c9fa",
+      "window": [
+        1777,
+        1777
+      ],
+      "resolution": "Disposition in references/reference-harari-nexus.md and the corresponding source review. Separated selection from authorship, a single video from a national estimate, and a later exposure estimate from earlier violence. Recovered the alternative lab and the change of definition."
+    },
+    {
+      "source": "02",
+      "start": 1604,
+      "end": 1604,
+      "tokens": 177,
+      "reason": "source audit",
+      "question": "What exactly is lost when the moon comes closer?",
+      "normalized_start": 236,
+      "normalized_end": 946,
+      "slice_sha256": "45188d6af9ac3377f27eee2ec4a57633c802034f7f5f2acfc60c752827de8518",
+      "window": [
+        1604,
+        1610
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "02",
+      "start": 4176,
+      "end": 4187,
+      "tokens": 177,
+      "reason": "source audit",
+      "question": "What can vary in a stable artefact?",
+      "normalized_start": 1211,
+      "normalized_end": 1921,
+      "slice_sha256": "37e407528d8e85150f845d2b5dd38c7bf135f6633c5cb90578e2593b3b7c2c68",
+      "window": [
+        4176,
+        4188
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "02",
+      "start": 2384,
+      "end": 2384,
+      "tokens": 204,
+      "reason": "source audit",
+      "question": "Is tracking itself a learned movement?",
+      "normalized_start": 0,
+      "normalized_end": 817,
+      "slice_sha256": "ae9aaf5ab902e31627f464a32884d3a0493cd76a8cdcae5cc8e640cd332cf8e6",
+      "window": [
+        2384,
+        2391
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "02",
+      "start": 4337,
+      "end": 4337,
+      "tokens": 204,
+      "reason": "source audit",
+      "question": "How does the clock travel into a different use?",
+      "normalized_start": 0,
+      "normalized_end": 817,
+      "slice_sha256": "098efa4c655404110472de4da4c224fc67d05430b4629e0139f79b7525f3bfb0",
+      "window": [
+        4337,
+        4346
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "02",
+      "start": 2384,
+      "end": 2384,
+      "tokens": 189,
+      "reason": "source audit",
+      "question": "Which parts of a seeing-body resist the change of scale?",
+      "normalized_start": 797,
+      "normalized_end": 1555,
+      "slice_sha256": "010c43673c9c60002e235e998ac64d5a1f2c761bcbb6ec278d975708404ba6f7",
+      "window": [
+        2384,
+        2386
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "02",
+      "start": 4306,
+      "end": 4306,
+      "tokens": 183,
+      "reason": "source audit",
+      "question": "How did a navigation relation change perception of landscape?",
+      "normalized_start": 1362,
+      "normalized_end": 2096,
+      "slice_sha256": "8696369a1a2b9dec95510ed35b680ef0d7a357f57a827cee96991462b9b47759",
+      "window": [
+        4303,
+        4315
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "02",
+      "start": 4205,
+      "end": 4205,
+      "tokens": 172,
+      "reason": "source audit",
+      "question": "What changes when the cube becomes another figure?",
+      "normalized_start": 18,
+      "normalized_end": 709,
+      "slice_sha256": "08053eab396a6ff6721487805586eb73cca6f6c4751836948870eb44e6cccba9",
+      "window": [
+        4205,
+        4224
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "02",
+      "start": 4222,
+      "end": 4222,
+      "tokens": 179,
+      "reason": "source audit",
+      "question": "How does a third reading defeat the simple binary?",
+      "normalized_start": 70,
+      "normalized_end": 788,
+      "slice_sha256": "df3169963e0d244ef6b1a9e4859cfd8929eac1296795c4b952a25301f93885b5",
+      "window": [
+        4220,
+        4224
+      ],
+      "resolution": "Disposition in references/reference-ihde-technology-lifeworld.md and the corresponding source review. Recovered the apparent shift of the observer, the limits of bodily adaptation and a reading of the figure that is no longer a cube."
+    },
+    {
+      "source": "03",
+      "start": 651,
+      "end": 664,
+      "tokens": 177,
+      "reason": "source audit",
+      "question": "What interpersonal situation made privacy relevant?",
+      "normalized_start": 0,
+      "normalized_end": 710,
+      "slice_sha256": "5e70d473e75bd80cfbe3439be2d994bd2ebfa12810e850b9ae65bd6668141940",
+      "window": [
+        651,
+        671
+      ],
+      "resolution": "Disposition in references/reference-kudina-moral-hermeneutics.md and the corresponding source review. Unpacked four distinct privacy concerns and two ways users change listening conditions. Kept participant speech, interpretation and moral evaluation separate."
+    },
+    {
+      "source": "03",
+      "start": 1122,
+      "end": 1122,
+      "tokens": 177,
+      "reason": "source audit",
+      "question": "How does accommodation begin with speech?",
+      "normalized_start": 0,
+      "normalized_end": 710,
+      "slice_sha256": "6d3511c11e9bb09e376077bc3fde9be923218926512c410aeed9969e4d46b84c",
+      "window": [
+        1122,
+        1129
+      ],
+      "resolution": "Disposition in references/reference-kudina-moral-hermeneutics.md and the corresponding source review. Unpacked four distinct privacy concerns and two ways users change listening conditions. Kept participant speech, interpretation and moral evaluation separate."
+    },
+    {
+      "source": "03",
+      "start": 690,
+      "end": 698,
+      "tokens": 204,
+      "reason": "source audit",
+      "question": "How does access to a space differ from attention?",
+      "normalized_start": 0,
+      "normalized_end": 817,
+      "slice_sha256": "a2cb40db274517446cbfd53e18947cd652471ec1f2acbb9cb9da5ad4187d5b14",
+      "window": [
+        690,
+        711
+      ],
+      "resolution": "Disposition in references/reference-kudina-moral-hermeneutics.md and the corresponding source review. Unpacked four distinct privacy concerns and two ways users change listening conditions. Kept participant speech, interpretation and moral evaluation separate."
+    },
+    {
+      "source": "03",
+      "start": 1199,
+      "end": 1205,
+      "tokens": 204,
+      "reason": "source audit",
+      "question": "Can a later change to the device be part of appropriation?",
+      "normalized_start": 572,
+      "normalized_end": 1389,
+      "slice_sha256": "6223b511ce11401e24dc1c75961eaa332aa38b296c895d3a75e2987c6336d594",
+      "window": [
+        1199,
+        1208
+      ],
+      "resolution": "Disposition in references/reference-kudina-moral-hermeneutics.md and the corresponding source review. Unpacked four distinct privacy concerns and two ways users change listening conditions. Kept participant speech, interpretation and moral evaluation separate."
+    },
+    {
+      "source": "03",
+      "start": 1205,
+      "end": 1205,
+      "tokens": 186,
+      "reason": "source audit",
+      "question": "Can the product’s design itself be renegotiated?",
+      "normalized_start": 1192,
+      "normalized_end": 1939,
+      "slice_sha256": "e36d5fd80d335abd842a70b144ca100df9ceaa977d6166ce660374d6d7666fd2",
+      "window": [
+        1205,
+        1215
+      ],
+      "resolution": "Disposition in references/reference-kudina-moral-hermeneutics.md and the corresponding source review. Unpacked four distinct privacy concerns and two ways users change listening conditions. Kept participant speech, interpretation and moral evaluation separate."
+    },
+    {
+      "source": "03",
+      "start": 716,
+      "end": 722,
+      "tokens": 193,
+      "reason": "source audit",
+      "question": "How does remembering differ from having a digital record?",
+      "normalized_start": 560,
+      "normalized_end": 1332,
+      "slice_sha256": "0a5eface95b604f5f607bee7b9279dbdc38bc6348d7373fa72156ec90e1135d1",
+      "window": [
+        714,
+        724
+      ],
+      "resolution": "Disposition in references/reference-kudina-moral-hermeneutics.md and the corresponding source review. Unpacked four distinct privacy concerns and two ways users change listening conditions. Kept participant speech, interpretation and moral evaluation separate."
+    },
+    {
+      "source": "03",
+      "start": 750,
+      "end": 750,
+      "tokens": 178,
+      "reason": "source audit",
+      "question": "What kind of expectation remains in public space?",
+      "normalized_start": 263,
+      "normalized_end": 978,
+      "slice_sha256": "0a443f194455e281f045b3d24cba639f4b9e27022224be19cd96cdaee9e810fb",
+      "window": [
+        744,
+        754
+      ],
+      "resolution": "Disposition in references/reference-kudina-moral-hermeneutics.md and the corresponding source review. Unpacked four distinct privacy concerns and two ways users change listening conditions. Kept participant speech, interpretation and moral evaluation separate."
+    },
+    {
+      "source": "04",
+      "start": 1319,
+      "end": 1319,
+      "tokens": 177,
+      "reason": "source audit",
+      "question": "How is attention part of Emma’s becoming?",
+      "normalized_start": 0,
+      "normalized_end": 710,
+      "slice_sha256": "7e5e2b73de3723cb4bf8c13d32efa7ab420343d6e2736f2f040440574bb18a52",
+      "window": [
+        1319,
+        1325
+      ],
+      "resolution": "Disposition in references/reference-roholt-distracted-from-meaning.md and the corresponding source review. Distinguished dependence on a functioning seminar from dependence on Joe alone. Restored the phone/computer tradeoff and kept the comparison with Verbeek outside the book."
+    },
+    {
+      "source": "04",
+      "start": 1437,
+      "end": 1443,
+      "tokens": 204,
+      "reason": "source audit",
+      "question": "Can an alternative group substitute for Joe?",
+      "normalized_start": 1315,
+      "normalized_end": 2132,
+      "slice_sha256": "fdaa00f3097990eef042773bd77c325e479154a53cd8ce3f6e2c2e576f1fb8eb",
+      "window": [
+        1437,
+        1448
+      ],
+      "resolution": "Disposition in references/reference-roholt-distracted-from-meaning.md and the corresponding source review. Distinguished dependence on a functioning seminar from dependence on Joe alone. Restored the phone/computer tradeoff and kept the comparison with Verbeek outside the book."
+    },
+    {
+      "source": "04",
+      "start": 1475,
+      "end": 1475,
+      "tokens": 204,
+      "reason": "source audit",
+      "question": "Does the smartphone version help the writing project?",
+      "normalized_start": 575,
+      "normalized_end": 1392,
+      "slice_sha256": "c3cf8ddaa66be0e5e684077d882806b9793884757ad59087cb1ac0ca3fb99b9b",
+      "window": [
+        1475,
+        1480
+      ],
+      "resolution": "Disposition in references/reference-roholt-distracted-from-meaning.md and the corresponding source review. Distinguished dependence on a functioning seminar from dependence on Joe alone. Restored the phone/computer tradeoff and kept the comparison with Verbeek outside the book."
+    },
+    {
+      "source": "04",
+      "start": 1477,
+      "end": 1481,
+      "tokens": 184,
+      "reason": "source audit",
+      "question": "Which form factor changed the author’s verdict?",
+      "normalized_start": 0,
+      "normalized_end": 739,
+      "slice_sha256": "f2a9fb886fbb33f28f3d66fec9062a64b4953a68a5db107b489ab14c820a3eef",
+      "window": [
+        1477,
+        1481
+      ],
+      "resolution": "Disposition in references/reference-roholt-distracted-from-meaning.md and the corresponding source review. Distinguished dependence on a functioning seminar from dependence on Joe alone. Restored the phone/computer tradeoff and kept the comparison with Verbeek outside the book."
+    },
+    {
+      "source": "04",
+      "start": 1447,
+      "end": 1447,
+      "tokens": 154,
+      "reason": "source audit",
+      "question": "How much group support is necessary?",
+      "normalized_start": 0,
+      "normalized_end": 617,
+      "slice_sha256": "cb8cb46fab1b803f65acf2536e2de287c6bd008a4ad6a5c0a7c7b702e5f0b4d2",
+      "window": [
+        1447,
+        1447
+      ],
+      "resolution": "Disposition in references/reference-roholt-distracted-from-meaning.md and the corresponding source review. Distinguished dependence on a functioning seminar from dependence on Joe alone. Restored the phone/computer tradeoff and kept the comparison with Verbeek outside the book."
+    },
+    {
+      "source": "05",
+      "start": 528,
+      "end": 532,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "What changes even when the hands are free?",
+      "normalized_start": 3010,
+      "normalized_end": 3765,
+      "slice_sha256": "a7ca23174b4db28ce9925619950f4669c30e0757935cf3f9fee011657db1f24a",
+      "window": [
+        519,
+        533
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 1576,
+      "end": 1576,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "What exactly can escape the account of a medium?",
+      "normalized_start": 0,
+      "normalized_end": 755,
+      "slice_sha256": "7dbe36300b485a478e85fa7eda7efcce6cf06ac1efe29d575de1a9b92d286847",
+      "window": [
+        1576,
+        1587
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 2623,
+      "end": 2625,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "What can an organized public change?",
+      "normalized_start": 0,
+      "normalized_end": 755,
+      "slice_sha256": "54f372439ce1c7a1dd650a86bc2b23e931fce7ff6d9d201112cfbf93fea1f3c3",
+      "window": [
+        2623,
+        2629
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 536,
+      "end": 538,
+      "tokens": 267,
+      "reason": "source audit",
+      "question": "Which limit does Wellner put on the driving interpretation?",
+      "normalized_start": 0,
+      "normalized_end": 1070,
+      "slice_sha256": "5eef529f01122cf25014b416ad75af5fede60997399b317ebdcc1f233ac5ebe2",
+      "window": [
+        535,
+        541
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 534,
+      "end": 534,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "How does the discussion of Wellner qualify Rosenberger?",
+      "normalized_start": 0,
+      "normalized_end": 861,
+      "slice_sha256": "77aa5771f6a27e3281659faa42c30c35346f01e22875a675389cb666aec3a9ba",
+      "window": [
+        533,
+        534
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 1646,
+      "end": 1646,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "Which activity counts as a new rather than represented object?",
+      "normalized_start": 347,
+      "normalized_end": 1100,
+      "slice_sha256": "5b46c059f5a7a86a0c3536d0f38cad12dba248207421549bdaba5a5eee537ce6",
+      "window": [
+        1642,
+        1648
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 2649,
+      "end": 2649,
+      "tokens": 192,
+      "reason": "source audit",
+      "question": "What political consequence follows from a contested design?",
+      "normalized_start": 0,
+      "normalized_end": 770,
+      "slice_sha256": "49b428eb5064205559cbd8edd0f7bb2219fb2430cacaa816e250c2d4ab95dccd",
+      "window": [
+        2648,
+        2652
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 1646,
+      "end": 1646,
+      "tokens": 127,
+      "reason": "source audit",
+      "question": "Which part of the number did the user lack before tracking?",
+      "normalized_start": 936,
+      "normalized_end": 1445,
+      "slice_sha256": "fe7bab47b31f7ef3f23f3dbe375775a3102878fe5e656e03db65ab2a99760c99",
+      "window": [
+        1646,
+        1646
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 665,
+      "end": 665,
+      "tokens": 11,
+      "reason": "source audit",
+      "question": "What might it mean to inspect a precondition of seeing?",
+      "normalized_start": 0,
+      "normalized_end": 46,
+      "slice_sha256": "acc300f0bcf3c8ad84cfc6f5fb6238906bd1e1edb21d053a909d4e4c43a16e2e",
+      "window": [
+        665,
+        665
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "05",
+      "start": 661,
+      "end": 667,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "Does an empirical turn dispense with ontology?",
+      "normalized_start": 0,
+      "normalized_end": 743,
+      "slice_sha256": "b84f4e8f95bc8506f2181a16e34e5c3ff1b26eff032f3796ed966f98ecc02c74",
+      "window": [
+        660,
+        669
+      ],
+      "resolution": "Disposition in references/reference-rosenberger-verbeek-postphenomenological-investigations.md and the corresponding source review. Restored Wellner’s dissent, the step-count example and Feenberg’s political condition. Retained the names of the chapter contributors."
+    },
+    {
+      "source": "06p",
+      "start": 104,
+      "end": 104,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "Which rebound examples have different causal paths?",
+      "normalized_start": 174,
+      "normalized_end": 929,
+      "slice_sha256": "61986e8c9b99f4c51a807cda9e95609544c6a1c2c08cd92da4ab0abb5ba4888e",
+      "window": [
+        104,
+        104
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 125,
+      "end": 125,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "What two kinds of reasoning can conflict in use?",
+      "normalized_start": 0,
+      "normalized_end": 755,
+      "slice_sha256": "ccb4f639b3e40e724a895c783e5c5245f05458b1ff372273252737323a4fa87e",
+      "window": [
+        125,
+        125
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 8,
+      "end": 8,
+      "tokens": 250,
+      "reason": "source audit",
+      "question": "What request for limited information left a decision?",
+      "normalized_start": 50,
+      "normalized_end": 1050,
+      "slice_sha256": "3be9bcdc87c6e2d624c76c9af8f1f45541762f23fec632e44c1649c977489212",
+      "window": [
+        8,
+        8
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 104,
+      "end": 104,
+      "tokens": 176,
+      "reason": "source audit",
+      "question": "Does another possible design change the user logic?",
+      "normalized_start": 943,
+      "normalized_end": 1648,
+      "slice_sha256": "ce9a2cb02ebc9959f5ecb9beeb8588bb12e85ed91aba575bcbdc31e0d088be2a",
+      "window": [
+        104,
+        104
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 126,
+      "end": 126,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "Can a redesigned object help the old pattern change?",
+      "normalized_start": 1882,
+      "normalized_end": 2673,
+      "slice_sha256": "98af5c9472e8e65beec975bc70cbd5ce3c9e1b0969f333c1b19f31650331828c",
+      "window": [
+        126,
+        126
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 8,
+      "end": 8,
+      "tokens": 168,
+      "reason": "source audit",
+      "question": "What limits could the sonographer actually promise?",
+      "normalized_start": 1160,
+      "normalized_end": 1834,
+      "slice_sha256": "12ef2f3ad944c67781a32c2894fcc981fe999670a4574b839f6d5e49ee7b1e05",
+      "window": [
+        8,
+        8
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 9,
+      "end": 9,
+      "tokens": 183,
+      "reason": "source audit",
+      "question": "Why could an image still require action after a limited request?",
+      "normalized_start": 0,
+      "normalized_end": 733,
+      "slice_sha256": "b2922b2bb286023d0db022273bf77e80db946effa58c0fb5a2c4a18db6dba3be",
+      "window": [
+        9,
+        9
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 127,
+      "end": 127,
+      "tokens": 166,
+      "reason": "source audit",
+      "question": "Which of the five design steps has an empirical correction?",
+      "normalized_start": 0,
+      "normalized_end": 665,
+      "slice_sha256": "b917f5d19a48d83eebb5f9c8d04782caca7dfad026735b1782ff4431ec783b7e",
+      "window": [
+        127,
+        127
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 128,
+      "end": 128,
+      "tokens": 256,
+      "reason": "source audit",
+      "question": "How does the five-step account differ from Jelsma’s eight?",
+      "normalized_start": 43,
+      "normalized_end": 1068,
+      "slice_sha256": "d9f1a4d1869ee699216e0cd104bd3d2f9a51dead6f3fc9172e21bc29e72734ea",
+      "window": [
+        128,
+        128
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 129,
+      "end": 129,
+      "tokens": 170,
+      "reason": "source audit",
+      "question": "What is the last step and why provisional?",
+      "normalized_start": 368,
+      "normalized_end": 1050,
+      "slice_sha256": "c9c47a3239a368bcf0c020ac4f5b1c64457cc54edc43bc285c8364e687343777",
+      "window": [
+        129,
+        129
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "06p",
+      "start": 128,
+      "end": 128,
+      "tokens": 314,
+      "reason": "source audit",
+      "question": "What must be examined between explicit and final design?",
+      "normalized_start": 1495,
+      "normalized_end": 2752,
+      "slice_sha256": "14e8648fc66c2683a694bf6e74474606dcd6933df08c2d3fe285019f523c709a",
+      "window": [
+        128,
+        128
+      ],
+      "resolution": "Disposition in references/reference-verbeek-moralizing-technology.md and the corresponding source review. Restored the significance of the artist, the operator’s expression, two different rebound mechanisms and the separation of Jelsma’s method from the integrated design sequence."
+    },
+    {
+      "source": "07",
+      "start": 1537,
+      "end": 1537,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "Which link in the hotel chain changes conduct?",
+      "normalized_start": 94,
+      "normalized_end": 849,
+      "slice_sha256": "939114e8147bfaadd099109bea4e193567e9ef83ea045246a301059cff8547f7",
+      "window": [
+        1537,
+        1545
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 1674,
+      "end": 1674,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "What is the bodily experience in the translation?",
+      "normalized_start": 632,
+      "normalized_end": 1387,
+      "slice_sha256": "0eb974b4109636e67477245590669a91a4d9ad356e0a8523bf3716aa84074c6e",
+      "window": [
+        1674,
+        1674
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 2183,
+      "end": 2183,
+      "tokens": 211,
+      "reason": "source audit",
+      "question": "What type of attachment can survive the failure of a product?",
+      "normalized_start": 815,
+      "normalized_end": 1660,
+      "slice_sha256": "9baa62088760cca48cb5ec686f05531b1b1b0c1f23c4dccf98e82584886d5e89",
+      "window": [
+        2183,
+        2186
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 2124,
+      "end": 2124,
+      "tokens": 167,
+      "reason": "source audit",
+      "question": "How does durability relate to actual use and desire?",
+      "normalized_start": 184,
+      "normalized_end": 852,
+      "slice_sha256": "fa922fa6c41711a3bfe9046cbc1591d9d9df4863279c9f43024399b80380ca99",
+      "window": [
+        2124,
+        2126
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 1545,
+      "end": 1547,
+      "tokens": 78,
+      "reason": "source audit",
+      "question": "Is detaching the key attachment actually the counterprogram?",
+      "normalized_start": 0,
+      "normalized_end": 314,
+      "slice_sha256": "e195398af6655da5c25dfbc90fe39038abfd5bf58beca86ce9676ddef5e97c0a",
+      "window": [
+        1545,
+        1548
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 1539,
+      "end": 1544,
+      "tokens": 65,
+      "reason": "source audit",
+      "question": "Which reasons to return the key are transformed?",
+      "normalized_start": 0,
+      "normalized_end": 263,
+      "slice_sha256": "a4bd1745f9db8987de74942af4d300e5d5fd68cc5d02952fc5eb802984a15f48",
+      "window": [
+        1538,
+        1544
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 2026,
+      "end": 2026,
+      "tokens": 205,
+      "reason": "source audit",
+      "question": "Why is user effort an unreliable index of engagement?",
+      "normalized_start": 183,
+      "normalized_end": 1004,
+      "slice_sha256": "11939c5b3dfac06f0db45d6ee4a21dcc8603d9f7dda2bb06e39abc77fb57d6a8",
+      "window": [
+        2026,
+        2027
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 1940,
+      "end": 1940,
+      "tokens": 247,
+      "reason": "source audit",
+      "question": "Which effort matters for the gathering?",
+      "normalized_start": 0,
+      "normalized_end": 990,
+      "slice_sha256": "528dcaaff4227e9251c52bb6e5235ee9d8f29fe36836992a8e4a7f1325f40f5e",
+      "window": [
+        1940,
+        1941
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    },
+    {
+      "source": "07",
+      "start": 2185,
+      "end": 2189,
+      "tokens": 132,
+      "reason": "source audit",
+      "question": "What can encourage renewed use after breakdown beyond fixing a seal?",
+      "normalized_start": 0,
+      "normalized_end": 531,
+      "slice_sha256": "7222082ec507e5bb433cd5280b8558cbf464aa6e2b3a9dbaf83c518b69a1de82",
+      "window": [
+        2184,
+        2189
+      ],
+      "resolution": "Disposition in references/reference-verbeek-what-things-do.md and the corresponding source review. Replaced the invented detached key with the actual dog counterprogram. Added the electronic organizer and the contrast between a usable device and a repairable one."
+    }
+  ]
+}
