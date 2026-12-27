@@ -5,21 +5,34 @@
     "skill_root": ".",
     "discovery_entry": ".agents/skills/technological-mediation-analyst",
     "layout": "published-repo",
-    "master_body_tokens": 3820,
+    "license": {
+      "spdx_id": "MIT",
+      "standard_text": true,
+      "copyright_notices": [
+        "Copyright (c) 2026 Ariel Lee"
+      ]
+    },
+    "master_body_tokens": 3990,
     "master_budget": 3900,
     "master_capabilities": 6,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
     "references": {
       "reference-harari-homo-deus.md": {
-        "tokens": 5459,
+        "tokens": 5356,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 11,
         "budget": 8275
       },
       "reference-harari-nexus.md": {
-        "tokens": 4576,
+        "tokens": 4539,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 11,
@@ -27,47 +40,59 @@
       },
       "reference-ihde-technology-lifeworld.md": {
         "tokens": 3630,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
         "budget": 7543
       },
       "reference-kudina-moral-hermeneutics.md": {
-        "tokens": 4201,
+        "tokens": 4173,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 5,
         "budget": 6654
       },
       "reference-roholt-distracted-from-meaning.md": {
-        "tokens": 4338,
+        "tokens": 4328,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 7,
         "budget": 7269
       },
       "reference-rosenberger-verbeek-postphenomenological-investigations.md": {
-        "tokens": 4816,
+        "tokens": 4818,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 16,
         "budget": 9300
       },
       "reference-verbeek-moralizing-technology.md": {
-        "tokens": 4392,
+        "tokens": 4398,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
         "budget": 7543
       },
       "reference-verbeek-what-things-do.md": {
-        "tokens": 3667,
+        "tokens": 3669,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 7,
