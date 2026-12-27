@@ -20,6 +20,8 @@ Smartphone distraction matters partly because it can interrupt the activity thro
 - **Intimate technology (2.6).** Portability, varied functions, ongoing social connection, and attachment can make a phone more intimately present than a conventional personal computer. The category describes a relation, not an intrinsic property shared identically by all users. Do not turn attachment into a clinical diagnosis.
 - **Limits of performance evidence.** Studies of healthcare and education motivate the problem but do not by themselves explain every loss of meaning. Conversely, a phenomenological argument does not establish effect sizes, clinical outcomes, or a universal policy. Match the evidence to the claim.
 
+**What the monitor operator brings from the couch.** The operator who texts may be right about being able to move her eyes rapidly between a message and an instrument. The harder question concerns the form of involvement she resumes each time. Ordinary texting on the couch, in bed, on the bus and while walking has rehearsed a way of entering an exchange. The room in which the next message arrives can change in an instant. The force of that practice changes much more slowly. [§2.5, PDF 44–47]
+
 ### 3. Developed Experience
 
 - **Dewey's “an experience.”** Some experiences achieve a distinctive integration rather than merely stopping. This integration can characterize the development of ordinary practical, intellectual, and aesthetic activities. The category is not restricted to exceptional pleasure or works of art.
@@ -32,6 +34,8 @@ Smartphone distraction matters partly because it can interrupt the activity thro
 - **Undeveloped experience.** An encounter can remain stunted at early recognition, with little awareness of relations and no sustained qualitative integration. Smartphone distraction can contribute by repeatedly breaking continuity. The mechanism concerns how participation unfolds, not merely the total time diverted.
 - **Meaning-related limit.** Developed experience supplies detail about fulfilling engagement; it does not prove that everything engrossing is meaningful or worthwhile. The account requires the further distinctions in chapter 4.
 
+**The interview can stall with both parties looking up.** A candidate recognizes each type of question and produces the answer prepared for it. The interviewer moves through a list, hardly letting a reply affect the next question. Each has identified what was said. Neither has had to undergo the consequences of the other’s answer. Now let one surprising detail change what the interviewer asks. The candidate must take in what the earlier reply has made questionable. They can start to see where their understandings fit and where they clash. The continuity at issue consists in their apprehension of those relations. An uninterrupted exchange by itself can lack it. [§3.4, PDF 69–71]
+
 ### 4. Meaning in Life
 
 - **Wolf's fitting fulfillment theory (4.2).** Meaning involves active, positive engagement with something that is both subjectively fulfilling and valuable beyond the fact that the person happens to like it. Preserve both conditions. Pleasure alone or a socially useful output experienced as alienating can fail to capture the relevant kind of meaning.
@@ -39,6 +43,8 @@ Smartphone distraction matters partly because it can interrupt the activity thro
 - **Subjective fulfillment.** Being gripped by, invested in, or fulfilled through an activity is broader than a pleasant sensation. Developed experience gives this condition experiential detail. Investigate the person's participation rather than assuming fulfillment from the activity's label.
 - **Nonsubjective worth.** Something must matter beyond private preference, but Wolf's account does not supply a complete decision procedure for objective value. “Worthwhile” names this condition here. Offer reasons and remain open to unfamiliar sources of worth instead of imposing a closed list of respectable hobbies.
 - **Meaning in life, not a cosmic purpose.** The question concerns meaningful activities, relationships, and projects within a life. Do not answer a practical concern about engagement with an unrelated theory of the universe's ultimate meaning.
+
+**One run and the project of running.** A route along Rattlesnake Creek can feel like a chore to a committed runner. On a better day, movement, surroundings and a sense of wanting to be there come together. One frustrating day leaves the commitment intelligible. If almost every outing remains disconnected, it becomes much harder to understand how running could fulfill this person. The converse also needs care. An illness or the end of a friendship may unfold as a highly developed experience. That alone gives little reason to call the event a fulfilling project. The first assessment concerns the quality of an episode. The second depends on sustained engagement across episodes. Worth raises a further question. [§4.3, PDF 101–103]
 
 ### 5. Focal Things and Practices
 
@@ -54,6 +60,8 @@ Smartphone distraction matters partly because it can interrupt the activity thro
 - **Technological paraphernalia (5.4).** Technological support that calls forth engagement is paraphernalia, a reworking of Borgmann's terminology of instruments. [Roholt, §5.4] Running shoes or musical amplification can support a practice rather than deliver its output in place of participation. Distinguish supporting equipment, focal things, and substitutive devices by their roles in the case.
 - **Centering (5.5).** A focal practice can orient a person's life and connect activities around what matters. More than one practice can do this. A meaningful life need not have one exclusive center, and centering is not simply maximizing time spent on a favored task.
 - **Worthwhile practices (5.7).** Focal practices connect Borgmann's account to Wolf's nonsubjective condition, without supplying a definitive theory of all value. [Roholt, §5.7] Give reasons a practice is worthwhile and examine actual fulfillment. Neither inherited prestige nor intense absorption alone is enough.
+
+**What one empty square can mean.** Two people may both solve a crossword alone at breakfast. One is preparing for the annual tournament where speed matters and blank squares and mistakes cost points. A square left blank has consequences for how that person understands the morning’s effort even when no one records the score. The convention has brought other solvers, a standard and a future meeting into a solitary activity. The public practice helps explain both why this particular detail matters and how it can organize a year of work. Mere head counts at the breakfast table would conceal that difference. Roholt uses Wolf’s proposed comparison to ask what could make the practice worthwhile. It supplies no verdict on every solitary solver. [§5.7, PDF 157–159]
 
 ### 6. Identity-Work
 
@@ -76,6 +84,8 @@ Smartphone distraction matters partly because it can interrupt the activity thro
 **Emma’s seminar.** Emma is trying to challenge one text with an observation from another. She is finding the thought in the act of articulating it. Joe turns to an unrelated message. Two others follow. Emma registers a discourtesy, but the argument does not stop at how she feels about Joe. The exchange is one setting in which she is learning to inhabit the role of a philosopher. [Ch. 6, lines 1319–1325]
 
 She needs others who are themselves working through ideas. She need not have this particular listener at every instant. The issue is whether enough reciprocal engagement survives for this group to function as a seminar. The material, the dynamics of the group and the support needed for this attempt all matter. No universal percentage of distracted participants marks the point of collapse. [§§6.4–6.5, pp. 182–183, lines 1437–1447]
+
+**On-task use can still look like absence.** A participant who turns to a phone to support the discussion may appear to have left it. Someone in Emma’s position could still feel ignored. It would take repeated occasions on which a glance at the device was followed by evidence of attention to the speaker for its public significance to change. The change would involve a social norm as well as a way of using the device. [Ch. 7, PDF 196–197]
 
 ## Decision Rules & Judgment
 

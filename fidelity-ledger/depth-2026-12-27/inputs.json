@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-27",
+  "basis": "Second review. Source keys resolve in reading-ledger.json. Digests on the works describe the revised references.",
+  "works": [
+    {
+      "item": 1,
+      "work": "Yuval Noah Harari — Homo Deus: A Brief History of Tomorrow (author’s translation, HarperCollins EPUB, September 2016, ISBN 9780062663177)",
+      "sources": [
+        "00e"
+      ],
+      "reference": "references/reference-harari-homo-deus.md",
+      "sha256": "25b19fe40905161ff359138eed1b897962a3d84decd01520f6033c3d9060bbfc",
+      "whole_tokens": 4975
+    },
+    {
+      "item": 2,
+      "work": "Yuval Noah Harari — Nexus: A Brief History of Information Networks from the Stone Age to AI (Random House, 2024)",
+      "sources": [
+        "01"
+      ],
+      "reference": "references/reference-harari-nexus.md",
+      "sha256": "7824647e212a20f48b8a2ca99ba619c560a1a351f520ff58f3c10cd709e6d2c6",
+      "whole_tokens": 4776
+    },
+    {
+      "item": 3,
+      "work": "Don Ihde — Technology and the Lifeworld (1990)",
+      "sources": [
+        "02",
+        "02p"
+      ],
+      "reference": "references/reference-ihde-technology-lifeworld.md",
+      "sha256": "de8ab686425d3cead0dc185225cfb1674700857fdb5cb335f5283697756fd536",
+      "whole_tokens": 4626
+    },
+    {
+      "item": 4,
+      "work": "Olya Kudina — Moral Hermeneutics and Technology (2024)",
+      "sources": [
+        "03p"
+      ],
+      "reference": "references/reference-kudina-moral-hermeneutics.md",
+      "sha256": "f92f3b05b0c863db2ce44f0ebed841e9cec105f23f1b85a9afc515dfd298ab95",
+      "whole_tokens": 5115
+    },
+    {
+      "item": 5,
+      "work": "Tiger C. Roholt — Distracted from Meaning (2023)",
+      "sources": [
+        "04p"
+      ],
+      "reference": "references/reference-roholt-distracted-from-meaning.md",
+      "sha256": "9775d4ce19c3bfbfd39aa00cb80be563424dbe4324aee9ef0dc67be5f30bda59",
+      "whole_tokens": 5046
+    },
+    {
+      "item": 6,
+      "work": "Robert Rosenberger and Peter-Paul Verbeek, eds. — Postphenomenological Investigations (2015)",
+      "sources": [
+        "05p"
+      ],
+      "reference": "references/reference-rosenberger-verbeek-postphenomenological-investigations.md",
+      "sha256": "3b0a9c4fae18278df7ea0aca4b282eae8b1e05c340d224389b439c18d75fe9ae",
+      "whole_tokens": 6814
+    },
+    {
+      "item": 7,
+      "work": "Peter-Paul Verbeek — Moralizing Technology (2011)",
+      "sources": [
+        "06p"
+      ],
+      "reference": "references/reference-verbeek-moralizing-technology.md",
+      "sha256": "09660dd6001fe6a30c4dd5bb239c0d2b7833f1d0ffce169d8031d1e0d78bd7b9",
+      "whole_tokens": 5319
+    },
+    {
+      "item": 8,
+      "work": "Peter-Paul Verbeek — What Things Do (Robert P. Crease translation, 2005)",
+      "sources": [
+        "07p"
+      ],
+      "reference": "references/reference-verbeek-what-things-do.md",
+      "sha256": "9155551b9527ee07cc6510fc418b8806bee12b492a28f49453510316d4b53e96",
+      "whole_tokens": 4773
+    }
+  ]
+}

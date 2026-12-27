@@ -1,0 +1,4595 @@
+{
+  "sources": {
+    "00e": {
+      "file": "Homo Deus A Brief History of Tomorrow (Yuval Noah Harari).epub",
+      "sha256": "19d4ac15c8394a403c0c080abf1c4d29702abbae8b7740dbd031d6813d7a53a3",
+      "relation": "replacement",
+      "lines": 4218,
+      "bytes": 3764825,
+      "estimated_extracted_tokens": 223950,
+      "unit": "extracted line",
+      "output_budget": 8274,
+      "review_item": 1
+    },
+    "01": {
+      "file": "Nexus-A-Brief-History-of-Information-Networks-from-the-Stone-Age-to-AI-Yuval-Noa.md",
+      "sha256": "4d56a15832b02e92250606b3a03973f69162658256222056eccff613bd3d2772",
+      "relation": "match",
+      "lines": 6674,
+      "unit": "extracted line",
+      "output_budget": 8274,
+      "review_item": 2
+    },
+    "02": {
+      "file": "Technology-and-the-lifeworld-from-garden-to-earth-Ihde-Don-1934-.md",
+      "sha256": "7f06eb7f640cd2a8095400f0869f4227cb0901b5150ecb96a67164ad58fb6c96",
+      "relation": "match",
+      "lines": 6529,
+      "unit": "extracted line",
+      "output_budget": 7542,
+      "review_item": 3
+    },
+    "02p": {
+      "file": "Technology and the lifeworld  from garden to earth (Ihde, Don, 1934-).pdf",
+      "sha256": "e002f9cd85616f976f86773362b9429ec5144d9e650c61fa852bf18c9b2c2d03",
+      "pages": 248,
+      "relation": "Matching PDF consulted for edition, layout and substantive evidence",
+      "lines": 248,
+      "unit": "PDF leaf",
+      "output_budget": 7542,
+      "review_item": 3
+    },
+    "03p": {
+      "file": "Moral Hermeneutics and Technology (Olya Kudina).pdf",
+      "sha256": "4a02a9117f5b4e81126a1973d6aff49affb180af18636fe38a8451e7cab1de51",
+      "pages": 171,
+      "relation": "Matching PDF consulted for edition, layout and substantive evidence",
+      "lines": 171,
+      "unit": "PDF leaf",
+      "output_budget": 6654,
+      "review_item": 4
+    },
+    "04p": {
+      "file": "Distracted from Meaning A Philosophy of Smartphones (Tiger C. Roholt).pdf",
+      "sha256": "fe88abe153316e335d4d5f140f69197524740e9fb84c8dbf2937ac0ccf65742d",
+      "pages": 249,
+      "relation": "Matching PDF consulted for edition, layout and substantive evidence",
+      "lines": 249,
+      "unit": "PDF leaf",
+      "output_budget": 7268,
+      "review_item": 5
+    },
+    "05p": {
+      "file": "Postphenomenological Investigations Essays on Human-Technology Relations (Robert Rosenberger etc.).pdf",
+      "sha256": "202ae9b50f733c9e48b36986e164c5bfe9350d56c3bc024126d110d68768695e",
+      "pages": 283,
+      "relation": "Matching PDF consulted for edition, layout and substantive evidence",
+      "lines": 283,
+      "unit": "PDF leaf",
+      "output_budget": 9300,
+      "review_item": 6
+    },
+    "06p": {
+      "file": "Moralizing Technology Understanding and Designing the Morality of Things (Peter-Paul Verbeek).pdf",
+      "sha256": "afc4408dedeaad6b364de7705ac408ce3462666e2d05380a8819981a9920c580",
+      "relation": "match",
+      "pages": 195,
+      "lines": 195,
+      "unit": "PDF leaf",
+      "output_budget": 7542,
+      "review_item": 7
+    },
+    "07p": {
+      "file": "What Things Do - Philosophical Reflections On Technology, Agency, And Design (Peter-Paul Verbeek).pdf",
+      "sha256": "f5ace8494cf5a401cfe4a8b8985f1318a616e05c95ce1918fdc73c61f4894c0c",
+      "pages": 259,
+      "relation": "Matching PDF consulted for edition, layout and substantive evidence",
+      "lines": 259,
+      "unit": "PDF leaf",
+      "output_budget": 7268,
+      "review_item": 8
+    }
+  },
+  "reads": [
+    {
+      "source": "00e",
+      "start": 422,
+      "end": 424,
+      "tokens": 132,
+      "question": "What signaled rank before mechanization?",
+      "reason": "Coverage review",
+      "window": [
+        422,
+        426
+      ],
+      "offset": [
+        0,
+        530
+      ],
+      "sha256": "bd8caa76090f74c0294f2a9ecd387a1fe017be4bc3039966f8763540e9261cd8",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 430,
+      "end": 430,
+      "tokens": 120,
+      "question": "Why revisit an old signal in a new climate?",
+      "reason": "Coverage review",
+      "window": [
+        430,
+        442
+      ],
+      "offset": [
+        0,
+        480
+      ],
+      "sha256": "20ad16c8c7507a299ca533e2fc2d5538b541faa9f361b6617d192e6048a539e9",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 1950,
+      "end": 1952,
+      "tokens": 145,
+      "question": "Does randomness restore authorship?",
+      "reason": "Coverage review",
+      "window": [
+        1950,
+        1958
+      ],
+      "offset": [
+        889,
+        1469
+      ],
+      "sha256": "21ae0de096c526ee184d1a78b3f27603e1a0d11824bdf3b7709509ad33eafc8f",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2524,
+      "end": 2524,
+      "tokens": 142,
+      "question": "Which obstacle to centralization is contingent?",
+      "reason": "Coverage review",
+      "window": [
+        2520,
+        2532
+      ],
+      "offset": [
+        1976,
+        2546
+      ],
+      "sha256": "2ee36ae6138c1e865e295f1466da2976673b334e13be5f510e36c8984b715f0f",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 424,
+      "end": 424,
+      "tokens": 115,
+      "question": "What made the lawn expensive?",
+      "reason": "Coverage review",
+      "window": [
+        424,
+        424
+      ],
+      "offset": [
+        170,
+        630
+      ],
+      "sha256": "89e3b03ca4280b7df18225149d69d84b4c44fbdf3071fa986f06c9601c5ce0da",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 444,
+      "end": 450,
+      "tokens": 125,
+      "question": "What does historical inquiry free one to do?",
+      "reason": "Coverage review",
+      "window": [
+        444,
+        450
+      ],
+      "offset": [
+        0,
+        500
+      ],
+      "sha256": "c7600c737e157ad4c95cb173581095f869b2c86574408db9141ed8f178df1241",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 1668,
+      "end": 1672,
+      "tokens": 162,
+      "question": "How can humanist judgment improve?",
+      "reason": "Coverage review",
+      "window": [
+        1668,
+        1674
+      ],
+      "offset": [
+        236,
+        886
+      ],
+      "sha256": "d279c390fc9d3a34bc070002c2e17e7aa263bbe02632db11bd49e5c81a7efb69",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2020,
+      "end": 2022,
+      "tokens": 267,
+      "question": "What story makes incompatible choices cohere?",
+      "reason": "Coverage review",
+      "window": [
+        2018,
+        2024
+      ],
+      "offset": [
+        580,
+        1650
+      ],
+      "sha256": "eafe1284afeab5997145099d65066fd833b7cb2bd451cf7d63c0f0c67de71bca",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2530,
+      "end": 2532,
+      "tokens": 148,
+      "question": "Could changes in technology flip institutional preference?",
+      "reason": "Coverage review",
+      "window": [
+        2530,
+        2544
+      ],
+      "offset": [
+        0,
+        595
+      ],
+      "sha256": "56f0f304de27fb6daef222dc96db85540a84c3789c0a2b871a67c4f346dd13dc",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 450,
+      "end": 450,
+      "tokens": 155,
+      "question": "How does a household choose again?",
+      "reason": "Coverage review",
+      "window": [
+        450,
+        456
+      ],
+      "offset": [
+        94,
+        714
+      ],
+      "sha256": "c5e870b23070e5caab1e8f4d4b1fe36754c989f16b54b495183f7f7a1c477c4e",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 1132,
+      "end": 1136,
+      "tokens": 185,
+      "question": "How did the incentive to report abundance redistribute actual grain?",
+      "reason": "Coverage review",
+      "window": [
+        1132,
+        1136
+      ],
+      "offset": [
+        0,
+        740
+      ],
+      "sha256": "a9c5431fb155c0cfbceac44f8298f860ea173be817b3857df3be2ab0a2a21ed5",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2538,
+      "end": 2540,
+      "tokens": 166,
+      "question": "What feature of distributed processing is historically contingent?",
+      "reason": "Coverage review",
+      "window": [
+        2536,
+        2554
+      ],
+      "offset": [
+        66,
+        731
+      ],
+      "sha256": "025fbd7a269c015a72e978abfb38060401f158350e521e21b6d8181e19327ac5",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2020,
+      "end": 2020,
+      "tokens": 75,
+      "question": "Which input reached the speaker?",
+      "reason": "Coverage review",
+      "window": [
+        2020,
+        2022
+      ],
+      "offset": [
+        0,
+        300
+      ],
+      "sha256": "14ca2858103bc51a36ea1e366433a6bda95814e69dcf799a3be5fcadd4620c40",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 452,
+      "end": 452,
+      "tokens": 131,
+      "question": "Does history prohibit a lawn?",
+      "reason": "Coverage review",
+      "window": [
+        452,
+        452
+      ],
+      "offset": [
+        0,
+        525
+      ],
+      "sha256": "3dad7bc14d06badc213ee03c5def8c7e7c571a6fd6c0e67fee6eb03f584d4c22",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2540,
+      "end": 2540,
+      "tokens": 131,
+      "question": "Can distributed processing lose an advantage?",
+      "reason": "Coverage review",
+      "window": [
+        2540,
+        2540
+      ],
+      "offset": [
+        0,
+        525
+      ],
+      "sha256": "783ca9c938860cd67f5cbcb6ef6491f138b25ce10bac83c657ab7c4191cc7b9e",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2542,
+      "end": 2542,
+      "tokens": 113,
+      "question": "Does democracy depend on information channels?",
+      "reason": "Coverage review",
+      "window": [
+        2542,
+        2542
+      ],
+      "offset": [
+        0,
+        455
+      ],
+      "sha256": "39cf9842efcf7a4a22318a53dc54527dfad1f5f8001de5e2213f7e3dfbf20e57",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 618,
+      "end": 622,
+      "tokens": 112,
+      "question": "How does protection change the need for attachment?",
+      "reason": "Coverage review",
+      "window": [
+        618,
+        626
+      ],
+      "offset": [
+        0,
+        450
+      ],
+      "sha256": "04b90f7cdeaa79d6bda871107c1b3e0fd9a1d3ac7d1ad8713234aab086fe3eca",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2446,
+      "end": 2450,
+      "tokens": 122,
+      "question": "Which features go missing when a survey narrows perception?",
+      "reason": "Coverage review",
+      "window": [
+        2446,
+        2456
+      ],
+      "offset": [
+        0,
+        490
+      ],
+      "sha256": "6e027ec869d5155bfbe44aae21543050fffcc15c0611056ba1a25427765a1a04",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2548,
+      "end": 2548,
+      "tokens": 200,
+      "question": "What conditional reversal follows for institutions?",
+      "reason": "Coverage review",
+      "window": [
+        2544,
+        2548
+      ],
+      "offset": [
+        865,
+        1665
+      ],
+      "sha256": "969937e6ab657a70674bcc280246718154218262e76f997c799b51e48f6dffc6",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2552,
+      "end": 2552,
+      "tokens": 115,
+      "question": "Where are decisions made when a vote happens rarely?",
+      "reason": "Coverage review",
+      "window": [
+        2552,
+        2556
+      ],
+      "offset": [
+        0,
+        460
+      ],
+      "sha256": "b0ead52b2889d458023d8b88c790212eb474f4eb3fb4283ac43ba5f87f666a17",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2462,
+      "end": 2464,
+      "tokens": 151,
+      "question": "What changed in mapping sensory space?",
+      "reason": "Coverage review",
+      "window": [
+        2458,
+        2464
+      ],
+      "offset": [
+        1822,
+        2427
+      ],
+      "sha256": "2b4afe321ce95cfe34fa4a6b64f68145004be7816ead3278040aba444d06592a",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2544,
+      "end": 2546,
+      "tokens": 170,
+      "question": "What would have to change to favor centralization?",
+      "reason": "Coverage review",
+      "window": [
+        2544,
+        2546
+      ],
+      "offset": [
+        0,
+        680
+      ],
+      "sha256": "1c69304a7809a31a06cf4f4887b7db3504a06b23fc96e55333af6a021dd01133",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 2550,
+      "end": 2550,
+      "tokens": 110,
+      "question": "How did early Internet standards shift later options?",
+      "reason": "Coverage review",
+      "window": [
+        2550,
+        2550
+      ],
+      "offset": [
+        0,
+        440
+      ],
+      "sha256": "bd5e8af93e22c6e0de6d79b7505a2781f3ab8a99e9e216d3b55b20ba89be5865",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "00e",
+      "start": 1674,
+      "end": 1674,
+      "tokens": 112,
+      "question": "How does an expert listen differently?",
+      "reason": "Coverage review",
+      "window": [
+        1674,
+        1674
+      ],
+      "offset": [
+        0,
+        450
+      ],
+      "sha256": "25dc9e9e1a82907b1f3b1be407fb15f0656563261bb568d6bc0cf3f1cfdb0fc8",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 395,
+      "end": 395,
+      "tokens": 137,
+      "question": "What lets a founding narrative survive a correction?",
+      "reason": "Coverage review",
+      "window": [
+        393,
+        399
+      ],
+      "offset": [
+        528,
+        1078
+      ],
+      "sha256": "79d455b6c0820dd71e74d30a140895e4f61c90b2556c9763dc5a55af553f322f",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 900,
+      "end": 900,
+      "tokens": 143,
+      "question": "What differentiates degrees of democracy?",
+      "reason": "Coverage review",
+      "window": [
+        898,
+        908
+      ],
+      "offset": [
+        136,
+        711
+      ],
+      "sha256": "aacbd9f72c64d51a363fb697594cdc7d0f00293745dc360c00a46a8eb7675256",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1101,
+      "end": 1101,
+      "tokens": 157,
+      "question": "How can lateral ties erode the need for central information?",
+      "reason": "Coverage review",
+      "window": [
+        1101,
+        1109
+      ],
+      "offset": [
+        0,
+        630
+      ],
+      "sha256": "9de4d7745047864360b22172329fa0e0fb5482af4f722052e3a9839cfef11cbe",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1445,
+      "end": 1447,
+      "tokens": 132,
+      "question": "What kinds of surveillance require different remedies?",
+      "reason": "Coverage review",
+      "window": [
+        1445,
+        1451
+      ],
+      "offset": [
+        0,
+        530
+      ],
+      "sha256": "b6aa04fe95c1b525ba2b87ba95a844149c683f174f186dafe8b671050ec9d0b0",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1551,
+      "end": 1551,
+      "tokens": 145,
+      "question": "Which part of the goal cannot be fully specified?",
+      "reason": "Coverage review",
+      "window": [
+        1551,
+        1563
+      ],
+      "offset": [
+        1361,
+        1941
+      ],
+      "sha256": "2d9fdb5b8cee411ebf9c9ffad2da60421e751c6b2bb11918e0036d53fd2e7ccb",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1669,
+      "end": 1673,
+      "tokens": 162,
+      "question": "How can a model generate confirming evidence?",
+      "reason": "Coverage review",
+      "window": [
+        1661,
+        1673
+      ],
+      "offset": [
+        5480,
+        6130
+      ],
+      "sha256": "e3407b0bb73bb83336671a415f188e70cb1fc1994a7d212398b0028ff93f7238",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1681,
+      "end": 1681,
+      "tokens": 197,
+      "question": "What changes when a policing prediction directs observation?",
+      "reason": "Coverage review",
+      "window": [
+        1681,
+        1695
+      ],
+      "offset": [
+        0,
+        790
+      ],
+      "sha256": "8159a8a57c65037ed03f2973c3aab2fd7e446338b84f5d47a976b8333cd382f5",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1914,
+      "end": 1914,
+      "tokens": 166,
+      "question": "How would the proposal distinguish tools from disguised speakers?",
+      "reason": "Coverage review",
+      "window": [
+        1914,
+        1926
+      ],
+      "offset": [
+        799,
+        1464
+      ],
+      "sha256": "a1a4f0cc30e204ba3dd95b65909ce7a18c76701a0d0f347b0e92cd1f952127b1",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1973,
+      "end": 1977,
+      "tokens": 142,
+      "question": "Could automated handling shield a ruler from feedback?",
+      "reason": "Coverage review",
+      "window": [
+        1973,
+        1983
+      ],
+      "offset": [
+        133,
+        703
+      ],
+      "sha256": "d04c23cdc007407b033df9284a3a9ebcffad0bb03aeffc0af27b099fbe0ad6f4",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 2103,
+      "end": 2107,
+      "tokens": 167,
+      "question": "What bargaining power does manufacture retain under a global split?",
+      "reason": "Coverage review",
+      "window": [
+        2103,
+        2115
+      ],
+      "offset": [
+        768,
+        1438
+      ],
+      "sha256": "cf37d273cb8ddc4f7e0fa88d99fdc5330329ea72a17a3d07b81a7d0af2e415e2",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 2141,
+      "end": 2141,
+      "tokens": 147,
+      "question": "Why do rival countries still have an incentive to agree?",
+      "reason": "Coverage review",
+      "window": [
+        2141,
+        2151
+      ],
+      "offset": [
+        205,
+        795
+      ],
+      "sha256": "b9a6a03364ed0d7411fbe717f25dfe01d1478e230a779bf7517afdec38f3fa1a",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 2190,
+      "end": 2192,
+      "tokens": 127,
+      "question": "How do historical parallels change the proposed response?",
+      "reason": "Coverage review",
+      "window": [
+        2190,
+        2208
+      ],
+      "offset": [
+        0,
+        510
+      ],
+      "sha256": "0b325e332256eadce1503a0f041d3c591677a38d6dff0940c864ddfbcda1413a",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1693,
+      "end": 1693,
+      "tokens": 218,
+      "question": "What else can encode the selection criterion after the visible proxy is removed?",
+      "reason": "Coverage review",
+      "window": [
+        1693,
+        1693
+      ],
+      "offset": [
+        0,
+        875
+      ],
+      "sha256": "c2862dd18672c79cf20d91d2248d51ea4e1a36dac7ffc770a02dcdb86d332d62",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1916,
+      "end": 1918,
+      "tokens": 176,
+      "question": "Which kind of participation should still be possible?",
+      "reason": "Coverage review",
+      "window": [
+        1916,
+        1924
+      ],
+      "offset": [
+        0,
+        705
+      ],
+      "sha256": "0a5408cf86764f26307bd53604d6f5291fa43792a321a48b2e4283db5c9509ba",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1977,
+      "end": 1977,
+      "tokens": 142,
+      "question": "How does intimidation affect users and developers?",
+      "reason": "Coverage review",
+      "window": [
+        1977,
+        1979
+      ],
+      "offset": [
+        1115,
+        1685
+      ],
+      "sha256": "6501f563112ccdc8d48089fc6696cba2e6af21972dfe15f1ce6ec9754cb0bfee",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 2071,
+      "end": 2071,
+      "tokens": 145,
+      "question": "What happens if data are exported cheaply and services bought back?",
+      "reason": "Coverage review",
+      "window": [
+        2071,
+        2085
+      ],
+      "offset": [
+        900,
+        1480
+      ],
+      "sha256": "b2e41e569c9c3a020fb5919c45d43dfd9c043ab87c5eaab7319cb560371be46c",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 902,
+      "end": 904,
+      "tokens": 120,
+      "question": "Which small-scale powers can survive between elections?",
+      "reason": "Coverage review",
+      "window": [
+        902,
+        906
+      ],
+      "offset": [
+        0,
+        480
+      ],
+      "sha256": "2534facd1bcddb5b5c8668ab51e7d0da8e805876a4ed28c8d1f668579f115c3b",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 293,
+      "end": 293,
+      "tokens": 95,
+      "question": "When may a connected string work without conveying a claim?",
+      "reason": "Coverage review",
+      "window": [
+        292,
+        301
+      ],
+      "offset": [
+        0,
+        380
+      ],
+      "sha256": "918da9ede08b7bb42a089e12d78418dd3fdde0f33e7a38eeebb15fcd1705438b",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1918,
+      "end": 1920,
+      "tokens": 167,
+      "question": "Who takes responsibility for curation?",
+      "reason": "Coverage review",
+      "window": [
+        1918,
+        1920
+      ],
+      "offset": [
+        376,
+        1046
+      ],
+      "sha256": "8f221fded03bf5204ac1f1ae5ee480c3d9b82eda58cfe2e5e2bbfe83df4990d1",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1977,
+      "end": 1977,
+      "tokens": 121,
+      "question": "How could the remedy hit humans?",
+      "reason": "Coverage review",
+      "window": [
+        1977,
+        1977
+      ],
+      "offset": [
+        0,
+        485
+      ],
+      "sha256": "26a4e60b356d52294574c2f58986cba7f456bc2278beff5c3d20c29410c9af3e",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 1679,
+      "end": 1681,
+      "tokens": 130,
+      "question": "Are categories sampled at the same rates?",
+      "reason": "Coverage review",
+      "window": [
+        1679,
+        1685
+      ],
+      "offset": [
+        0,
+        520
+      ],
+      "sha256": "ca1abcef15690cb460b9aa878e9fb517e2fcddd6bb5519200990c9003d6497de",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "01",
+      "start": 461,
+      "end": 461,
+      "tokens": 110,
+      "question": "What difference can losing the record make after payment?",
+      "reason": "Coverage review",
+      "window": [
+        454,
+        470
+      ],
+      "offset": [
+        2812,
+        3252
+      ],
+      "sha256": "1a7a60e05161928211ad60497036d4a19946823a5ffbef2c2f60f516742bb37e",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02",
+      "start": 4082,
+      "end": 4088,
+      "tokens": 210,
+      "question": "What changed for both handwriting and composing at a keyboard?",
+      "reason": "Coverage review",
+      "window": [
+        4082,
+        4096
+      ],
+      "offset": [
+        246,
+        1086
+      ],
+      "sha256": "f0f8b165821179a36dc4b1e765e59cb438151fb6a54bb0594dcd71b34c04631b",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02",
+      "start": 4244,
+      "end": 4250,
+      "tokens": 150,
+      "question": "Which practice lets an island move?",
+      "reason": "Coverage review",
+      "window": [
+        4237,
+        4258
+      ],
+      "offset": [
+        165,
+        765
+      ],
+      "sha256": "265cfb0390ea603761997f47d975764280ec36f43ded3477736b0e666f519c9c",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02",
+      "start": 5480,
+      "end": 5494,
+      "tokens": 131,
+      "question": "What kind of foresight could stewardship claim?",
+      "reason": "Coverage review",
+      "window": [
+        5480,
+        5503
+      ],
+      "offset": [
+        0,
+        525
+      ],
+      "sha256": "13fb8fdd5d7289ae35c3154cdd810ed45e4c10ecf9893a353be0563e91502c53",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 12,
+      "end": 12,
+      "tokens": 178,
+      "question": "Which sections carry the progression from the garden to the epilogue?",
+      "reason": "Coverage review",
+      "window": [
+        12,
+        12
+      ],
+      "offset": [
+        0,
+        712
+      ],
+      "sha256": "9927fff4018cbc034aa622fc63ae507cd5a3864d0f6e6bc2e39b825df0dd8023",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 55,
+      "end": 55,
+      "tokens": 112,
+      "question": "What becomes visible when activity continues normally?",
+      "reason": "Coverage review",
+      "window": [
+        55,
+        55
+      ],
+      "offset": [
+        507,
+        957
+      ],
+      "sha256": "fe3a347198a3c52a0ffdf1c9ad9463594cd22dcf0a308e2d537da055e6ec19b4",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 159,
+      "end": 159,
+      "tokens": 153,
+      "question": "What changes before typing?",
+      "reason": "Coverage review",
+      "window": [
+        159,
+        159
+      ],
+      "offset": [
+        576,
+        1191
+      ],
+      "sha256": "caf9d58e7357a823b58ae731871d3e6d1b6bf3af366ae358b2caf6a4f3e3ebdb",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 160,
+      "end": 160,
+      "tokens": 320,
+      "question": "What actually differs between typewriter and processor?",
+      "reason": "Coverage review",
+      "window": [
+        160,
+        160
+      ],
+      "offset": [
+        54,
+        1334
+      ],
+      "sha256": "0511845e438c2d8c3eea4596dfeb5ce39a90890be24168817ad749109abf494c",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 161,
+      "end": 161,
+      "tokens": 140,
+      "question": "Does style follow from use?",
+      "reason": "Coverage review",
+      "window": [
+        161,
+        161
+      ],
+      "offset": [
+        0,
+        560
+      ],
+      "sha256": "e2e0aea83542dee43414667b94ee46c9b1c0aaf5eddaa412263758df690c4eda",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 198,
+      "end": 198,
+      "tokens": 200,
+      "question": "Which part of the treatment could the family actually choose?",
+      "reason": "Coverage review",
+      "window": [
+        198,
+        198
+      ],
+      "offset": [
+        2141,
+        2941
+      ],
+      "sha256": "ab11297fff3db2eabb0ffa0df921f4cdb21deeb1403188b29761b9f1f9349663",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 206,
+      "end": 206,
+      "tokens": 142,
+      "question": "What units participate in an oscillation?",
+      "reason": "Coverage review",
+      "window": [
+        206,
+        206
+      ],
+      "offset": [
+        397,
+        967
+      ],
+      "sha256": "03ef8619667410968fb22007458dd28144b30246611ccf6d0e6d34dbe57c11a3",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 235,
+      "end": 235,
+      "tokens": 116,
+      "question": "What kind of discovery does Galileo II make?",
+      "reason": "Coverage review",
+      "window": [
+        235,
+        235
+      ],
+      "offset": [
+        1348,
+        1813
+      ],
+      "sha256": "f5a6f1d1861cf024584a2d1d8286ba27dad2e4eeec5b71fce08ee4b14135d612",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 11,
+      "end": 11,
+      "tokens": 132,
+      "question": "What sequence sets up the programs?",
+      "reason": "Coverage review",
+      "window": [
+        11,
+        11
+      ],
+      "offset": [
+        0,
+        530
+      ],
+      "sha256": "ad6f3edf385a8d5e3cc82af0caeb6bd1e96c453878346ca5338c9b6441af2a64",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 96,
+      "end": 96,
+      "tokens": 155,
+      "question": "What does the telephone reduce?",
+      "reason": "Coverage review",
+      "window": [
+        96,
+        96
+      ],
+      "offset": [
+        75,
+        695
+      ],
+      "sha256": "5e91d7874dfead49c3acedd29ff916b8b0411dfafadab36d0fb35b4e08f5f4d6",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 103,
+      "end": 103,
+      "tokens": 168,
+      "question": "What is read when signs exceed ordinary perception?",
+      "reason": "Coverage review",
+      "window": [
+        103,
+        103
+      ],
+      "offset": [
+        1969,
+        2644
+      ],
+      "sha256": "e8117b8dc850e63697d461f1dc92833146763e745b7a9e1b32eeb902c8acf2f0",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 105,
+      "end": 105,
+      "tokens": 177,
+      "question": "Which breakdown can the operator detect?",
+      "reason": "Coverage review",
+      "window": [
+        105,
+        105
+      ],
+      "offset": [
+        929,
+        1639
+      ],
+      "sha256": "6ec42ee2f3890c48eb49d7cf4c1b385996a1eb7992c498ec9949dfcadf8e3d19",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 159,
+      "end": 159,
+      "tokens": 312,
+      "question": "How does difficulty of correction affect composition?",
+      "reason": "Coverage review",
+      "window": [
+        159,
+        159
+      ],
+      "offset": [
+        1852,
+        3102
+      ],
+      "sha256": "f8a907fdd28c754d04d38f6a5b242bd12b6884da0fab9d9a61f225be6501d0a5",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 199,
+      "end": 199,
+      "tokens": 220,
+      "question": "What threshold was crossed during care?",
+      "reason": "Coverage review",
+      "window": [
+        199,
+        199
+      ],
+      "offset": [
+        0,
+        880
+      ],
+      "sha256": "27187eda08ffba5ae238f9eb509e75f603ecd30a031176b7068ab29ab168d405",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 236,
+      "end": 236,
+      "tokens": 141,
+      "question": "How did the kitchen discussion modify an investigation?",
+      "reason": "Coverage review",
+      "window": [
+        236,
+        236
+      ],
+      "offset": [
+        1923,
+        2488
+      ],
+      "sha256": "6ce471130c31cc53c72bb0943a43b1005ea6a4f55083c6f12e514d957db85c0a",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 33,
+      "end": 33,
+      "tokens": 105,
+      "question": "Which relations make the garden exceptional?",
+      "reason": "Coverage review",
+      "window": [
+        33,
+        33
+      ],
+      "offset": [
+        0,
+        420
+      ],
+      "sha256": "6cd6730807aed93b56da58e008e57b41ebb03eb327c5ad0e878224ebc6cd7ce8",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 105,
+      "end": 105,
+      "tokens": 183,
+      "question": "Which independent view is sometimes lost?",
+      "reason": "Coverage review",
+      "window": [
+        105,
+        105
+      ],
+      "offset": [
+        1570,
+        2305
+      ],
+      "sha256": "c23af24a415fd5a27beddf29fdeb4fd79957b7c71eb5edea3f440f693567db64",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 106,
+      "end": 106,
+      "tokens": 96,
+      "question": "What if both text and device look normal?",
+      "reason": "Coverage review",
+      "window": [
+        106,
+        106
+      ],
+      "offset": [
+        0,
+        385
+      ],
+      "sha256": "1dc531996f41a2b6df539251207069c1d4e9e1715e8c86b8c519f17f63acc504",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 199,
+      "end": 199,
+      "tokens": 232,
+      "question": "Was one family treatment decision final?",
+      "reason": "Coverage review",
+      "window": [
+        199,
+        199
+      ],
+      "offset": [
+        903,
+        1833
+      ],
+      "sha256": "2c5c9120cdcb56208c7f5a05aa693de7b2d10544f2f6b58347ed9a73d4624bf1",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 160,
+      "end": 160,
+      "tokens": 145,
+      "question": "Which cultural decision sets the boundary of erasure?",
+      "reason": "Coverage review",
+      "window": [
+        160,
+        160
+      ],
+      "offset": [
+        2482,
+        3062
+      ],
+      "sha256": "df238ea4748aa203f3c3d07ca6c86368eb0f2f589b16ca4098cc0428366c8db0",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 78,
+      "end": 78,
+      "tokens": 113,
+      "question": "What changes with clock availability?",
+      "reason": "Coverage review",
+      "window": [
+        78,
+        78
+      ],
+      "offset": [
+        0,
+        455
+      ],
+      "sha256": "950d6cb83de7b5e52dbeb6034d8a1fad74989d3567637c321e7b50b56bbe9d19",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 89,
+      "end": 89,
+      "tokens": 117,
+      "question": "Which paths from technics are alternatives?",
+      "reason": "Coverage review",
+      "window": [
+        89,
+        89
+      ],
+      "offset": [
+        0,
+        470
+      ],
+      "sha256": "a18568cec7f284d57395d145ea4cde4d975cd452d1ccb6f7c8628718e3d6e51e",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 105,
+      "end": 105,
+      "tokens": 156,
+      "question": "What did lever movement fail to confirm?",
+      "reason": "Coverage review",
+      "window": [
+        105,
+        105
+      ],
+      "offset": [
+        2236,
+        2861
+      ],
+      "sha256": "1be0cbc08161ca60e2ee1f84f9392395d5f30ad2b2228142a3b79fda47338342",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 199,
+      "end": 199,
+      "tokens": 112,
+      "question": "Which support did the family elect to forgo?",
+      "reason": "Coverage review",
+      "window": [
+        199,
+        199
+      ],
+      "offset": [
+        1742,
+        2192
+      ],
+      "sha256": "5fd28abde72ef130ab0f94a7ffc442ad432c93f771cf26f524f2348d54b185b3",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 79,
+      "end": 79,
+      "tokens": 135,
+      "question": "How does a clock affect the way time is seen?",
+      "reason": "Coverage review",
+      "window": [
+        79,
+        79
+      ],
+      "offset": [
+        0,
+        540
+      ],
+      "sha256": "9e7b1137cb39946a827de433cc3d80616e2ade29fd1f33cabf30d9e58c6f4775",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 79,
+      "end": 79,
+      "tokens": 160,
+      "question": "What is the contrasting use of the clock?",
+      "reason": "Coverage review",
+      "window": [
+        79,
+        79
+      ],
+      "offset": [
+        505,
+        1145
+      ],
+      "sha256": "b7984d81589c6a30497b56416f6da7e7d3c642ba9799db19028690a8bc6fc8c3",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "02p",
+      "start": 160,
+      "end": 160,
+      "tokens": 110,
+      "question": "How much variety did Ihde leave in preference?",
+      "reason": "Coverage review",
+      "window": [
+        160,
+        160
+      ],
+      "offset": [
+        1320,
+        1760
+      ],
+      "sha256": "4b4694ad7804a28a5431e63214db1f84130a849f4dde6651d46e4cb5169083ee",
+      "resolution": "See review item 3 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 26,
+      "end": 26,
+      "tokens": 125,
+      "question": "When do two uses of the same value diverge?",
+      "reason": "Coverage review",
+      "window": [
+        26,
+        26
+      ],
+      "offset": [
+        2712,
+        3212
+      ],
+      "sha256": "b69621e5e79edce0f0b777f4c1ef0a999ba88768d214577b455c89846a6d1879",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 36,
+      "end": 36,
+      "tokens": 122,
+      "question": "How do means change ends?",
+      "reason": "Coverage review",
+      "window": [
+        36,
+        36
+      ],
+      "offset": [
+        0,
+        490
+      ],
+      "sha256": "9eaf5d8f1e82f5fb8eb771005d5ee990e85bd4cefe3cd1029ce51b6352d65331",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 47,
+      "end": 47,
+      "tokens": 122,
+      "question": "Does a shared value imply stable practice?",
+      "reason": "Coverage review",
+      "window": [
+        47,
+        47
+      ],
+      "offset": [
+        0,
+        490
+      ],
+      "sha256": "63b3dac2027f2e4038a3335f6218c9b3e3fb3eba1f3f36bafc40d1c46677a258",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 69,
+      "end": 69,
+      "tokens": 125,
+      "question": "Whose privacy concerns were sampled?",
+      "reason": "Coverage review",
+      "window": [
+        69,
+        69
+      ],
+      "offset": [
+        104,
+        604
+      ],
+      "sha256": "e0e01700b5805b0497fff9b51ddea9428bdae3f8e7cdb104c454b1f64ebff6c5",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 95,
+      "end": 95,
+      "tokens": 155,
+      "question": "What precisely was the method here?",
+      "reason": "Coverage review",
+      "window": [
+        95,
+        95
+      ],
+      "offset": [
+        0,
+        620
+      ],
+      "sha256": "63f96edb519c02ed3b60577f337bffe870d2dcba67abd08c782479ee557c859d",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 101,
+      "end": 101,
+      "tokens": 151,
+      "question": "What did a respondent revise after considering circumstances?",
+      "reason": "Coverage review",
+      "window": [
+        101,
+        101
+      ],
+      "offset": [
+        0,
+        605
+      ],
+      "sha256": "411f8c31b40fe012bd732b74c600a82139638f5ee319740e0b4d7bbcd44c6609",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 105,
+      "end": 105,
+      "tokens": 162,
+      "question": "What survives variation in an imagined case?",
+      "reason": "Coverage review",
+      "window": [
+        105,
+        105
+      ],
+      "offset": [
+        53,
+        703
+      ],
+      "sha256": "c99af0639a1d3fcc1fa28393bd5a7170184d312cee5bb7e8960762d17096c41d",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 98,
+      "end": 98,
+      "tokens": 145,
+      "question": "How were individual histories elicited?",
+      "reason": "Coverage review",
+      "window": [
+        98,
+        98
+      ],
+      "offset": [
+        0,
+        580
+      ],
+      "sha256": "54a7f67c265ec47638f6b4f5fb890d020f61d761f9b9857a96d4f3f26759c6aa",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 99,
+      "end": 99,
+      "tokens": 175,
+      "question": "What does idiographic work require before comparison?",
+      "reason": "Coverage review",
+      "window": [
+        99,
+        99
+      ],
+      "offset": [
+        2456,
+        3156
+      ],
+      "sha256": "6d5f25eb40ff7d8e0640a0bc1831d1bc7384f448529a5c4447327a99761a17f2",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 102,
+      "end": 102,
+      "tokens": 167,
+      "question": "Which family history frames preference?",
+      "reason": "Coverage review",
+      "window": [
+        102,
+        102
+      ],
+      "offset": [
+        0,
+        670
+      ],
+      "sha256": "65bb941aec34fbfe737f90d2f39a7e2906e2d212ca77ee5e33499f46c291ee61",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 105,
+      "end": 105,
+      "tokens": 195,
+      "question": "What is the opposing interpretation?",
+      "reason": "Coverage review",
+      "window": [
+        105,
+        105
+      ],
+      "offset": [
+        624,
+        1404
+      ],
+      "sha256": "b76d625a83f0d61c28496cfd8eb2db0cca156d4cbca457ababac6443488f67e6",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 106,
+      "end": 106,
+      "tokens": 157,
+      "question": "Does restriction follow from accepting parenthood?",
+      "reason": "Coverage review",
+      "window": [
+        106,
+        106
+      ],
+      "offset": [
+        0,
+        630
+      ],
+      "sha256": "10841b8da26a65a43117b93cf3962668d1b30a4605e2d1a94e1c57257e4604fe",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 107,
+      "end": 107,
+      "tokens": 142,
+      "question": "How is a good parent underdetermined?",
+      "reason": "Coverage review",
+      "window": [
+        107,
+        107
+      ],
+      "offset": [
+        1691,
+        2261
+      ],
+      "sha256": "1641f2f4ca361cb6af789d7a4ff0edd0d9c00ae2a08c036bcc2dfabf51305f21",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 122,
+      "end": 122,
+      "tokens": 138,
+      "question": "What returns in the lemniscate?",
+      "reason": "Coverage review",
+      "window": [
+        122,
+        122
+      ],
+      "offset": [
+        0,
+        555
+      ],
+      "sha256": "0afad8d7d29030546f9fdd7f6b25d554a7e134501464925c4ad0d5662c3700a2",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 134,
+      "end": 134,
+      "tokens": 145,
+      "question": "What device alters a design value?",
+      "reason": "Coverage review",
+      "window": [
+        134,
+        134
+      ],
+      "offset": [
+        0,
+        580
+      ],
+      "sha256": "ab3224b07be26f0ab312da14697c6ab458d7e07222fae2dbe04f46755f55ddbe",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 140,
+      "end": 140,
+      "tokens": 167,
+      "question": "How can friction be evidence?",
+      "reason": "Coverage review",
+      "window": [
+        140,
+        140
+      ],
+      "offset": [
+        400,
+        1070
+      ],
+      "sha256": "5cd727bff87631a29ec75a0ba04a8568997ba07ef70dd0a293e07c0333141b35",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 143,
+      "end": 143,
+      "tokens": 135,
+      "question": "What does the governance proposal preserve?",
+      "reason": "Coverage review",
+      "window": [
+        143,
+        143
+      ],
+      "offset": [
+        0,
+        540
+      ],
+      "sha256": "7d75316ac5d834ba89929db7fec60be697917656365af6292ae0c861cc2776cf",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 108,
+      "end": 108,
+      "tokens": 205,
+      "question": "What was the outcome for the farmer and its proposed reach?",
+      "reason": "Coverage review",
+      "window": [
+        108,
+        108
+      ],
+      "offset": [
+        0,
+        820
+      ],
+      "sha256": "cabb193c7370fae3314974ac729d179e6a42a7629ea1fd78955f68bec7431f5c",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 106,
+      "end": 106,
+      "tokens": 217,
+      "question": "Which direction could the relation reverse?",
+      "reason": "Coverage review",
+      "window": [
+        106,
+        106
+      ],
+      "offset": [
+        685,
+        1555
+      ],
+      "sha256": "bf7b2df8c6377dc15e54cc9866f7adaac27c688c1379311f78f8ba31eb839c2f",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 99,
+      "end": 99,
+      "tokens": 187,
+      "question": "Which tasks did the interviewer assign?",
+      "reason": "Coverage review",
+      "window": [
+        99,
+        99
+      ],
+      "offset": [
+        900,
+        1650
+      ],
+      "sha256": "1034410d05c6eabd83a603d359b334fdb767fbd08b4d5799c4e73b7fffad1e92",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 70,
+      "end": 70,
+      "tokens": 162,
+      "question": "How many comments supplied the privacy analysis?",
+      "reason": "Coverage review",
+      "window": [
+        70,
+        70
+      ],
+      "offset": [
+        647,
+        1297
+      ],
+      "sha256": "e54a8c2d1fd42bbba33f41d6c55a6dcc44b79a96c31b397be533ccdd3df393e4",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 123,
+      "end": 123,
+      "tokens": 175,
+      "question": "What changes in the second encounter?",
+      "reason": "Coverage review",
+      "window": [
+        123,
+        123
+      ],
+      "offset": [
+        0,
+        700
+      ],
+      "sha256": "08dabfaa9859664258b013d70fe2688fbbbcd757666edbfe71c14cf2f3e96137",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 144,
+      "end": 144,
+      "tokens": 125,
+      "question": "How does a scenario differ from a finding?",
+      "reason": "Coverage review",
+      "window": [
+        144,
+        144
+      ],
+      "offset": [
+        1326,
+        1826
+      ],
+      "sha256": "cbd7c35c0e006e2cb4e0bc76971b9460ae6b9f62f8070ab555328ab37d9382f1",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 69,
+      "end": 69,
+      "tokens": 247,
+      "question": "How was the selection narrowed?",
+      "reason": "Coverage review",
+      "window": [
+        69,
+        69
+      ],
+      "offset": [
+        1993,
+        2983
+      ],
+      "sha256": "43940396daab5137700f9f640224b6590624340f36c94f5ce12e32f6c816c523",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 70,
+      "end": 70,
+      "tokens": 150,
+      "question": "How does implicit inclusion alter selection?",
+      "reason": "Coverage review",
+      "window": [
+        70,
+        70
+      ],
+      "offset": [
+        0,
+        602
+      ],
+      "sha256": "20b8e606d5ce44ba320bfd2b99dd16d0571eccf5f058a70a86ab495808c8f361",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 122,
+      "end": 122,
+      "tokens": 245,
+      "question": "What can a second encounter disclose about context?",
+      "reason": "Coverage review",
+      "window": [
+        122,
+        122
+      ],
+      "offset": [
+        523,
+        1503
+      ],
+      "sha256": "548bfc8b78f771100e29ae9b360a7c1c1950ab0bed415187874c3b698668ab16",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 37,
+      "end": 37,
+      "tokens": 140,
+      "question": "Why is an end provisional?",
+      "reason": "Coverage review",
+      "window": [
+        37,
+        37
+      ],
+      "offset": [
+        0,
+        560
+      ],
+      "sha256": "dd3c697c639bac4e2c2ffb632825285a8220517fe70fb0e69555a23f82a98162",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 106,
+      "end": 106,
+      "tokens": 172,
+      "question": "Are some values reinforced rather than changed?",
+      "reason": "Coverage review",
+      "window": [
+        106,
+        106
+      ],
+      "offset": [
+        1650,
+        2340
+      ],
+      "sha256": "0db4797c75ff806c1abf353c3e3cd3bb35685a06ae08f4b4c58cfdcc1916218e",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 69,
+      "end": 69,
+      "tokens": 260,
+      "question": "Which subset follows from screening the 2064 comments?",
+      "reason": "Coverage review",
+      "window": [
+        69,
+        69
+      ],
+      "offset": [
+        935,
+        1975
+      ],
+      "sha256": "3931c68e3031b2a0e6a716def7820bdadc3bef39453dc156dc2cc585668ef957",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 26,
+      "end": 26,
+      "tokens": 147,
+      "question": "How do public-health duties and exclusion diverge?",
+      "reason": "Coverage review",
+      "window": [
+        26,
+        26
+      ],
+      "offset": [
+        2030,
+        2620
+      ],
+      "sha256": "49c23c18e3d387641c77ebfcc43f0fe380d1f559d4d10648bb3351533a45de5c",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 135,
+      "end": 135,
+      "tokens": 137,
+      "question": "How is the designer meant to identify future participants?",
+      "reason": "Coverage review",
+      "window": [
+        135,
+        135
+      ],
+      "offset": [
+        0,
+        550
+      ],
+      "sha256": "4e05f8898af1e11ed8cf655961b600eb2b77bd3797d4a911dd41be61712d84a4",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 100,
+      "end": 100,
+      "tokens": 115,
+      "question": "What parts of an interview are recoverable from its coding?",
+      "reason": "Coverage review",
+      "window": [
+        100,
+        100
+      ],
+      "offset": [
+        0,
+        460
+      ],
+      "sha256": "f46746a4aa8131dac24509c9ba1f3a74c033a724670cad88fe77f8c216172183",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 100,
+      "end": 100,
+      "tokens": 250,
+      "question": "When does a single interview qualify?",
+      "reason": "Coverage review",
+      "window": [
+        100,
+        100
+      ],
+      "offset": [
+        181,
+        1181
+      ],
+      "sha256": "6bb3179d7193b0a554c834e5a28e97ea42c56e507a3b035e9494f4ae0ee0efcb",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 135,
+      "end": 135,
+      "tokens": 197,
+      "question": "How can control of data displace another meaning?",
+      "reason": "Coverage review",
+      "window": [
+        135,
+        135
+      ],
+      "offset": [
+        530,
+        1320
+      ],
+      "sha256": "2a0227f5ff752313db98e4cbfb542bbc6cb87566532655c2e0b2ebe3f6a128a9",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "03p",
+      "start": 107,
+      "end": 107,
+      "tokens": 120,
+      "question": "Does the example specify a product?",
+      "reason": "Coverage review",
+      "window": [
+        107,
+        107
+      ],
+      "offset": [
+        2261,
+        2741
+      ],
+      "sha256": "ae906da7289e4074e0fdcb0ec480fe07ebb86b7d172b1bec60fa2686bf87e9b4",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 14,
+      "end": 14,
+      "tokens": 100,
+      "question": "Which problem does the opening define?",
+      "reason": "Coverage review",
+      "window": [
+        14,
+        14
+      ],
+      "offset": [
+        0,
+        400
+      ],
+      "sha256": "55ac2e9c9b10c50b8f58b51356473f09394b50a4613778cb59351f92eab2afd5",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 33,
+      "end": 33,
+      "tokens": 115,
+      "question": "What a performance comparison omits?",
+      "reason": "Coverage review",
+      "window": [
+        33,
+        33
+      ],
+      "offset": [
+        30,
+        490
+      ],
+      "sha256": "9385539e656d19db826f078e3d6d797855592af8723786d6b22e0d8a20e1fecb",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 44,
+      "end": 44,
+      "tokens": 140,
+      "question": "When is a competing habit weak?",
+      "reason": "Coverage review",
+      "window": [
+        44,
+        44
+      ],
+      "offset": [
+        0,
+        560
+      ],
+      "sha256": "333b7026db39b6b3091ee14b21b627b7ae532c1132f758c446c96f1ad3cbb525",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 69,
+      "end": 69,
+      "tokens": 177,
+      "question": "Which two levels distinguish the interviews?",
+      "reason": "Coverage review",
+      "window": [
+        69,
+        69
+      ],
+      "offset": [
+        234,
+        944
+      ],
+      "sha256": "1185b9048d9dfb204dc7f4b3480d0b56f61bc3fdb34f9d8838f2bb949f8ac1b2",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 71,
+      "end": 71,
+      "tokens": 187,
+      "question": "What changes in the second interview?",
+      "reason": "Coverage review",
+      "window": [
+        71,
+        71
+      ],
+      "offset": [
+        211,
+        961
+      ],
+      "sha256": "7aa58924fbb6ae0fd74948dd0d770b9ee25bc1ca4132165797adce90b5d0b93c",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 101,
+      "end": 101,
+      "tokens": 153,
+      "question": "How does development bear on fulfillment?",
+      "reason": "Coverage review",
+      "window": [
+        101,
+        101
+      ],
+      "offset": [
+        0,
+        615
+      ],
+      "sha256": "d7423f41e1230c2e690b8bafee13f0555073f07adb2fb69b0dbe251b4ed6edea",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 157,
+      "end": 157,
+      "tokens": 152,
+      "question": "Which example contests the worth condition?",
+      "reason": "Coverage review",
+      "window": [
+        157,
+        157
+      ],
+      "offset": [
+        1323,
+        1933
+      ],
+      "sha256": "18b9ccba7848679759b0cd5547a33e3381779fe00a49f8d51673645791ff9b89",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 188,
+      "end": 188,
+      "tokens": 155,
+      "question": "How might one person’s effort fail with the same effort?",
+      "reason": "Coverage review",
+      "window": [
+        188,
+        188
+      ],
+      "offset": [
+        287,
+        907
+      ],
+      "sha256": "91d8035358b910477681feaf7cf424f42a1677e123da59581c72994e07aedb8b",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 196,
+      "end": 196,
+      "tokens": 142,
+      "question": "Which technology can be a prop of the activity?",
+      "reason": "Coverage review",
+      "window": [
+        196,
+        196
+      ],
+      "offset": [
+        346,
+        916
+      ],
+      "sha256": "8401cd3310dafcbc40e1adf5fb399bba142ac09b39543240b216f30b7a6a64ca",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 45,
+      "end": 45,
+      "tokens": 157,
+      "question": "What does habit make unavailable?",
+      "reason": "Coverage review",
+      "window": [
+        45,
+        45
+      ],
+      "offset": [
+        711,
+        1341
+      ],
+      "sha256": "5a87c66c6d111cf8b763217eea1b7b610754f9802a665179bf56d6df749a3213",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 46,
+      "end": 46,
+      "tokens": 125,
+      "question": "Can an interruption reveal what one no longer notices?",
+      "reason": "Coverage review",
+      "window": [
+        46,
+        46
+      ],
+      "offset": [
+        0,
+        500
+      ],
+      "sha256": "1e4f4fbaf0eb0fb45335946e0df6c5984c3969ed1d835860fdee42f433693e9b",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 72,
+      "end": 72,
+      "tokens": 152,
+      "question": "How can failure to get work coincide with completion?",
+      "reason": "Coverage review",
+      "window": [
+        72,
+        72
+      ],
+      "offset": [
+        0,
+        610
+      ],
+      "sha256": "6d0590f561a40d7f4967fbb4fc555d3f91614a1dfde0f96d758917b4de36bb4b",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 102,
+      "end": 102,
+      "tokens": 135,
+      "question": "What kind of commitment persists across episodes?",
+      "reason": "Coverage review",
+      "window": [
+        102,
+        102
+      ],
+      "offset": [
+        196,
+        736
+      ],
+      "sha256": "101b34674e3f143c765ab51376f4df695fb0e6db67f3b688628385ff630868e3",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 158,
+      "end": 158,
+      "tokens": 176,
+      "question": "Which demands are revealed in preparing for a puzzle?",
+      "reason": "Coverage review",
+      "window": [
+        158,
+        158
+      ],
+      "offset": [
+        0,
+        705
+      ],
+      "sha256": "b7ea3dd76aff87df343aa5dff3161547fbc3451d241e001bf721dee8bbfe3554",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 159,
+      "end": 159,
+      "tokens": 147,
+      "question": "Is sociality essential to that comparison?",
+      "reason": "Coverage review",
+      "window": [
+        159,
+        159
+      ],
+      "offset": [
+        50,
+        640
+      ],
+      "sha256": "fd1ff1998a6b819d71d09d3ef3f89ff10fbf8f689bf6907c2725500a964220ea",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 162,
+      "end": 162,
+      "tokens": 125,
+      "question": "Can a focal practice fail a moral or worth test?",
+      "reason": "Coverage review",
+      "window": [
+        162,
+        162
+      ],
+      "offset": [
+        112,
+        612
+      ],
+      "sha256": "9db296b6ef6b5c70b50232b0dd9f6e127f0b278affb0a67aafd15032864b84e8",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 196,
+      "end": 196,
+      "tokens": 188,
+      "question": "How does public attentiveness become legible?",
+      "reason": "Coverage review",
+      "window": [
+        196,
+        196
+      ],
+      "offset": [
+        1105,
+        1860
+      ],
+      "sha256": "3ac3c1f91db43b5b01bfad2f9d4df52ce2a026699ec544cd3c7ce8dade1286b8",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 197,
+      "end": 197,
+      "tokens": 122,
+      "question": "How do same-task and other-task appear to others?",
+      "reason": "Coverage review",
+      "window": [
+        197,
+        197
+      ],
+      "offset": [
+        0,
+        490
+      ],
+      "sha256": "42d3954143433816094a1164d22133013c41e1dca59ee4a7407f249135ee2fcc",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 70,
+      "end": 70,
+      "tokens": 162,
+      "question": "What does automatic pilot look like here?",
+      "reason": "Coverage review",
+      "window": [
+        70,
+        70
+      ],
+      "offset": [
+        0,
+        650
+      ],
+      "sha256": "b01f530bb5e982bc0dfcc8a66975a0ad55e77e07299d177d347f3c70f65607c3",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 71,
+      "end": 71,
+      "tokens": 138,
+      "question": "What can both parties discover?",
+      "reason": "Coverage review",
+      "window": [
+        71,
+        71
+      ],
+      "offset": [
+        1242,
+        1797
+      ],
+      "sha256": "1adab3ed6e6be835e649de6a162e9acf0a3af4a0aebdd2f4f84d83a754dce115",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 102,
+      "end": 102,
+      "tokens": 203,
+      "question": "What disappears on a bad running day?",
+      "reason": "Coverage review",
+      "window": [
+        102,
+        102
+      ],
+      "offset": [
+        962,
+        1777
+      ],
+      "sha256": "5caad5a715f5833d62cf0b7f5b5981d4de44929c9ce864ae6536e5209137c989",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 103,
+      "end": 103,
+      "tokens": 131,
+      "question": "What is explicitly left tentative?",
+      "reason": "Coverage review",
+      "window": [
+        103,
+        103
+      ],
+      "offset": [
+        16,
+        541
+      ],
+      "sha256": "12eceb161c2cecd659fb80b00e15b12d6cf99755a8bc0d4ed7caca65eadb54f3",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 158,
+      "end": 158,
+      "tokens": 190,
+      "question": "Which public conventions guide solitary work?",
+      "reason": "Coverage review",
+      "window": [
+        158,
+        158
+      ],
+      "offset": [
+        689,
+        1449
+      ],
+      "sha256": "24f16cf6b892b05469a21b94ee2956e9b035fd242da1ca8cd36982563b8698f4",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 47,
+      "end": 47,
+      "tokens": 130,
+      "question": "Which habit competes without a notification?",
+      "reason": "Coverage review",
+      "window": [
+        47,
+        47
+      ],
+      "offset": [
+        393,
+        913
+      ],
+      "sha256": "29a30c515f17783e26052e5effbd5f888aaf1d13a315b728bf13fe70c1f79622",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "04p",
+      "start": 197,
+      "end": 197,
+      "tokens": 177,
+      "question": "What would undermine support?",
+      "reason": "Coverage review",
+      "window": [
+        197,
+        197
+      ],
+      "offset": [
+        544,
+        1254
+      ],
+      "sha256": "0622deafdb2afe010d9a9b2261b3f5a0719b11dd7ddd1b676d6df7207eb57b86",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 47,
+      "end": 47,
+      "tokens": 195,
+      "question": "1. How does the same robot shift its role?",
+      "reason": "Coverage review",
+      "window": [
+        47,
+        47
+      ],
+      "offset": [
+        0,
+        780
+      ],
+      "sha256": "fbc3cc30ec28d4d6c4ab95aca669be42e152c842a645943e8383a288d791a518",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 48,
+      "end": 48,
+      "tokens": 112,
+      "question": "1. Who redirects the encounter?",
+      "reason": "Coverage review",
+      "window": [
+        48,
+        48
+      ],
+      "offset": [
+        0,
+        450
+      ],
+      "sha256": "00caff210791cac0493a79d061d603594a92900a5cf8813f1686d63046946007",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 69,
+      "end": 69,
+      "tokens": 150,
+      "question": "2. What kind of evidence must be gathered?",
+      "reason": "Coverage review",
+      "window": [
+        69,
+        69
+      ],
+      "offset": [
+        0,
+        600
+      ],
+      "sha256": "d63bd989d882fc27267346346763225f784aa93bea9b9c02f7543de19e45e0f1",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 71,
+      "end": 71,
+      "tokens": 145,
+      "question": "2. Where do alternatives enter beyond description?",
+      "reason": "Coverage review",
+      "window": [
+        71,
+        71
+      ],
+      "offset": [
+        0,
+        580
+      ],
+      "sha256": "55188e974387f4e820b8cad593fd3ef6e3fb2c447e42fabe4a4990480f67560d",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 81,
+      "end": 81,
+      "tokens": 165,
+      "question": "3. What can controlled movement teach about incorporation?",
+      "reason": "Coverage review",
+      "window": [
+        81,
+        81
+      ],
+      "offset": [
+        0,
+        660
+      ],
+      "sha256": "54dd05b8b63e87cd5eb605582d1a03b7ea19adff1b00136f274831337db7f314",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 85,
+      "end": 85,
+      "tokens": 142,
+      "question": "3. Is absence of bodily awareness sufficient?",
+      "reason": "Coverage review",
+      "window": [
+        85,
+        85
+      ],
+      "offset": [
+        253,
+        823
+      ],
+      "sha256": "7a2262d7ade76c57111f4b460e2d4b2de8dfbd3f22a84add4ad041c125e43ce8",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 87,
+      "end": 87,
+      "tokens": 152,
+      "question": "3. Which kind of structure does the author defend?",
+      "reason": "Coverage review",
+      "window": [
+        87,
+        87
+      ],
+      "offset": [
+        2942,
+        3552
+      ],
+      "sha256": "d1dc5b16331c07086a00be618c1b235ea88315bbca694e99b4c60cd9ab3093b8",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 99,
+      "end": 99,
+      "tokens": 172,
+      "question": "4. What kind of work do signs do?",
+      "reason": "Coverage review",
+      "window": [
+        99,
+        99
+      ],
+      "offset": [
+        483,
+        1173
+      ],
+      "sha256": "62ad239fb5eca6e26a12b478557d26949d64d5b10c55ca805d61836d46410671",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 100,
+      "end": 100,
+      "tokens": 155,
+      "question": "4. How does measuring compare with copying?",
+      "reason": "Coverage review",
+      "window": [
+        100,
+        100
+      ],
+      "offset": [
+        482,
+        1102
+      ],
+      "sha256": "acbf1156e94b18d6d764c520e9d1be6f85a7cb5ff56023b9fdc3a49ce66d5d0e",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 47,
+      "end": 47,
+      "tokens": 122,
+      "question": "1. What teaching changes the result?",
+      "reason": "Coverage review",
+      "window": [
+        47,
+        47
+      ],
+      "offset": [
+        746,
+        1236
+      ],
+      "sha256": "6ceb927c9a613aad5e583ea9b4a471b2f0a5712dd3a8461fd000f4b4c41229db",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 85,
+      "end": 85,
+      "tokens": 187,
+      "question": "3. How is re-embodiment distinct from using a cane?",
+      "reason": "Coverage review",
+      "window": [
+        85,
+        85
+      ],
+      "offset": [
+        1250,
+        2000
+      ],
+      "sha256": "a7b85e8d524a5da338036b222291df623ddc8eccd2c6f2afa3dc91ac81a6140b",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 100,
+      "end": 100,
+      "tokens": 101,
+      "question": "4. What is actually criticized?",
+      "reason": "Coverage review",
+      "window": [
+        100,
+        100
+      ],
+      "offset": [
+        1089,
+        1494
+      ],
+      "sha256": "cb79f9218c0f2e3631b67f25ffc3e74100ae7aa89cb0ab039c7f6c5d029368e8",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 113,
+      "end": 113,
+      "tokens": 158,
+      "question": "5. How can an unchanged body move to a new status?",
+      "reason": "Coverage review",
+      "window": [
+        113,
+        113
+      ],
+      "offset": [
+        0,
+        635
+      ],
+      "sha256": "cbdff35b7f2aab156b270f9b3413d936514d07a60a4f700df1f0555228722c12",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 116,
+      "end": 116,
+      "tokens": 120,
+      "question": "5. Which test of identity fails?",
+      "reason": "Coverage review",
+      "window": [
+        116,
+        116
+      ],
+      "offset": [
+        13,
+        493
+      ],
+      "sha256": "4b04b36274a635581c42d6a2c1d3af7afe26ae901124380e5c87b7c5ce7ca88c",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 134,
+      "end": 134,
+      "tokens": 150,
+      "question": "6. How can doing phenomenology exercise a subject?",
+      "reason": "Coverage review",
+      "window": [
+        134,
+        134
+      ],
+      "offset": [
+        0,
+        600
+      ],
+      "sha256": "2243db4c34ad6d4b36dc273212815be14987e3c0514f73b0e85fa43399f12a0d",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 137,
+      "end": 137,
+      "tokens": 160,
+      "question": "6. Which physical instructions support variation?",
+      "reason": "Coverage review",
+      "window": [
+        137,
+        137
+      ],
+      "offset": [
+        0,
+        640
+      ],
+      "sha256": "e8b9641c1e99d314cc9377322ebb14d843078d838e0120db40d7820691890506",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 150,
+      "end": 150,
+      "tokens": 132,
+      "question": "7. When does an affordance require an institution?",
+      "reason": "Coverage review",
+      "window": [
+        150,
+        150
+      ],
+      "offset": [
+        0,
+        530
+      ],
+      "sha256": "7500c6d228912367280776cb702250ccc249542058f1d6125e6a6dc8da92256d",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 154,
+      "end": 154,
+      "tokens": 165,
+      "question": "7. How does a norm show up in use?",
+      "reason": "Coverage review",
+      "window": [
+        154,
+        154
+      ],
+      "offset": [
+        0,
+        660
+      ],
+      "sha256": "e3f46a6f40cae0106c497dd0cf12ee0dd251f0d5849fb06a1d729516ef5baef6",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 155,
+      "end": 155,
+      "tokens": 122,
+      "question": "7. What is at stake in a different use?",
+      "reason": "Coverage review",
+      "window": [
+        155,
+        155
+      ],
+      "offset": [
+        0,
+        490
+      ],
+      "sha256": "bfb1b3aaa9d1a5431688dabb06e576309a48afa36b69ce51321d7ad275a29000",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 137,
+      "end": 137,
+      "tokens": 142,
+      "question": "6. Which movement enables the change?",
+      "reason": "Coverage review",
+      "window": [
+        137,
+        137
+      ],
+      "offset": [
+        637,
+        1207
+      ],
+      "sha256": "c6b2c600ee9e26264cdd3a2cd2dae812fd644e9fa8ae57ec9be55589bfde606c",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 154,
+      "end": 154,
+      "tokens": 176,
+      "question": "7. Why might a useful mechanism diminish care?",
+      "reason": "Coverage review",
+      "window": [
+        154,
+        154
+      ],
+      "offset": [
+        2514,
+        3219
+      ],
+      "sha256": "0268c7de1da245f78e697ec5b92cd5fe751a19bf6fdfc10f2a689a2405cc1944",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 172,
+      "end": 172,
+      "tokens": 117,
+      "question": "8. What part of the self cannot be inspected separately?",
+      "reason": "Coverage review",
+      "window": [
+        172,
+        172
+      ],
+      "offset": [
+        204,
+        674
+      ],
+      "sha256": "2c806a44b8ddf9087109a898bf12296877b770148eb5dd969bc137452dece7ad",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 173,
+      "end": 173,
+      "tokens": 112,
+      "question": "8. What happens to the data body?",
+      "reason": "Coverage review",
+      "window": [
+        173,
+        173
+      ],
+      "offset": [
+        1211,
+        1661
+      ],
+      "sha256": "cd9f3837c453510986290054979f7f40e48b53ac1e026c0a466f877db6105ae4",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 187,
+      "end": 187,
+      "tokens": 145,
+      "question": "9. Why can speed look like repose?",
+      "reason": "Coverage review",
+      "window": [
+        187,
+        187
+      ],
+      "offset": [
+        0,
+        580
+      ],
+      "sha256": "fbd51f0184fe5d3b1a8c468a882d91632782ef912e8dd8e599e9acd3f63b1c66",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 190,
+      "end": 190,
+      "tokens": 115,
+      "question": "9. What can contemplating movement recover?",
+      "reason": "Coverage review",
+      "window": [
+        190,
+        190
+      ],
+      "offset": [
+        0,
+        460
+      ],
+      "sha256": "d72543d0a00ac09a79f9541ef739bdc98fc4a834b8b2ea88537dea6d91be9cc9",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 199,
+      "end": 199,
+      "tokens": 167,
+      "question": "10. What conversational work is performed by the interviewer?",
+      "reason": "Coverage review",
+      "window": [
+        199,
+        199
+      ],
+      "offset": [
+        0,
+        670
+      ],
+      "sha256": "38cbe60e0cb26d69a1b06f3681916c944e24b723614019855244fa9780f7bfd8",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 201,
+      "end": 201,
+      "tokens": 107,
+      "question": "10. How is failure imputed?",
+      "reason": "Coverage review",
+      "window": [
+        201,
+        201
+      ],
+      "offset": [
+        0,
+        430
+      ],
+      "sha256": "75116803e70c88c957376ad42a381bfb7471781f5e28e3bec82acdc0943ccac3",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 216,
+      "end": 216,
+      "tokens": 182,
+      "question": "11. Does simulation encourage automation?",
+      "reason": "Coverage review",
+      "window": [
+        216,
+        216
+      ],
+      "offset": [
+        0,
+        730
+      ],
+      "sha256": "c4a6b1c35331bd464b365b9a9468b95d8ef02c7c75eac29bbed411add33a49ac",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 228,
+      "end": 228,
+      "tokens": 175,
+      "question": "12. What has to be done before two versions meet?",
+      "reason": "Coverage review",
+      "window": [
+        228,
+        228
+      ],
+      "offset": [
+        0,
+        700
+      ],
+      "sha256": "5691d7b282616da841e9b82c96b5c0f9b9303fd1a09d3dabaa055f031d9c460f",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 187,
+      "end": 187,
+      "tokens": 142,
+      "question": "9. Example with a car?",
+      "reason": "Coverage review",
+      "window": [
+        187,
+        187
+      ],
+      "offset": [
+        1390,
+        1960
+      ],
+      "sha256": "cdaa6f70d84fac158314f35a33a6542cb28f288e9d9b58a73124a16bfe11b7ce",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 189,
+      "end": 189,
+      "tokens": 157,
+      "question": "9. Which alternative regained a future?",
+      "reason": "Coverage review",
+      "window": [
+        189,
+        189
+      ],
+      "offset": [
+        308,
+        938
+      ],
+      "sha256": "a0d3348bf907bf2b837a8482a30580c3c04e74dc0af2b473022432dfce9aba96",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 199,
+      "end": 199,
+      "tokens": 132,
+      "question": "10. Change of register?",
+      "reason": "Coverage review",
+      "window": [
+        199,
+        199
+      ],
+      "offset": [
+        690,
+        1220
+      ],
+      "sha256": "43f000b026e2ff89583c20dd86eb181f7066fe6cfd85ebcc99e376108e0de678",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 217,
+      "end": 217,
+      "tokens": 160,
+      "question": "11. Which response resists a checklist?",
+      "reason": "Coverage review",
+      "window": [
+        217,
+        217
+      ],
+      "offset": [
+        696,
+        1336
+      ],
+      "sha256": "cebd8b6546134ae0889f382e4d1bc83721dc397e9ad1feea6e874efbdc1b73d4",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 228,
+      "end": 228,
+      "tokens": 150,
+      "question": "12. Why keep donor and recipient separate?",
+      "reason": "Coverage review",
+      "window": [
+        228,
+        228
+      ],
+      "offset": [
+        0,
+        600
+      ],
+      "sha256": "a314c929eea31510a7100fdc5db09e4fd6ec882d4b5703ae079c050f387e3102",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 237,
+      "end": 237,
+      "tokens": 154,
+      "question": "13. Which information precedes interpretation?",
+      "reason": "Coverage review",
+      "window": [
+        237,
+        237
+      ],
+      "offset": [
+        0,
+        617
+      ],
+      "sha256": "f90a44878be3b795592c1eb41b7ecffaf50ed9048d173f63eda9f074458fdcc7",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 240,
+      "end": 240,
+      "tokens": 152,
+      "question": "13. How does a context open and narrow?",
+      "reason": "Coverage review",
+      "window": [
+        240,
+        240
+      ],
+      "offset": [
+        0,
+        610
+      ],
+      "sha256": "fc65d3cd5ec445926cbae245df6e61e187fefb844fbff355bb7bbd6271f21b6e",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 252,
+      "end": 252,
+      "tokens": 167,
+      "question": "14. Example that brings revolt within design?",
+      "reason": "Coverage review",
+      "window": [
+        252,
+        252
+      ],
+      "offset": [
+        0,
+        670
+      ],
+      "sha256": "b156eb64f743dd7fb7314cb587a29b53909e0f0c23d2dff818d74bd2a90ad1ba",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 262,
+      "end": 262,
+      "tokens": 178,
+      "question": "15. How was tracking visible?",
+      "reason": "Coverage review",
+      "window": [
+        262,
+        262
+      ],
+      "offset": [
+        0,
+        715
+      ],
+      "sha256": "8166430b20efa581d707fc69ff42d47790c657aa4dd111844002b61e713f7def",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 267,
+      "end": 267,
+      "tokens": 150,
+      "question": "16. What disappears inside a zoom?",
+      "reason": "Coverage review",
+      "window": [
+        267,
+        267
+      ],
+      "offset": [
+        0,
+        600
+      ],
+      "sha256": "7de7668b44401822cb789735c257ab102faa68940ac06081a669671534dc3667",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 269,
+      "end": 269,
+      "tokens": 122,
+      "question": "16. Is one stability worth preferring?",
+      "reason": "Coverage review",
+      "window": [
+        269,
+        269
+      ],
+      "offset": [
+        0,
+        490
+      ],
+      "sha256": "bfa5657d4cf678ce10a83d405e62c54b2384cef54dc767a57063ab1c768e117a",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 71,
+      "end": 71,
+      "tokens": 130,
+      "question": "2. Which consequence matters for design?",
+      "reason": "Coverage review",
+      "window": [
+        71,
+        71
+      ],
+      "offset": [
+        1570,
+        2090
+      ],
+      "sha256": "09cad3fff5de547becc6a7ad0cf01a3e2431b2684df54e18ace16cccbb2382db",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 137,
+      "end": 137,
+      "tokens": 95,
+      "question": "6. Does the bodily instruction need to be maintained?",
+      "reason": "Coverage review",
+      "window": [
+        137,
+        137
+      ],
+      "offset": [
+        1180,
+        1560
+      ],
+      "sha256": "c6f29ee106fb09d27c217e9755e8b4925330ae58ebe01056e7f468a77787e684",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 189,
+      "end": 189,
+      "tokens": 136,
+      "question": "9. Which historical lag can serve as a contrast?",
+      "reason": "Coverage review",
+      "window": [
+        189,
+        189
+      ],
+      "offset": [
+        895,
+        1440
+      ],
+      "sha256": "d26614917d8a721152cd8d39c6f7ba7d628c75def766cadc160c3df82e2c0766",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 216,
+      "end": 216,
+      "tokens": 130,
+      "question": "11. Does exaggerating a role have a cost?",
+      "reason": "Coverage review",
+      "window": [
+        216,
+        216
+      ],
+      "offset": [
+        800,
+        1320
+      ],
+      "sha256": "154c84fb8ff8368261f74f1f3f9cd9896b8427f4a9072a7520010f1744785eff",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 240,
+      "end": 240,
+      "tokens": 157,
+      "question": "13. How does the reporting problem arise?",
+      "reason": "Coverage review",
+      "window": [
+        240,
+        240
+      ],
+      "offset": [
+        650,
+        1280
+      ],
+      "sha256": "a0b03941ee2ef5bae6f4cedb6751cd2c526206095d8155c3ea6020c43e862000",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 251,
+      "end": 251,
+      "tokens": 142,
+      "question": "14. What restores the context lost by abstraction?",
+      "reason": "Coverage review",
+      "window": [
+        251,
+        251
+      ],
+      "offset": [
+        0,
+        570
+      ],
+      "sha256": "c641a91101d3eb68b2298b8d4c6f032f8b7d1cbf3d1830722c25d84dfadd3189",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 252,
+      "end": 252,
+      "tokens": 147,
+      "question": "14. What mediates contestation?",
+      "reason": "Coverage review",
+      "window": [
+        252,
+        252
+      ],
+      "offset": [
+        2568,
+        3158
+      ],
+      "sha256": "eb21dfa082bcd0ad495637b1b6eab97e9217c6eb2ba5040bac2a7e09de217d3b",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 262,
+      "end": 262,
+      "tokens": 195,
+      "question": "15. Which party makes an invisible use visible?",
+      "reason": "Coverage review",
+      "window": [
+        262,
+        262
+      ],
+      "offset": [
+        721,
+        1501
+      ],
+      "sha256": "0009c162de82b3514edd2ded1279647cdd75a0fd0a5e7f424e1313c0e7460d79",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 263,
+      "end": 263,
+      "tokens": 133,
+      "question": "15. What does this do to the method?",
+      "reason": "Coverage review",
+      "window": [
+        263,
+        263
+      ],
+      "offset": [
+        0,
+        535
+      ],
+      "sha256": "65cf26a65bba58875063d6891b9591b299edf731810c5f26a1cc7727fc474271",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 267,
+      "end": 267,
+      "tokens": 156,
+      "question": "16. Example of invariant reference?",
+      "reason": "Coverage review",
+      "window": [
+        267,
+        267
+      ],
+      "offset": [
+        640,
+        1265
+      ],
+      "sha256": "c1f47c40b4b00350a49a64d980b43804276cdad17feaaa820df45c98569b10b9",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 154,
+      "end": 154,
+      "tokens": 186,
+      "question": "What device and who sees an unwanted alert?",
+      "reason": "Coverage review",
+      "window": [
+        154,
+        154
+      ],
+      "offset": [
+        1996,
+        2741
+      ],
+      "sha256": "ce642dd64da60da0d8be8471bb5db2259a00d8e79394a0427acb50de7d1d8996",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 253,
+      "end": 253,
+      "tokens": 125,
+      "question": "Which condition allows people to change technology?",
+      "reason": "Coverage review",
+      "window": [
+        253,
+        253
+      ],
+      "offset": [
+        0,
+        500
+      ],
+      "sha256": "09e335297b61fa983a9d47b1e1800bf9c70d6560f086a019b92624ec8cfce489",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 262,
+      "end": 262,
+      "tokens": 101,
+      "question": "Is redistribution of labor possible or observed?",
+      "reason": "Coverage review",
+      "window": [
+        262,
+        262
+      ],
+      "offset": [
+        540,
+        945
+      ],
+      "sha256": "fac75e27bd2d6c50fd93c429750bd8a3074d8ecc166d70344967fe73da46e3b3",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "05p",
+      "start": 228,
+      "end": 228,
+      "tokens": 91,
+      "question": "Is a keepsake optional or prescribed?",
+      "reason": "Coverage review",
+      "window": [
+        228,
+        228
+      ],
+      "offset": [
+        365,
+        730
+      ],
+      "sha256": "5d68f4aef4ee7189eb1a078994443ff6fb9ea71cd44109e7ac86ee58eb363bf7",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 17,
+      "end": 17,
+      "tokens": 120,
+      "question": "What ends up on the road when a design succeeds?",
+      "reason": "Coverage review",
+      "window": [
+        17,
+        17
+      ],
+      "offset": [
+        0,
+        480
+      ],
+      "sha256": "a34ae8b35a8b2ab6a45f2676d6c10c67b0b92b592348db95be5b8b0e845e70ef",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 43,
+      "end": 43,
+      "tokens": 120,
+      "question": "How is an obligation distributed?",
+      "reason": "Coverage review",
+      "window": [
+        43,
+        43
+      ],
+      "offset": [
+        1481,
+        1961
+      ],
+      "sha256": "c2cf737f35206f17aa26a4e776222f957cfd36efd3d371615f1bdbca9734aad3",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 56,
+      "end": 56,
+      "tokens": 115,
+      "question": "Which competence is delegated?",
+      "reason": "Coverage review",
+      "window": [
+        56,
+        56
+      ],
+      "offset": [
+        808,
+        1268
+      ],
+      "sha256": "940977804fd8f58838beaf4a6e40387e485f2734b16d1892cc41f7b0cb1a3d18",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 91,
+      "end": 91,
+      "tokens": 137,
+      "question": "What changes in the form of ethical attention?",
+      "reason": "Coverage review",
+      "window": [
+        91,
+        91
+      ],
+      "offset": [
+        0,
+        550
+      ],
+      "sha256": "98127cadc4ce1d1bd1ff6120c8493686e90f93a357aba28f928e00d9511de6ec",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 104,
+      "end": 104,
+      "tokens": 175,
+      "question": "Why was ventilation used otherwise?",
+      "reason": "Coverage review",
+      "window": [
+        104,
+        104
+      ],
+      "offset": [
+        2101,
+        2801
+      ],
+      "sha256": "28f1d64ab4f36eda1e0e5c2bdc09021eea204316fb097d07133f1eb2265cbd43",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 117,
+      "end": 117,
+      "tokens": 155,
+      "question": "Is an alarm a coercive design?",
+      "reason": "Coverage review",
+      "window": [
+        117,
+        117
+      ],
+      "offset": [
+        1909,
+        2529
+      ],
+      "sha256": "ff1d547fdfad11d29dc5746c60a57a5883c13137f14dff7b8544825da3d7c048",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 123,
+      "end": 123,
+      "tokens": 182,
+      "question": "Which transformations lie outside the stated objective?",
+      "reason": "Coverage review",
+      "window": [
+        123,
+        123
+      ],
+      "offset": [
+        975,
+        1705
+      ],
+      "sha256": "e784d65a899bcaaca8840fe71e2558f1bef69438b0b90fcd19920daec1154b58",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 133,
+      "end": 133,
+      "tokens": 155,
+      "question": "How can a sensor produce ambiguous knowledge?",
+      "reason": "Coverage review",
+      "window": [
+        133,
+        133
+      ],
+      "offset": [
+        0,
+        620
+      ],
+      "sha256": "7ecf73623bcc2c42b393779184989cde9cd9fbe260a6bb4f351f4b561e896b1e",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 151,
+      "end": 151,
+      "tokens": 130,
+      "question": "Which technology transforms a visible relation?",
+      "reason": "Coverage review",
+      "window": [
+        151,
+        151
+      ],
+      "offset": [
+        377,
+        897
+      ],
+      "sha256": "3478cc7516af4c2bc8c7ce80653af2467b3f118ca659b2eba3d4ccc66b8b6799",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 165,
+      "end": 165,
+      "tokens": 140,
+      "question": "How can one judge what shapes the norms of judgment?",
+      "reason": "Coverage review",
+      "window": [
+        165,
+        165
+      ],
+      "offset": [
+        0,
+        560
+      ],
+      "sha256": "da03c1c2955321d7f3ec6c7ea3ecefbb6c2625f58840c46b60bcda69b07463be",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 112,
+      "end": 112,
+      "tokens": 195,
+      "question": "How is the user involved in the design experiment?",
+      "reason": "Coverage review",
+      "window": [
+        112,
+        112
+      ],
+      "offset": [
+        2454,
+        3234
+      ],
+      "sha256": "faefdd9340d2157ec7459fe779ee85b80927036fb661e2b9a3f941897054e5ab",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 113,
+      "end": 113,
+      "tokens": 136,
+      "question": "What exactly is attended to?",
+      "reason": "Coverage review",
+      "window": [
+        113,
+        113
+      ],
+      "offset": [
+        0,
+        545
+      ],
+      "sha256": "6cb0a269a8e5455409e4790dc8df7b028f6f7753f1943e97c8d98e9c99dcea4b",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 123,
+      "end": 123,
+      "tokens": 120,
+      "question": "How should consumers participate?",
+      "reason": "Coverage review",
+      "window": [
+        123,
+        123
+      ],
+      "offset": [
+        1710,
+        2190
+      ],
+      "sha256": "dd12a15509fa1e16f5ac9efbcec2207664aebf324a56d7dd6723137208543f6a",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 126,
+      "end": 126,
+      "tokens": 127,
+      "question": "When does the design method have to recurse?",
+      "reason": "Coverage review",
+      "window": [
+        126,
+        126
+      ],
+      "offset": [
+        0,
+        510
+      ],
+      "sha256": "f5c10029485a5e5a99d3ec7648989f59f35d27ebc3e3634e91d505e618404186",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 136,
+      "end": 136,
+      "tokens": 122,
+      "question": "Which moral goal may disappear in the process?",
+      "reason": "Coverage review",
+      "window": [
+        136,
+        136
+      ],
+      "offset": [
+        0,
+        490
+      ],
+      "sha256": "aaaab2e80002f4e25a777349b20abe9de7e4c31d20ed3ed7cfe103f9f492e9c6",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 144,
+      "end": 144,
+      "tokens": 155,
+      "question": "How is appropriation moral work?",
+      "reason": "Coverage review",
+      "window": [
+        144,
+        144
+      ],
+      "offset": [
+        0,
+        620
+      ],
+      "sha256": "92ffcfabb607cf142ec09fa95ca9e49b77b136c2d39425e6d0d63ee7b243c6ce",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 160,
+      "end": 160,
+      "tokens": 163,
+      "question": "Which intentionality is attributed to the instrument?",
+      "reason": "Coverage review",
+      "window": [
+        160,
+        160
+      ],
+      "offset": [
+        0,
+        655
+      ],
+      "sha256": "03a6456db47e26c1d92469ea59c3a9581561f64505ba2fbaf89b16f22dd263bb",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 162,
+      "end": 162,
+      "tokens": 150,
+      "question": "What is added to a driver’s intention?",
+      "reason": "Coverage review",
+      "window": [
+        162,
+        162
+      ],
+      "offset": [
+        0,
+        600
+      ],
+      "sha256": "a4a1eed187e7b7f4946043c92abb5153b831fda8547e59094e7697ae81295b62",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 167,
+      "end": 167,
+      "tokens": 140,
+      "question": "Can critique make use of the limits it cannot exceed?",
+      "reason": "Coverage review",
+      "window": [
+        167,
+        167
+      ],
+      "offset": [
+        0,
+        560
+      ],
+      "sha256": "546e829c55c0ecbe623e9089b3b9a64a5c2aea6ba3183b034f1910c6c3028016",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 125,
+      "end": 125,
+      "tokens": 337,
+      "question": "Which eight acts belong to Jelsma?",
+      "reason": "Coverage review",
+      "window": [
+        125,
+        125
+      ],
+      "offset": [
+        0,
+        1350
+      ],
+      "sha256": "c7da0f4833c1bbb1b2f1dbe3ba17921b4a486777b98e94f8715fa7b2e5834dca",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 128,
+      "end": 128,
+      "tokens": 167,
+      "question": "How are the two design routes distinguished?",
+      "reason": "Coverage review",
+      "window": [
+        128,
+        128
+      ],
+      "offset": [
+        1162,
+        1832
+      ],
+      "sha256": "289a7d7bec18199c21ef1f4a3b327ed56d97af881f51c4bd46322ff40a738bc2",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 138,
+      "end": 138,
+      "tokens": 162,
+      "question": "What side effects occur beyond the target?",
+      "reason": "Coverage review",
+      "window": [
+        138,
+        138
+      ],
+      "offset": [
+        159,
+        809
+      ],
+      "sha256": "6c6147057cebecf5bb332f862e1395ca0f559ff136b65509e1c11edaf391f6c3",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 146,
+      "end": 146,
+      "tokens": 125,
+      "question": "What should an ethics of use examine?",
+      "reason": "Coverage review",
+      "window": [
+        146,
+        146
+      ],
+      "offset": [
+        855,
+        1355
+      ],
+      "sha256": "aebd38494194d7e1a60cf75e1018c0f9074f822966124c163bdd02ab953b992a",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 160,
+      "end": 160,
+      "tokens": 225,
+      "question": "How does ultrasound complicate earlier chapters?",
+      "reason": "Coverage review",
+      "window": [
+        160,
+        160
+      ],
+      "offset": [
+        598,
+        1498
+      ],
+      "sha256": "ae13c728c20175f2dca06fde3a085da75abda267ae0013d2e80beade006dc880",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 168,
+      "end": 168,
+      "tokens": 138,
+      "question": "Which role is left to critique?",
+      "reason": "Coverage review",
+      "window": [
+        168,
+        168
+      ],
+      "offset": [
+        0,
+        555
+      ],
+      "sha256": "8b5fd009b12ff5681c87f6dcdfaf4ae88a77fb8d9c4bac7d337da0e5d952565b",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 94,
+      "end": 94,
+      "tokens": 151,
+      "question": "Which practice changes the way responsibility is assumed?",
+      "reason": "Coverage review",
+      "window": [
+        94,
+        94
+      ],
+      "offset": [
+        25,
+        630
+      ],
+      "sha256": "f63e0df95c1f2c6f4db8064910d7b03e4f2e6cfb75d1bfc4df06074fe82abf44",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 125,
+      "end": 125,
+      "tokens": 162,
+      "question": "What does the third proposed change disclose?",
+      "reason": "Coverage review",
+      "window": [
+        125,
+        125
+      ],
+      "offset": [
+        1206,
+        1856
+      ],
+      "sha256": "e4d500587feff7d6bcf51648789bd9eae15a628fac2f6242d82d7c89bc9839e6",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 113,
+      "end": 113,
+      "tokens": 140,
+      "question": "What could the wrong setting do?",
+      "reason": "Coverage review",
+      "window": [
+        113,
+        113
+      ],
+      "offset": [
+        501,
+        1061
+      ],
+      "sha256": "e2bb5b9591e9401de06ab99b30a2868942cf36deaa6c2dbbccb764d384586662",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 142,
+      "end": 142,
+      "tokens": 167,
+      "question": "Did side effects affect the end itself?",
+      "reason": "Coverage review",
+      "window": [
+        142,
+        142
+      ],
+      "offset": [
+        1025,
+        1695
+      ],
+      "sha256": "7875a7afb173f062ab72038c434d7b8f2d1479d82d7f7304d9dc7d4144178937",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 146,
+      "end": 146,
+      "tokens": 120,
+      "question": "What does exercise of independent judgment require?",
+      "reason": "Coverage review",
+      "window": [
+        146,
+        146
+      ],
+      "offset": [
+        1400,
+        1880
+      ],
+      "sha256": "df24f7f363a3a66132f66a1ca4d1cbc3ae8e33e108fedb6446dda7000dd43cec",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 94,
+      "end": 94,
+      "tokens": 173,
+      "question": "How do ethical form and practice link?",
+      "reason": "Coverage review",
+      "window": [
+        94,
+        94
+      ],
+      "offset": [
+        688,
+        1383
+      ],
+      "sha256": "db513c169d9b2c235efcdaa25fcc0974dc9627eb988152c30acda4417e94f9cd",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 147,
+      "end": 147,
+      "tokens": 145,
+      "question": "What does the author actually invite the user to do?",
+      "reason": "Coverage review",
+      "window": [
+        147,
+        147
+      ],
+      "offset": [
+        2243,
+        2823
+      ],
+      "sha256": "6a3738ad11690dc09af02685e4f4e07ce9b28470248131d8d2939db98fa85050",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 147,
+      "end": 147,
+      "tokens": 165,
+      "question": "What makes copying colleagues a defensible conflict?",
+      "reason": "Coverage review",
+      "window": [
+        147,
+        147
+      ],
+      "offset": [
+        1462,
+        2124
+      ],
+      "sha256": "6636a41d9fb0aed25c389355ac0db87e0ae82b623cf67f6141e87134ca6960d4",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "06p",
+      "start": 148,
+      "end": 148,
+      "tokens": 128,
+      "question": "What kind of self can the practice seek?",
+      "reason": "Coverage review",
+      "window": [
+        148,
+        148
+      ],
+      "offset": [
+        0,
+        515
+      ],
+      "sha256": "1118ff2dd80e59bb617ea50d4a08a87b01ef422dbda5f57caf4b18a9a6539ba6",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 38,
+      "end": 38,
+      "tokens": 160,
+      "question": "How is a reproduction capable of producing a different form of experience?",
+      "reason": "Coverage review",
+      "window": [
+        38,
+        38
+      ],
+      "offset": [
+        133,
+        773
+      ],
+      "sha256": "b38822c4b57ebc49768c4d5a445f48317ce5df6dbc9ee70fffe2796f2e94a9c7",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 53,
+      "end": 53,
+      "tokens": 141,
+      "question": "Which design history escapes conditions of possibility?",
+      "reason": "Coverage review",
+      "window": [
+        53,
+        53
+      ],
+      "offset": [
+        1253,
+        1818
+      ],
+      "sha256": "a43d7368c910e46967e59b24115c6142c217ab29fb6cbcecfaa63c9ee841d81f",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 77,
+      "end": 77,
+      "tokens": 137,
+      "question": "Which bridge can gather?",
+      "reason": "Coverage review",
+      "window": [
+        77,
+        77
+      ],
+      "offset": [
+        2287,
+        2837
+      ],
+      "sha256": "f677e3454426d75bce2024b56d470ebfd743c6431ed396700328454bfdafc95a",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 136,
+      "end": 136,
+      "tokens": 170,
+      "question": "What relation is missing in attending to a piano?",
+      "reason": "Coverage review",
+      "window": [
+        136,
+        136
+      ],
+      "offset": [
+        466,
+        1146
+      ],
+      "sha256": "0952dc3fd1f419de3387079e0f1e0ed68431170ad996df0260a4f3d092ed01ac",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 139,
+      "end": 139,
+      "tokens": 130,
+      "question": "What changes in skilled practice?",
+      "reason": "Coverage review",
+      "window": [
+        139,
+        139
+      ],
+      "offset": [
+        758,
+        1278
+      ],
+      "sha256": "0b8fb22e65bd59fa63df1b950307bd6e70e36f566ca4ff3bd9eb716a41752e65",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 167,
+      "end": 167,
+      "tokens": 135,
+      "question": "What is the missing participant in delegation?",
+      "reason": "Coverage review",
+      "window": [
+        167,
+        167
+      ],
+      "offset": [
+        1219,
+        1759
+      ],
+      "sha256": "d04666a3149e97f97e8435c8251cb31494b20e31ad8bac659a954478519cfaa2",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 231,
+      "end": 231,
+      "tokens": 136,
+      "question": "What different products entered the durability experiment?",
+      "reason": "Coverage review",
+      "window": [
+        231,
+        231
+      ],
+      "offset": [
+        0,
+        545
+      ],
+      "sha256": "339ade7759af882f64d21db221539a006744e11b32a5e7b43b10e85c66400a4c",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 38,
+      "end": 38,
+      "tokens": 210,
+      "question": "Why is an original a bad model for industrial objects?",
+      "reason": "Coverage review",
+      "window": [
+        38,
+        38
+      ],
+      "offset": [
+        749,
+        1589
+      ],
+      "sha256": "4c90df58680e56fe713188648451d4d9ff7eeb69df6e140de5b0c60472ef4430",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 78,
+      "end": 78,
+      "tokens": 272,
+      "question": "Which alternate task can an old bridge perform?",
+      "reason": "Coverage review",
+      "window": [
+        78,
+        78
+      ],
+      "offset": [
+        0,
+        1090
+      ],
+      "sha256": "5260297fe17833c5d5b988c04cc218bd09aa313012ba6d3c95a6ddfa71f7c063",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 99,
+      "end": 99,
+      "tokens": 125,
+      "question": "How do human and world appear relationally?",
+      "reason": "Coverage review",
+      "window": [
+        99,
+        99
+      ],
+      "offset": [
+        0,
+        500
+      ],
+      "sha256": "95b2f8f5d0adf4c3f29e9ec16ebc2eff68341ba1e0767d863f7c83edbb04e851",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 139,
+      "end": 139,
+      "tokens": 132,
+      "question": "What changes in the encounter with another person?",
+      "reason": "Coverage review",
+      "window": [
+        139,
+        139
+      ],
+      "offset": [
+        1221,
+        1751
+      ],
+      "sha256": "54c0595142e2547e8aa8ec5b0209d4af78288a3c2fa6586a43f297fa21ed9c09",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 180,
+      "end": 180,
+      "tokens": 182,
+      "question": "Does a guest always take a burden as intended?",
+      "reason": "Coverage review",
+      "window": [
+        180,
+        180
+      ],
+      "offset": [
+        0,
+        730
+      ],
+      "sha256": "ecb3dfd011a487de47bf406f686db4ee81e2b76c164a0c5f7d77ac9e1c6c116e",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 201,
+      "end": 201,
+      "tokens": 129,
+      "question": "Which forms of engagement differ?",
+      "reason": "Coverage review",
+      "window": [
+        201,
+        201
+      ],
+      "offset": [
+        755,
+        1273
+      ],
+      "sha256": "32e716a4acea63c9033a91807f6ca8ad8aec25fb546a615f3e0b1cc8d42ca84d",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 231,
+      "end": 231,
+      "tokens": 227,
+      "question": "How does a surface age in use?",
+      "reason": "Coverage review",
+      "window": [
+        231,
+        231
+      ],
+      "offset": [
+        771,
+        1681
+      ],
+      "sha256": "6f6c040f76478e481352959d008306b39a59e08e95886fe118878e92ef3fff0d",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 232,
+      "end": 232,
+      "tokens": 145,
+      "question": "Which kind of work is performed by a service?",
+      "reason": "Coverage review",
+      "window": [
+        232,
+        232
+      ],
+      "offset": [
+        0,
+        580
+      ],
+      "sha256": "3f3bca588b2e2c360fafdb4ed5783aa6c24c7705916a88cbee91efbbda8fa609",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 240,
+      "end": 240,
+      "tokens": 151,
+      "question": "What does a case invite one to do?",
+      "reason": "Coverage review",
+      "window": [
+        240,
+        240
+      ],
+      "offset": [
+        1730,
+        2335
+      ],
+      "sha256": "4dfe6ddb1a0b5d783951131fba10fd605d9349500d492d7ec41199e0de27c154",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 120,
+      "end": 120,
+      "tokens": 131,
+      "question": "What changes when constitution runs both ways?",
+      "reason": "Coverage review",
+      "window": [
+        120,
+        120
+      ],
+      "offset": [
+        144,
+        669
+      ],
+      "sha256": "6ebb7c6f685acb0c4b38f3073857f16b110066dad02261830f424138a48db602",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 180,
+      "end": 180,
+      "tokens": 220,
+      "question": "Which relation does postphenomenology select?",
+      "reason": "Coverage review",
+      "window": [
+        180,
+        180
+      ],
+      "offset": [
+        718,
+        1598
+      ],
+      "sha256": "0c6411e1b1954897fbe321fa70cbcff9c2c0bf6c971af4b1d12dcdff978c190e",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 201,
+      "end": 201,
+      "tokens": 242,
+      "question": "What three directions of engagement are separated?",
+      "reason": "Coverage review",
+      "window": [
+        201,
+        201
+      ],
+      "offset": [
+        1265,
+        2234
+      ],
+      "sha256": "84aeb73c74749f1c98d644b04d72deddc67842372e0d3c3868e7696d377e4ee3",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 231,
+      "end": 231,
+      "tokens": 241,
+      "question": "What do service and communication do separately?",
+      "reason": "Coverage review",
+      "window": [
+        231,
+        231
+      ],
+      "offset": [
+        2045,
+        3011
+      ],
+      "sha256": "649dbca58d7929d553a1b34de6e8006e39408d4d4317a1aae5ff383a8c31c24a",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 240,
+      "end": 240,
+      "tokens": 143,
+      "question": "Which mode of participation does the table allow?",
+      "reason": "Coverage review",
+      "window": [
+        240,
+        240
+      ],
+      "offset": [
+        2330,
+        2905
+      ],
+      "sha256": "dfcb681d254e0f82c5add1de1050a31084a29b9e1006716ee0e80447d3ac88cd",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 241,
+      "end": 241,
+      "tokens": 131,
+      "question": "What happens to an office context?",
+      "reason": "Coverage review",
+      "window": [
+        241,
+        241
+      ],
+      "offset": [
+        0,
+        527
+      ],
+      "sha256": "118dd4d800973bd437d3c00e47801e603c4d720853329f29f68b1b5c8e6ce0db",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 202,
+      "end": 202,
+      "tokens": 113,
+      "question": "Where can a device deepen the end?",
+      "reason": "Coverage review",
+      "window": [
+        202,
+        202
+      ],
+      "offset": [
+        0,
+        455
+      ],
+      "sha256": "c56ef9bc612c695591db7c7295185202c985c16f06881cc807ddb21a839f0e91",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 231,
+      "end": 231,
+      "tokens": 144,
+      "question": "Which services can transform replacement?",
+      "reason": "Coverage review",
+      "window": [
+        231,
+        231
+      ],
+      "offset": [
+        1609,
+        2187
+      ],
+      "sha256": "78f9e95d7c9a74fde1bfa677e9c4bf0c2a36636204c4592f3c96811854a2742f",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 118,
+      "end": 118,
+      "tokens": 97,
+      "question": "Who is directed to what?",
+      "reason": "Coverage review",
+      "window": [
+        118,
+        118
+      ],
+      "offset": [
+        616,
+        1006
+      ],
+      "sha256": "590cb0d212a94f7aa86556f01f0314632e16bcf614592c373c479da1beba6001",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "07p",
+      "start": 122,
+      "end": 122,
+      "tokens": 122,
+      "question": "What is the difference between an analysis of conditions and the empirical turn?",
+      "reason": "Coverage review",
+      "window": [
+        122,
+        122
+      ],
+      "offset": [
+        910,
+        1400
+      ],
+      "sha256": "1dcc8fcebf28e9facf7ad5e00bd5828a33111ff95bb6f534f0ad3f9ae5a6286d",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    }
+  ]
+}

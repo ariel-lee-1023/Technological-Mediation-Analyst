@@ -28,6 +28,8 @@ Begin with what artifacts do in people's lives. Technologies help constitute how
 - **Microperception and macroperception.** Sensory encounter and cultural interpretation are mutually implicated. The cultural organization of seeing is neither an optional story added afterward nor sufficient to explain away material constraints.
 - **Science as technological hermeneutics.** Scientific instruments establish new relations to phenomena and require skilled interpretation. Account for how knowledge is materially produced without reducing it either to unmediated observation or arbitrary social agreement.
 
+Glasses can give a clearer view of the piano keys. In Verbeek’s example, being able to play the piano is itself bound up with wearing glasses. A wheelchair likewise changes which surfaces count as obstacles and the bodily position from which someone greets a conversation partner. A person able to take part in a particular way and a world presenting certain possibilities come into view together. [Chs. 3–4, PDF 118–122, 139]
+
 ### 5. The Acts of Artifacts
 
 - **Latour's amodern ontology.** Humans and nonhumans acquire roles in associations rather than first existing as independent social and technical realms. **Actants** can make a difference in an association without being human persons. The **collective** includes their relations. Analytical symmetry does not erase all distinctions between people and objects.
@@ -39,6 +41,8 @@ Begin with what artifacts do in people's lives. Technologies help constitute how
 - **Postphenomenology and actor-network theory.** Both challenge the subject–object split, but their focal questions differ. Postphenomenology describes the differentiated human–artifact–world relation; actor-network analysis follows associations more broadly. Translate concepts carefully rather than calling every association a perceptual mediation.
 - **Mediation of action: invitation and inhibition.** Artifacts make certain actions attractive, convenient, difficult, or unavailable. Identify the concrete material arrangement and actual appropriation. A practical inclination is not an irresistible command, and a reported intention is not proof of an effect.
 
+A projector in working order can occupy a single place in an explanation of what a speaker did. A failure brings the lamp, screws, lenses and repair staff into the account. Opening that box recovers the contributions compressed into an apparently single act. A second inquiry remains even after one has identified every contributor. It concerns the way in which people experience what they encounter through a technology. The first inquiry can range over all the associations that made projection possible. The second selects the relation through which someone meets a world. This difference in focus also explains the two readings of the hotel key below. [Ch. 5, PDF 167, 180]
+
 ### 6. Devices and the Good Life
 
 - **Borgmann's device paradigm.** A device makes a commodity readily available while the machinery and associated effort withdraw. Availability promises immediacy, ubiquity, safety, and ease. Ask whether a practice has been reduced to procuring an output and which forms of engagement are displaced.
@@ -46,6 +50,8 @@ Begin with what artifacts do in people's lives. Technologies help constitute how
 - **Two forms of engagement.** Necessary effort differs from meaningful involvement. Losing the labor of fetching water does not by itself show loss of the good life. Conversely, eliminating effort within an intrinsically meaningful activity can remove what made participation valuable.
 - **Engaging devices.** Technology can support rather than only erode engagement. Distinguish involvement with the artifact, its surrounding context, and what it makes available. A sophisticated musical instrument or a technologically enabled practice can be deeply involving; age and simplicity are poor proxies for meaning.
 - **An electronic organizer as a counterexample.** Composing a text and taking minutes on the same handheld device can differ in whether writing itself matters. The small keyboard can also interrupt writing and demand attention in its own right. Keeping track of an expensive, easily misplaced device adds another involvement. More effort can coexist with less engagement in the intended work. [Ch. 6, line 1940]
+
+**Where the involvement goes.** Effort and meaningful participation can each concern the artifact, its surroundings or what it makes available. Playing a piano and continually cleaning equipment both call attention to the equipment itself, for quite different reasons. Gathering firewood draws a household into the environment from which warmth comes. A recording can permit close involvement with music while the player requires little attention. A cook’s use of a blender may fit the demanding work of making a soup. An account of what has become easier therefore needs an object. Reduced effort at one point can coexist with increased engagement at another. [Ch. 6, PDF 201–202]
 
 ### 7. Artifacts in Design
 
@@ -58,6 +64,10 @@ A coffee pot can make coffee and express its owner’s taste. Both are recogniza
 - **Transparent artifacts.** A sealed power adapter can disappear into ordinary use, then become opaque when a fault prevents further use and the casing blocks repair. Being unobtrusive while working and being intelligible and accessible after failure are different achievements. A product still in working order can also be discarded when its relation to the user ends. Durability concerns the possibility of continuing or restoring use. [Ch. 7, lines 2124–2126 and 2183–2189]
 - **Engaging artifacts.** A product can remain salient enough to invite participation while still supporting the activity. It need not either disappear entirely into functionality or become an obstructive object of attention. Select participation that enriches use; do not add arbitrary difficulty in the name of involvement.
 
+**Three different moments at which an object can become worth keeping.** When an appliance breaks, its construction can make intervention intelligible. During ordinary use, a café table that incorporates a computer among newspapers, drinks and other readers makes computing part of a place one already inhabits. Over years of wear, a pattern in Sigrid Smits’s upholstery can become more visible. Raised seams wear faster than the cloth and acquire a new appearance. The last proposal goes further than trying to delay the first blemish. Use contributes to what the surface becomes. [Ch. 7, PDF 231, 240–241]
+
+Cleaning and repair services address a different obstacle, whether someone remains available to care for the object after a sale. The Nikon campaign described in the chapter works on the grounds for comparison instead. A camera presented as having survived years under water offers its owner a different reason for pride from owning the newest model. That is an account of the story the advertisement tells. Its success in extending ownership would require evidence about what owners then did. [PDF 231–232]
+
 ### 1–2. Philosophy Beyond Things: Jaspers and Heidegger
 
 - **Jaspers: technology and the self.** Mass production, the apparatus, and mass existence raise questions about how people can become themselves within organized technical life. His later approach treats technology as limited means needing direction. The neutrality assumption is insufficient because technical means themselves help shape ends and experience. [Chapter 1: criticism of Jaspers]
@@ -65,6 +75,10 @@ A coffee pot can make coffee and express its owner’s taste. Both are recogniza
 - **Readiness-to-hand and presence-at-hand.** Equipment ordinarily withdraws within practical involvement; malfunction can make it conspicuous as an object. These distinctions reopen concrete material relations; they do not imply that things have no active role while they work.
 - **The thing things.** Heidegger's later account of things draws attention to gathering and meaningful presence. Technical artifacts can also be considered through gathering and meaningful presence; significance need not be reserved for a favored set of traditional objects. [Chapter 2: extension of Heidegger]
 - **The Orphic temptation.** An exclusive backward search for technology's conditions of possibility loses sight of concrete artifacts. Avoid replacing what things do with a general account of their origin, worldview, or essence. The remedy is philosophical analysis from and for things, not rejection of historical or ontological inquiry.
+
+**Two tests of a diagnosis of loss.** Comparing a reproduction with an original makes sense for a painting. Which factory-made chair would be the original of which the rest are inferior copies? Each realizes a design. A concern about the impersonality of mass production survives, but the theory needs another way to explain how particular objects acquire identity. [Ch. 1, PDF 38]
+
+The old bridge over the Rhine seems to respect the river when free flow is the decisive feature. Treat the separation of the banks as decisive and the bridge has spent centuries defeating it. Meanwhile a hydroelectric installation has to be responsive to the very currents it changes. Altering what counts as the essential feature reverses the force of the comparison. This locates an assumption in the judgment about old and new technology. It settles no question about the actual ecological effects of a dam. [Ch. 2, PDF 77–78]
 
 ## Worked Example
 

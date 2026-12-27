@@ -20,6 +20,8 @@ Locators: prologue, “The Naive View of Information”; chapter 1, “What Is T
 - **Stories and scalable cooperation.** Narratives extend identification beyond personal acquaintance and give collective undertakings legitimacy. Cooperation is an achievement to evaluate, not proof of justice.
 - **Limits of narrative.** Shared stories can bind people to a common project while leaving them unable to retrieve what someone has paid or what an official is obliged to provide. Large networks acquire a second kind of informational dependence.
 
+The US constitutional example locates two jobs in the same story. A generation can coordinate action around a common text while recognizing its human authorship. Article V gives later participants a procedure for changing that text. In the book’s example, an institution sustained by agreement could be used to undo an injustice sustained by earlier agreement. The procedure for amendment is itself part of what the participants share. Compare the different difficulty of changing a command believed to have been issued by an infallible speaker. [The Noble Lie, 393–399]
+
 ### 3. Documents: The Bite of the Paper Tigers
 
 Locators: “To Kill a Loan”; “Bureaucracy and the Search for Truth”; “Let's Kill All the Lawyers.” **Status: historical interpretation and conceptual mechanism.**
@@ -48,6 +50,8 @@ Locator: chapter opening and “Majority Dictatorship.” **Status: political in
 - **Distributed and centralized information networks.** Democracy involves multiple communicating centers with independent authority and correction; dictatorship concentrates authority and weakens challenges to the center. [Chapter 5: source's political account] Democracies still require government and common decisions. Autonomy under this account is an institutional commitment, not simply incomplete surveillance.
 - **Democracy as conversation.** Voting alone is insufficient: plural sources, protected disagreement, limits on majority power, and revisability matter. A platform's many users or servers do not themselves constitute political decentralization. Identify who can make binding decisions and who can challenge them.
 
+The near cases make the difference visible. Advisers who can disagree in private introduce a channel absent when even the inner circle is afraid to speak. People outside that circle still cannot use the channel. A regularly scheduled election leaves open whether the center can rig it, whether independent reporting is safe and whether organizations can reach and act with one another in the interval. Municipalities, associations and businesses can communicate and make decisions independently of the center. The same mass communications could serve either arrangement. [Measuring the Strength of Democracies, 898–906, and How Information Flows, 1099–1109]
+
 ### 6–8. The New Members / Relentless / Fallible
 
 Locators: chapter 6, “Taking Responsibility,” “No Determinism”; chapter 7, “Sleepless Agents,” “The Social Credit System”; chapter 8, “The Dictatorship of the Like,” “Blame the Humans.” **Status: historical/platform claims, conceptual distinctions, and conditional extensions must be separated.**
@@ -60,6 +64,12 @@ Locators: chapter 6, “Taking Responsibility,” “No Determinism”; chapter 
 - **Responsibility beyond content moderation.** Creating a message and selecting its audience are separate exercises of power. A platform can distribute material no employee composed. The people who set the objective retain responsibility for the power they delegate.
 - **No determinism.** Research priorities, business models, law, and use affect what technology becomes. These choices carry responsibility; institutional capture is not inevitable, and deploying organizations remain accountable.
 
+**Three different places to look for an error.** In the account of Joy Buolamwini’s tests, one tool could miss the presence of a face. A white mask changed the outcome. Another could locate the face in an image and assign the subject to the wrong category. Detecting a face and assigning it to a category are separate operations. [Computer Bias, 1675–1685]
+
+The recruiting example has a further difficulty. Past acceptance and rejection supplied labels for a new decision. A reference to women or attendance at a women’s college could predict treatment under the earlier practice. Even an accurate prediction of that treatment could reproduce the very preference the employer needed to examine. The discrepancy here is between the event used as evidence and the quality the decision is supposed to recognize. [1693]
+
+Contrast the engagement problem. More time spent watching may be measured correctly, pursued effectively and bought at a cost that never entered the objective. In that case a more capable selector may make matters worse. The trouble here lies in the goal itself. [The Alignment Problem, 1545–1553]
+
 ### 9–11. Computer Politics
 
 Locators: chapter 9, “The Democratic Way,” “The Right to an Explanation”; chapter 10, “The Dictator's Dilemma”; chapter 11, “Data Colonialism,” “The Human Choice.” **Status: normative proposals and conditional scenarios.**
@@ -70,6 +80,10 @@ Locators: chapter 9, “The Democratic Way,” “The Right to an Explanation”
 - **The dictator's dilemma.** Algorithmic concentration may enhance a ruler's control, yet delegating to an opaque subordinate can also threaten that ruler. Effective human oversight may create an independent center of power. The loss of control in this scenario is conditional on capabilities and delegation that the historical discussion does not establish as a present fact.
 - **Data colonialism and the Silicon Curtain.** Dependence on externally controlled data and infrastructure may constrain sovereignty; rival networks may fragment into incompatible blocs. Examine ownership, access, switching capacity, and political dependence. Do not treat the colonial analogy as identity or a fixed geopolitical future.
 - **Collective action under uncertainty.** Trust, verification, and self-restraint are difficult when technologies have civilian and military uses. Coordination is itself an institutional problem. Neither national isolation nor a single global information center follows as the necessary answer.
+
+**Who may speak, who decides who is heard, and who can be disciplined.** In the proposal on bots, an openly identified agent could participate in a conversation from which an agent impersonating a person would be barred. That distinction preserves the listener’s ability to tell whom a claim comes from. Even perfect disclosure leaves a second problem. A platform can choose which genuine speakers reach large audiences. The proposed institutional review consequently concerns principles of ranking as well. Both are proposals in the book. [Ban the Bots, 1912–1920]
+
+The thought experiment about a dictator turns the problem around. A threat can deter a person before a prohibited sentence is uttered. Deleting a program after publication, threatening its makers and ensuring in advance that it will never draw an unwelcome inference are different accomplishments. The ruler may gain an extraordinary instrument for observing others while losing a familiar way of disciplining the instrument. [The Bot Prison, 1971–1979]
 
 ## Worked Example
 

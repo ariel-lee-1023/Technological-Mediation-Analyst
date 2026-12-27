@@ -1,6 +1,6 @@
 # Additional coverage audit — 2026-09-17
 
-> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The current *Homo Deus* reading uses the English EPUB. The earlier page numbers identify the retired translation only. The earlier record follows.
+> For the second 27 December review, see the [work-by-work evidence](depth-review-2026-12-27.md) and [revised sizes](depth-allocation-2026-12-27.md). Earlier evidence and measurements describe the versions then reviewed. The current *Homo Deus* reading uses the English EPUB. The earlier page numbers identify the retired translation only. The earlier record follows.
 
 These samples were selected to challenge the initial focus on networks/authority and algorithms/enhancement, not to demonstrate exhaustive coverage. They use source-local lines for Nexus and PDF page numbers for Homo Deus.
 

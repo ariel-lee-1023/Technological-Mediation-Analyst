@@ -76,6 +76,7 @@
   "updated": "2026-12-27",
   "works": 8,
   "scope": "Eight works. Moralizing Technology has two input files. Superseded material is identified in the earlier snapshot.",
-  "review_file": "review-2026-12-27/inputs.json",
-  "writing_language": "English"
+  "review_file": "depth-2026-12-27/inputs.json",
+  "writing_language": "English",
+  "first_review_file": "review-2026-12-27/inputs.json"
 }

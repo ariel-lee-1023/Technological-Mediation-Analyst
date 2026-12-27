@@ -19,7 +19,7 @@
     "budget_kind": "advisory",
     "references": {
       "reference-harari-homo-deus.md": {
-        "tokens": 4133,
+        "tokens": 4975,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -29,7 +29,7 @@
         "budget": 8275
       },
       "reference-harari-nexus.md": {
-        "tokens": 3934,
+        "tokens": 4776,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -39,7 +39,7 @@
         "budget": 8275
       },
       "reference-ihde-technology-lifeworld.md": {
-        "tokens": 3712,
+        "tokens": 4626,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -49,7 +49,7 @@
         "budget": 7543
       },
       "reference-kudina-moral-hermeneutics.md": {
-        "tokens": 4175,
+        "tokens": 5115,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -59,7 +59,7 @@
         "budget": 6654
       },
       "reference-roholt-distracted-from-meaning.md": {
-        "tokens": 4262,
+        "tokens": 5046,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -69,7 +69,7 @@
         "budget": 7269
       },
       "reference-rosenberger-verbeek-postphenomenological-investigations.md": {
-        "tokens": 4816,
+        "tokens": 6814,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -79,7 +79,7 @@
         "budget": 9300
       },
       "reference-verbeek-moralizing-technology.md": {
-        "tokens": 4470,
+        "tokens": 5319,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -89,7 +89,7 @@
         "budget": 7543
       },
       "reference-verbeek-what-things-do.md": {
-        "tokens": 3818,
+        "tokens": 4773,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

@@ -42,6 +42,12 @@ In a historical browser redesign, investigation of cookie defaults and available
 - **Five design decisions.** (1) Decide whether to pursue an explicit moral aim or assess the implicit effects of a maturing proposal. (2) For an explicit aim, articulate interacting values and alternative embodiments. (3) Anticipate technical invitations, situated appropriation and the further effects of the intended mediation. (4) Evaluate the resulting relations with stakeholders, including how they shape the subjects who will choose. (5) Treat selection as an experiment. Unexpected interpretations or uses can require revision. [Ch. 5, PDF 128–129]
 - **Eternally Yours.** Technical, economic, and psychological product lifetimes can diverge. Materials that age well, accessible repair, and engaging operation can encourage attachment. A design hypothesis about attachment must still be evaluated in use and in relation to its wider environmental effects.
 
+**Three rewrites of the same script.** The dishwasher can rinse. Someone runs hot water over the plates anyway. A button can make the capability conspicuous before the load goes in. A message can announce the stage once the cycle is under way. A transparent panel can show the rinsing itself. All three possibilities address the gap between what the machine does and what the person believes needs doing. They supply different evidence at different moments. Whether that evidence changes the next load remains a question for use. [Ch. 5, PDF 125]
+
+Making the intended behavior legible leaves open whether it is desirable and how the appliance might change what people take a proper wash to require. Those questions motivate the move from rewriting a script to evaluating mediation. [PDF 125–129]
+
+**Why an inconvenient heater could be the point.** Sven Adolph’s heater has concentric ceramic shells with openings. Turning the shells directs heat. The heater belongs near the people who want warmth and gives them something to arrange, much as a fire needs tending. That recurring involvement is the proposed source of attachment. The argument for sustainability needs two more links. Someone must come to value the involvement, and the resulting attachment must actually help keep the product in use. The description of the design establishes neither outcome. [PDF 111–113]
+
 ### 4. Technology and the Moral Subject, p. 66
 
 - **Subject constitution.** A technology does not only act on an already completed moral subject; it helps form the person who perceives a choice, accepts responsibility, and evaluates conduct. Ask what kind of parent, patient, consumer, or citizen the configuration invites someone to become.
@@ -51,6 +57,8 @@ In a historical browser redesign, investigation of cookie defaults and available
 - **Mode of subjection.** Why and how does someone relate to an obligation? Explicit versus implicit mediation and forcing, persuasion, or seduction organize different relations to a norm. Avoid treating all influence as equivalent merely because each changes behavior.
 - **Self-practices.** Deliberate ways of using and designing technologies can shape one's relation to their influence. Reflection, experimentation, and modified use are forms of ethical activity. The proposal is active appropriation, not a requirement to renounce technologies or perform arbitrary self-denial.
 - **Teleology.** Identify the mode of existence or kind of subject the practice aims toward. A design that optimizes an observable behavior may cultivate a different way of living from the one stakeholders sought. Bring that difference into deliberation.
+
+The four questions converge in the discussion of email. The exchange lacks much of what would make the tone of a remark evident in person. A quick, irritated reply can return as an even angrier one. An initially considerate decision to keep colleagues informed can multiply the same message across many inboxes. The object of attention becomes the disposition to respond or copy others that this medium helps form. A course in handling email can provide an occasion to work on that disposition. The further ethical question asks what sort of correspondent one wants those habits to make possible. [Ch. 4, PDF 91–94 and ch. 6, PDF 146–148]
 
 ### 2. A Nonhumanist Ethics of Technology, p. 21
 
@@ -75,6 +83,8 @@ In a historical browser redesign, investigation of cookie defaults and available
 - **Moral laziness and technocracy objections.** Taking over a task can displace reflection, yet material support can also sustain responsible action. Ask what judgment is being offloaded, what competence remains, whose values govern the environment, and how affected people can contest or reshape it.
 - **Ethics of use as well as design.** Users can develop self-practices within an environment, while designers and institutions shape the available room for such practices. Avoid assuming that a nominal ability to refuse an influence establishes a practical ability to do so.
 
+**How success can damage the very end that justified it.** The FoodPhone asks a diner to photograph food for feedback. It may make consumption easier to notice. It can also turn a participant in a meal into a persistent observer of eating, reorganize attention among diners and make monitoring itself a source of stress. Even if dietary change occurred, the original concern for health would give a reason to examine that stress. Another proposal, the Econometer, can encourage more economical driving while making a trip by car appear environmentally harmless. One case raises a cost in the pursuit of the chosen end. The other can change which alternatives get considered in the first place. [Ch. 6, PDF 137–138, 142, anticipated effects]
+
 ### 7. Morality beyond Mediation, p. 139
 
 - **Cyborg intentionality: `(human / technology) → world`.** Physical integration that forms a hybrid differs from ordinary use of an embodied artifact. The distinction concerns how the relation is constituted; it does not imply that a person with an implant is less worthy or less human in moral standing.
@@ -94,6 +104,8 @@ In a historical browser redesign, investigation of cookie defaults and available
 **A deliberately limited scan.** The parents in the preface wanted to learn the age of the unborn child and declined additional screening. During the encounter they found themselves studying the operator’s face for signs of concern. Even the refusal had become a choice for whose consequences they felt responsible. The same technology could make a child visible as a future member of the family and as a potential patient. [Preface, PDF 8, and ch. 2]
 
 An owl print in the room mattered because the couple recognized it and knew that its artist had Down syndrome. It opened a way to imagine a life beyond the framing of risk and decision. The meaning of the print depended on their prior acquaintance with it. The image on the wall, the monitor, the operator and the couple’s knowledge all participated in the encounter. This autobiographical episode establishes no general reaction among parents. [Preface, p. vii]
+
+**Why the book returns to this image in chapter 7.** One can read the display as a representation requiring human interpretation. A measurement protocol also brings a programmed search for a particular difference into the encounter. That search can meet parents whose purpose in coming was quite different. Ultrasound sits at the boundary between a sign to be read and an arrangement that contributes a directed inquiry of its own. It matters which operation was performed. The account of a limited scan in the preface offers no warrant for attributing every possible measurement to that appointment. [Ch. 7, PDF 160, read with the preface]
 
 ## Decision Rules & Judgment
 

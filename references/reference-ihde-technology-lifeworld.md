@@ -1,7 +1,7 @@
 # Technology and the Lifeworld: From Garden to Earth — Don Ihde
 **Format**: md | **Pages**: printed pagination incompletely preserved | **Sections**: 8 | **Depth**: study
 
-Source: Indiana University Press, 1990. Chapter and subsection names below are retrieval anchors. The supplied conversion contains OCR losses and spurious tables; historical particulars are not reliable current evidence.
+Source: Indiana University Press, 1990. The headings identify sections. PDF numbers count leaves from the start of the companion scan. Its text helps recover broken sequences in the Markdown conversion. The historical cases retain the status of examples in this edition.
 
 ## Mental Model (read first)
 
@@ -22,6 +22,12 @@ The useful unit is a person acting and perceiving with a technology in a cultura
 - **Horizontal and vertical trajectories.** Increasing the power of a familiar mode of seeing differs from transforming otherwise inaccessible phenomena into a different sensory or symbolic presentation. Distinguish stronger magnification from a change in what counts as observable evidence.
 - **Horizonal phenomena, Eve and the Spaceship, dreams of totalization.** Technologies can form enclosing environments and extensive systems, yet a seemingly complete enclosure depends on wider material conditions and support. Look for what the enclosure presupposes. A thought experiment about total technological life is not evidence that actual systems are self-sufficient.
 
+**When a readable sign points the wrong way.** In a familiar boat the hand can feel a change of gear through the lever. Its position also means something to a person who reads forward, neutral and reverse. Approaching the dock, Ihde disengaged forward and then selected reverse. The propeller continued driving the boat forward. The lever felt different. Only later did he find the corroded clasp. At the time he could see that the sign and the motion disagreed without knowing which part of the linkage had failed. [PDF 105–106]
+
+The two relations coexist in an ordinarily unremarkable movement. If the sign itself becomes illegible, the operator knows at once that the reading is in trouble. A perfectly legible sign can conceal a break in its connection with what it indicates. Where there is no timely independent view of the machinery, more practice at reading the display leaves that second difficulty intact. The distinction explains why a check through another route can matter. [PDF 103–105]
+
+The telephone makes a different limit audible. A good connection lets the listener attend directly to a friend’s voice. The relative disappearance of the apparatus can coincide with the disappearance of much of the friend’s bodily presence. Here the reduction belongs to successful use. Repairing a malfunction cannot remove it. [PDF 96]
+
 ### 6. Program Two: Cultural Hermeneutics
 
 - **Technology transfer: technologies as cultural instruments.** Importing a device does not import an entire practice intact. Meaning, skill, infrastructure, maintenance, social organization, and purposes affect what the imported object becomes. Ask what the receiving context actually does with it before declaring either success or failure.
@@ -33,6 +39,10 @@ The useful unit is a person acting and perceiving with a technology in a cultura
 **A chart on the water.** A spire appears to the left of a radio tower. The chart shows two marks with the right relation, but a similar pair may be visible from another position. Reading the chart and locating oneself bodily have to correct one another. A proposed combined display is a possibility for addressing the discrepancy. It is distinct from the observed navigation problem. [Ch. 6, lines 4303–4315]
 - **Varieties of technological experience; Adam and Eve's culinary revolution.** Differences between bodily technique, artifacts, and cultural practices must be investigated together. A culture with fewer artifacts can have sophisticated skills. Avoid ranking ways of life by equipment count or assuming that acquiring an artifact eliminates every earlier practice.
 
+**Changing what counts as a finished sentence.** With a dip pen the appearance of a curve can absorb the writer’s attention. A manual typewriter fixes the form of each letter and brings inscription closer to the pace of thought, although moving a passage still takes scissors and paste. Comparing an electric typewriter with a word processor gives a different result. The small gain in keystroke speed misses the consequential change. A writer can now rearrange whole passages so easily that the text seems perpetually available for revision. Footnoting tools appeal especially to a writer already inclined toward extensive documentation. The comparison locates a tendency while allowing for differences of discipline and style. [PDF 159–160]
+
+Erasure raises a separate question. In Ihde’s account of a project to computerize commentaries on Jewish law, the programmers could erase a divine name from a screen. They wanted to know whether the relevant prohibition applied. The ruling turned on whether inscription in these media counted as writing for that purpose. No measurement of how easily the characters could be deleted would have answered it. [PDF 160–161]
+
 ### 2–4. Lifeworld foundations, praxis, and perception
 
 - **Lifeworld** is the lived, practical world in which meanings and activities take shape, including scientific activity. It is not a pristine nonscientific realm. Scientific abstraction emerges from practices and instruments while also changing everyday experience.
@@ -43,6 +53,8 @@ The useful unit is a person acting and perceiving with a technology in a cultura
 - **Merleau-Ponty's Feather.** Bodily perception includes movement, learned comportment, and the body's accommodation to its surroundings. A bodily extension changes practical sensitivity; inspect the acquired skill, rather than reducing embodiment to conscious belief about an object.
 - **Adam and Galileo: time and space perception.** Clock practices and navigational instruments help organize the very experience of time and space on which scientific developments depend. Compare different practical routes to orientation; do not assume that instrumental measurement merely adds precision to an otherwise unchanged experience.
 - **Artifacts and technofacts.** Scientific objects become accessible through material instrumental practices. Show how an instrument brings a phenomenon into inquiry, while retaining the difference between an encountered phenomenon and the device's particular presentation of it.
+
+Consider where a clock belongs. In the historical contrast credited to Lynn White, timekeeping devices could stand outside a church whose interior was to remain separate from measured time. Latin churches came to display clocks in towers and inside. The issue concerns which activity may put a person in the presence of measured intervals. It precedes any comparison of accuracy. The same distinction matters when a habit of measurement makes the prior experience of having time for a task hard to see. [PDF 55, 78–79]
 
 ### 1. From Garden to Earth
 
@@ -56,6 +68,8 @@ The useful unit is a person acting and perceiving with a technology in a cultura
 - **Decisional burden.** Life-support and reproductive technologies can turn previously unchosen events into matters for choice and responsibility. Even declining intervention takes on a new meaning once the alternative is available.
 - **Materializing the conceptual.** Computer graphics can turn mathematical relations into perceptible patterns, enabling experimental exploration beyond calculation alone. Image-technologies also give imaginative variations new perceptible forms. Examine what this return to perceivability makes investigable and how it transforms earlier mathematical or artistic practices; this is not a general claim that every conceivable invention will be realized.
 - **Oscillatory phenomena** are amplified collective actions and reactions associated with mass communication and movement. This is a historical interpretive category. To apply it to a present platform, supply evidence of transmission and response rather than simply renaming popularity or controversy.
+
+**One intervention can return the decision to the family.** Ihde agreed to an operation for his mother. When her condition worsened, another intervention became possible. The alternatives first set out by the surgeon left out the course discussed with the family physician that he ultimately chose, relief of pain without further surgery. The available means changed both the sequence of decisions and who had to make them. The initial consent did not settle the later question. Even the set of alternatives depended on which conversation counted. [PDF 198–199, personal account]
 
 ### 8. Epilogue: The Earth Inherited
 

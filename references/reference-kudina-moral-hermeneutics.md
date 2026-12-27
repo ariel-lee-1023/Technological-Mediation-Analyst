@@ -29,6 +29,8 @@ Values are lived, interpreted, and sometimes reconfigured through encounters wit
 - **Relational value formation.** Technology, human history, and a social setting jointly shape the circumstances in which a value becomes meaningful. This does not attribute every normative change to one device. Trace the relevant relations and acknowledge other influences.
 - **Stable guidance without immutability.** Moral commitments can become durable through repeated experience. Their history of practical adequacy can support their authority without establishing that they fit every new configuration. A difficult case should prompt interpretation and justification rather than automatic abandonment of the commitment.
 
+**What “voluntary” settles.** In the discussion of contact-tracing apps, an individual could be left free to decline while the invitation to participate presented adoption as a duty of solidarity. A person worried about privacy might then have to account for a refusal as a failure to care for others. Even a person who opted in could read silence from the app as reassurance. Voluntariness, social accountability for refusing and the interpretation of an absent signal concern different parts of this practice. The chapter records concerns raised around adoption. It offers no estimate of their frequency. [Ch. 1, PDF 25–26]
+
 ### 2. Technological Mediation of Morality
 
 - **Moral malleability and potentiality.** New interactions can disclose possibilities for revising settled expectations. Potentiality is not a predetermined end unfolding inside a person or technology; what becomes possible depends on the encounter. Avoid predicting a particular value change solely from a product's existence.
@@ -46,6 +48,10 @@ Values are lived, interpreted, and sometimes reconfigured through encounters wit
 - **Google Glass and privacy.** Anticipating a wearable display in a familiar encounter brings implicit expectations into dispute. Commenters can agree on the word privacy while protecting different activities. The disagreement itself discloses the value in formation.
 - **Proof of principle.** The preliminary Glass analysis shows the usefulness of examining moral meaning in appropriation. Its role is exploratory. It motivates richer empirical investigation; it does not validate a universal theory of adoption or quantify the likelihood of a particular social outcome.
 
+**How a comment became evidence.** The study processed 2,064 comments on a particular video. Screening for discussions of possible uses of Glass and setting aside promotions, uninterpretable symbols and very short reactions left 96 for close analysis. A shared concern had to occur in at least ten separate instances to count as a theme in this analysis. A lone observation could still disclose an aspect of an encounter that the themes missed. The screening also means that the number of comments in a theme cannot estimate how often users encounter that problem. [Ch. 3, PDF 69–70]
+
+First reconstruct the activity the commenter imagines and what a participant in it risks losing. Ask why privacy matters there. Only then consider the effect of wearing the device. The sequence admits concerns expressed without the word *privacy* and lets the interpreter explain why that word fits. [PDF 70–77]
+
 ### 4. Interpretative Phenomenological Analysis as a Method to Study Moral Hermeneutics
 
 - **Interpretative Phenomenological Analysis (IPA).** IPA combines phenomenology, hermeneutics, and idiography to examine how people make sense of significant experience. Its adaptation to empirical philosophy asks what accounts of technological appropriation imply for moral meaning. It is not simply sentiment analysis or a frequency count of value words.
@@ -57,6 +63,12 @@ Values are lived, interpreted, and sometimes reconfigured through encounters wit
 - **Emerging technology and lived experience.** Projective appropriation can be anchored in experiences of family, care, work, or social expectations even without firsthand use of the proposed device. Keep what is lived separate from what is imagined so the analysis does not silently convert anticipated consequences into observations.
 - **Sex-selection technology (SST+) study.** Seven participants situated in Dutch culture discuss an emerging technology for non-medical sex selection. Their varied backgrounds support rich comparison rather than statistical representation. Family histories and views about parenthood inform their sense-making; the study illustrates a method, not the present legality, technical performance, or acceptability of sex selection.
 
+**Two readings of the same reluctance.** A participant called Lucy hesitates to deny others a choice she values in a liberal society. She also thinks acceptance of a child matters precisely where a parent has little choice. Her hesitation discloses competing commitments even if her eventual assessment is clear. Another respondent takes the new possibility as an occasion to affirm the value of minimal intervention. An unchanged preference can emerge from a new round of moral reflection. [Ch. 4, PDF 104–106]
+
+Hendriks recalls a change in his family’s attitude to selecting the sex of cattle. A religious objection to intervention encountered the accumulating cost to the farm of successive male calves. His recollection helps explain how he can imagine an apparently firm commitment shifting. The farm is evidence about the repertoire he brings to the interview. It provides no observation of a prospective parent using SST+. [PDF 107–108]
+
+**What survives a comparison of interviews.** With little information supplied about an unfamiliar possibility, the seven respondents drew on familiar experiences. The researcher numbered excerpts and marked concerns before comparing accounts. The five themes concern parenthood, gender and culture, perfectionism, naturalness and the limits of choice. A concern in four or more interviews could qualify, as could a consequential concern that dominated just one or two. That last route obliges the interpreter to show what the exceptional case makes visible. The counting convention belongs to this study. [PDF 99–101]
+
 ### Conclusion: Design and Governance
 
 - **Value Sensitive Design.** Conceptual, empirical, and technical inquiry can incorporate moral concerns into design. Privileging a preselected value list and only later specifying it in context can obscure values emerging within practice. Use prior lists as prompts while remaining open to values and interpretations made visible by the practice itself.
@@ -65,6 +77,8 @@ Values are lived, interpreted, and sometimes reconfigured through encounters wit
 - **Sociotechnical experiments.** The reviewed approach treats innovation as intervention with uncertain consequences and emphasizes responsible learning. A modest, grounded capacity to look forward can supplement experimentation without exhaustively foreseeing societal outcomes.
 - **Mediation, technomoral scenarios, and governance.** Close studies of current or projective appropriation can inform broader deliberation. State the bridge from an individual account to a design or policy proposal. Further evidence, plural participation, and revisability are needed before that proposal becomes justified governance.
 - **Description versus justification.** Showing how people adapt a value does not establish that the adaptation is desirable, voluntary, inclusive, or fair. Criticism can emerge within the same dynamic moral world through competing interpretations, consequences, and affected people's experiences.
+
+**Returning to a design requirement.** Defining privacy as control over information makes consent a plausible requirement. It also makes it easy to stop looking once the interface allows someone to consent. Return to the encounters that gave the word its importance. A person opposite a wearer may still have no way to tell whether they have each other’s attention. The omitted relation supplies a distinct question for design. Projected encounters can expose where routine expectations may become controversial and open the matter to deliberation before adoption. They leave actual later practice to be observed. [Conclusion, PDF 134–136, 140, 143–144, read with ch. 3]
 
 ## Worked Example
 

@@ -182,7 +182,7 @@ Harari remains a distinct, critically examined contributor. His arguments extend
 
 Who decides which drivers learn about an open road? The English edition of *Homo Deus* follows a route suggestion into a decision about distributing time. *Nexus* asks who selects the next video and what the count of views can establish. The references keep historical observations separate from those imagined changes of authority.
 
-See the [source review](fidelity-ledger/source-review-2026-12-27.md) for passage locations and the [allocation table](fidelity-ledger/allocation-2026-12-27.md) for body lengths, complete file sizes and the reasons for each allocation.
+The [second review](fidelity-ledger/depth-review-2026-12-27.md) gives a question, a map of the work, decisive passages and limits for every title. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) compares both versions. The [first review](fidelity-ledger/source-review-2026-12-27.md) and [earlier figures](fidelity-ledger/allocation-2026-12-27.md) remain available.
 
 ## Coverage and validation
 
